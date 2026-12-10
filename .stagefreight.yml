@@ -1,0 +1,68 @@
+# ------------------------------------------------------------------------------
+# GENERATED / ENFORCED BY STAGEFREIGHT GOVERNANCE
+# Source repo: PrPlanIT/MaintenancePolicy
+# Profile: yesimvegan-docs
+# This .stagefreight.yml is governed, not purely local.
+# To disable governance, detach from the control repo workflow.
+# Manual changes may be overwritten by reconciliation.
+# ------------------------------------------------------------------------------
+
+version: 1
+scribe:
+  preset: https://git.optcp.com/PrPlanIT/MaintenancePolicy//preset/scribe-governance.yml
+lint:
+  modules:
+    links:
+      enabled: true
+      internal: warn
+  preset: https://git.optcp.com/PrPlanIT/MaintenancePolicy//preset/lint-generic.yml
+commit:
+  preset: https://git.optcp.com/PrPlanIT/MaintenancePolicy//preset/commit.yml
+ci:
+  forge:
+    - gitlab
+  image: docker.cr.optcp.com/prplanit/stagefreight:latest-dev
+forges:
+  preset: https://git.optcp.com/PrPlanIT/MaintenancePolicy//preset/forges.yml
+git:
+  preset: https://git.optcp.com/PrPlanIT/MaintenancePolicy//preset/git.yml
+metadata:
+  category: documentation
+  description:
+    - A knowledge base on veganism, animal liberation, education, research, and advocacy.
+  license: AGPL-3.0-only
+  org: YesImVegan
+  title: YesImVegan Wiki
+  topics:
+    - veganism
+    - animal-liberation
+    - documentation
+    - wiki
+orgs:
+  YesImVegan:
+    aliases:
+      github: YesImVegan
+      handle: yesimvegan
+    maintainer: YesImVegan <ofcourseimvegan@gmail.com>
+repos:
+  github-mirror:
+    forge: github
+    project: YesImVegan/Wiki
+    roles:
+      - mirror
+      - publish-origin
+    sync:
+      git: true
+      releases: true
+  primary:
+    branches:
+      default: main
+    forge: gitlab
+    project: YesImVegan/Wiki
+    roles:
+      - primary
+    worktree: .
+stencils:
+  presets:
+    - https://git.optcp.com/PrPlanIT/MaintenancePolicy//preset/stencils-base.yml
+    - https://git.optcp.com/PrPlanIT/MaintenancePolicy//preset/stencils-pipeline.yml
