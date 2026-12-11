@@ -1,11 +1,11 @@
 ---
-title: home
+title: Vegan
 description: Vegan
 published: true
-date: 2025-04-22T16:59:28.571Z
-tags: 
+date: '2026-12-11T07:05:27.698Z'
+tags: []
 editor: markdown
-dateCreated: 2025-04-21T22:48:09.795Z
+dateCreated: '2025-04-21T22:48:09.795Z'
 ---
 
 # Vegan
