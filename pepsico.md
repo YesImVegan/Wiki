@@ -14,7 +14,7 @@ tags: []
 | --- | --- |
 | Frito-Lay snacks | Lay’s, Ruffles, Doritos, Tostitos, Cheetos, Fritos, SunChips, Smartfood, Stacy’s, Rold Gold, PopCorners, and Miss Vickie’s. |
 | Cereals and grain products | Quaker oats, granola bars, cereals, and rice cakes, along with Cap’n Crunch, Life, Pearl Milling Company, Rice-A-Roni, and Pasta Roni. |
-| Dips and regional foods | Sabra, Obela, Siete, Kurkure, Walkers, Sabritas, Gamesa. |
+| Dips and regional foods | Sabra, Obela, Siete, Kurkure, Walkers, Sabritas, and Gamesa. |
 | Sports drinks and other beverages | Gatorade, Gatorlyte, Propel, Mountain Dew, Starry, Mug, Aquafina, Lifewtr, Bubly, and Poppi. |
 | Home drinks equipment | SodaStream. |
 
