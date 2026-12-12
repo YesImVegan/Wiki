@@ -1094,3 +1094,5 @@ These definitions are working encyclopedia entries. Some have broader meanings o
 - [Research on Animal-Rights Activist Burnout](https://www.tandfonline.com/doi/abs/10.1080/14742837.2018.1561260)
 - [Faunalytics — Advocate Retention](https://faunalytics.org/advocate-retention/)
 - [Animal Charity Evaluators — Theories of Change](https://animalcharityevaluators.org/research/methodology/theories-of-change/)
+
+See also [documentaries about veganism and animal liberation](/documentaries-about-veganism-and-animal-liberation).

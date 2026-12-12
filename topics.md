@@ -20,6 +20,7 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Animals as property](/animals-as-property)
 - [Arguments against veganism](/arguments-against-veganism)
 - [Commercial plant-based cat food](/commercial-plant-based-cat-food)
+- [Documentaries about veganism and animal liberation](/documentaries-about-veganism-and-animal-liberation)
 - [Donald Watson](/donald-watson)
 - [Equal consideration of interests](/equal-consideration-of-interests)
 - [Ethics of animal liberation](/ethics-of-animal-liberation)

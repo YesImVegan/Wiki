@@ -1768,3 +1768,26 @@ Doña-Falcón and colleagues.
 Very recent research into threat, militarism, devaluation and othering in scientific literature.
 
 [Read the December 2026 paper](https://www.mdpi.com/2076-2615/16/23/3875)
+
+## Alternatives by intended meaning
+
+Many idioms serve more than one purpose. Choose a replacement that expresses the intended meaning, and distinguish deliberately playful substitutions from direct equivalents.
+
+| Expression | Plain or context-specific alternatives | Playful alternatives |
+| --- | --- | --- |
+| Kill two birds with one stone | Complete two tasks with one effort. | Feed two birds with one scone. |
+| Bring home the bacon | Earn a living or bring home the income. | Bring home the bagels. |
+| Put all your eggs in one basket | Concentrate your efforts on one project, invest everything in one endeavour, rely on one option, focus on a single outcome, or put all your chips on one number. | Put all your berries in one bowl. |
+| Beat a dead horse | Belabour the point, go over the same ground, rehash old news, repeat a point already made, refuse to let it go, pick at an old scab, try to revive a lost cause, or resurrect a dead argument. | Flog a dead idea or beat a drum no one is listening to. |
+| Kill it | Do exceptionally well or nail it. | Crush it. |
+| Take the bull by the horns | Take charge, take the lead, take control, seize the opportunity, grasp the situation, embrace the challenge, or approach it with confidence. | Take the flower by the stem. |
+| Make a killing | Make a fortune or earn a large profit. | |
+| The early bird catches the worm | Starting early gives you an advantage. | The early riser gets the prize. |
+| Fish for compliments | Seek praise, affirmation, approval, validation, recognition, admiration, reassurance, or positive feedback. | Hunger for compliments or long for flattery. |
+| Let the cat out of the bag | Reveal a secret or disclose the surprise. | |
+| Horse around | Play around, act silly, fool around, goof off, mess around, joke around, clown around, or be playful. | |
+| Bark up the wrong tree | Follow the wrong lead or pursue a fruitless approach. | |
+| A wolf in sheep’s clothing | A deceiver or pretender in disguise, a hidden enemy or threat, a false friend, a disguised foe, a mask for malice, or someone who appears harmless while posing a danger. | |
+| Wild goose chase | A futile search or a pursuit that leads nowhere. | |
+
+Some suggested substitutions preserve the imagery a reader may be trying to avoid. “Milk that cow dry,” “take the reins,” “monkey around,” “horseplay,” “a snake in the grass,” and “a chameleon in disguise” still refer to animals or practices involving them. They may fit the intended meaning while carrying a similar association. The context matters for terms such as “pig-headed,” “chicken-hearted,” and “rat race,” too: “stubborn,” “timid,” and “relentless competition” state the intended idea more directly.

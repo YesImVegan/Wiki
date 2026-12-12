@@ -14,7 +14,7 @@ Veganism concerns how humans relate to other animals in food, clothing, research
 
 The Vegan Society was founded in 1944. In 1949, Leslie J. Cross proposed emancipation from human exploitation as a defining principle. In 1951 he reported the Society’s formal definition in *The Vegetarian World Forum*. [The Vegan Society, “History”](https://www.vegansociety.com/about-us/history) · [Leslie J. Cross, “Veganism Defined” (1951), archival transcription](https://ivu.org/hv-people-culture-people-music-punk.html?catid=80&id=3056%3Ahistory-world-forum-1951vegan&view=article)
 
-The Vegan Society’s later formulation describes veganism as a philosophy and way of living that seeks to exclude animal exploitation and cruelty as far as possible and practicable. It also encourages animal-free alternatives and describes the dietary application as avoiding products derived wholly or partly from animals. [The Vegan Society, “Definition of veganism,” archived April 2023](https://web.archive.org/web/20230410213616/https://www.vegansociety.com/go-vegan/definition-veganism)
+The Vegan Society’s later formulation describes veganism as a philosophy and way of living that seeks to exclude animal exploitation and cruelty as far as possible and practicable. It also encourages animal-free alternatives for the benefit of animals, humans, and the environment, and describes the dietary application as avoiding products derived wholly or partly from animals. [The Vegan Society, “Definition of veganism,” archived April 2023](https://web.archive.org/web/20230410213616/https://www.vegansociety.com/go-vegan/definition-veganism)
 
 ## Scope of the principle
 
@@ -46,7 +46,7 @@ Animal exploitation can intersect with human injustice in the same industry or i
 
 ## Education, evidence, and accountability
 
-Education includes reading research and historical sources, learning from other vegans, and using documentary and investigative evidence to understand practices that are usually hidden. Films such as *Dominion* and *Earthlings* are examples of advocacy documentaries. Independent study and conversations with other vegans complement that material. Check who supplied footage, what it documents, and how broadly it supports a claim. Share evidence of animal abuse responsibly, apply what it teaches to the exploitation you can remove from your life, and help vegans and curious people understand the practices they encounter.
+Education includes reading research and historical sources, learning from other vegans, and using documentary and investigative evidence to understand practices that are usually hidden. Films such as *Dominion* and *Earthlings* are examples of [documentaries about veganism and animal liberation](/documentaries-about-veganism-and-animal-liberation). Independent study and conversations with other vegans complement that material. Check who supplied footage, what it documents, and how broadly it supports a claim. Share evidence of animal abuse responsibly, apply what it teaches to the exploitation you can remove from your life, and help vegans and curious people understand the practices they encounter.
 
 ### Accountability and reuse of educational material
 
