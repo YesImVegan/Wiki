@@ -1095,4 +1095,4 @@ These definitions are working encyclopedia entries. Some have broader meanings o
 - [Faunalytics — Advocate Retention](https://faunalytics.org/advocate-retention/)
 - [Animal Charity Evaluators — Theories of Change](https://animalcharityevaluators.org/research/methodology/theories-of-change/)
 
-See also [List of vegan and animal rights documentaries](/documentaries-about-veganism-and-animal-liberation).
+See also [List of documentaries on veganism and animal rights](/documentaries-about-veganism-and-animal-liberation).

@@ -17,7 +17,7 @@ Down is the insulating layer of soft feathers from birds such as ducks and geese
 
 Ceasing to wear a garment does not undo the original purchase or waste the money a second time. Discarding it does create a decision about the material and its remaining use. Buying secondhand, receiving a gift, or wearing something bought before becoming vegan changes the immediate transaction. It does not change the source of the material or the ethical concern about treating an animal’s body as clothing.
 
-Wearing a visible hide or fur can also communicate that the material is accepted or desirable. Imitation varies, and reuse alone does not prove an increase in demand for a particular product. The ethical concern includes the social meaning of the practice as well as whether money changes hands. See [social influence in fashion](/social-influence-in-fashion).
+Wearing a visible hide or fur can also communicate that the material is accepted or desirable. Imitation varies, and reuse alone does not prove an increase in demand for a particular product. The ethical concern includes the social meaning of the practice as well as whether money changes hands. See [Fashion trends](/social-influence-in-fashion).
 
 ## Reuse and alternatives
 

@@ -46,7 +46,7 @@ Animal exploitation can intersect with human injustice in the same industry or i
 
 ## Education, evidence, and accountability
 
-Education includes reading research and historical sources, learning from other vegans, and using documentary and investigative evidence to understand practices that are usually hidden. Films such as *Dominion* and *Earthlings* are examples of [List of vegan and animal rights documentaries](/documentaries-about-veganism-and-animal-liberation). Independent study and conversations with other vegans complement that material. Check who supplied footage, what it documents, and how broadly it supports a claim. Share evidence of animal abuse responsibly, apply what it teaches to the exploitation you can remove from your life, and help vegans and curious people understand the practices they encounter.
+Education includes reading research and historical sources, learning from other vegans, and using documentary and investigative evidence to understand practices that are usually hidden. Films such as *Dominion* and *Earthlings* are examples of [List of documentaries on veganism and animal rights](/documentaries-about-veganism-and-animal-liberation). Independent study and conversations with other vegans complement that material. Check who supplied footage, what it documents, and how broadly it supports a claim. Share evidence of animal abuse responsibly, apply what it teaches to the exploitation you can remove from your life, and help vegans and curious people understand the practices they encounter.
 
 ### Accountability and reuse of educational material
 

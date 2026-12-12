@@ -1,5 +1,5 @@
 ---
-title: Animal welfare marketing
+title: Animal welfare labelling
 description: Welfare claims, humane washing, and environmental claims on animal products.
 published: true
 editor: markdown

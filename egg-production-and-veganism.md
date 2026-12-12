@@ -80,7 +80,7 @@ Aquafaba, chickpea flour, tofu, flaxseed, chia seeds, starch-based binders and c
 
 In many laying-hen supply chains, male chicks have historically been killed because they do not lay eggs and laying breeds are less commercially useful for meat. Methods documented by the European Parliament Research Service include maceration and killing by gas. Whether other methods are permitted or used depends on the place, time, and rules in force. Cage-free and free-range claims concern how hens are raised and do not establish what happened at the hatchery. Some systems now use in-ovo sex determination or rear male chicks. Those changes affect when or whether chicks are killed. Egg production still uses hens for their reproductive output. [European Parliament Research Service, male chick culling](https://www.europarl.europa.eu/thinktank/en/document/EPRS_ATA%282022%29739246)
 
-Commercial incentives matter because laying breeds are selected for eggs and the industry often regards their male chicks as unprofitable. Discarding animals also raises questions about the resources used in breeding and hatchery operations. Environmental claims about alternative systems need comparisons with the same boundaries. See [animal welfare marketing](/animal-welfare-marketing).
+Commercial incentives matter because laying breeds are selected for eggs and the industry often regards their male chicks as unprofitable. Discarding animals also raises questions about the resources used in breeding and hatchery operations. Environmental claims about alternative systems need comparisons with the same boundaries. See [Animal welfare labelling](/animal-welfare-marketing).
 
 ## Backyard eggs and rescued hens
 

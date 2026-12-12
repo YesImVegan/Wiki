@@ -1,12 +1,12 @@
 ---
-title: Horse welfare in equestrianism
+title: Equestrianism
 description: The use of horses for riding, welfare, and animal autonomy.
 published: true
 editor: markdown
 tags: []
 ---
 
-Horseback riding is frequently described as recreation, sport, companionship or a mutually beneficial relationship. In [vegan ethics](/veganism), the use of a horse’s body for leisure or sport raises a question about the horse’s autonomy as well as their welfare.
+**Equestrianism** includes horseback riding for recreation, sport, and work. Riding is also described as companionship or a mutually beneficial relationship. In [vegan ethics](/veganism), the use of a horse’s body for leisure or sport raises a question about the horse’s autonomy as well as their welfare.
 
 ## Physical and behavioral consequences
 

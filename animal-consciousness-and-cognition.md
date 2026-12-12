@@ -12,7 +12,7 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Animal taxonomy and sentience](/animal-classification-sentience-and-ethics)
+- [Animal classification](/animal-classification-sentience-and-ethics)
 - [Invertebrates in animal ethics](/overlooked-animals-in-animal-ethics)
 - [Species lottery](/species-lottery)
 - [Animal sentience](/sentience-and-veganism)

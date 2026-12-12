@@ -22,7 +22,7 @@ citations_status: partially-verified
 - [Necessity in animal ethics](/necessity-and-preference-in-animal-use)
 - [Speciesism](/speciesism)
 - [Human privilege](/human-privilege)
-- [Animal taxonomy and sentience](/animal-classification-sentience-and-ethics)
+- [Animal classification](/animal-classification-sentience-and-ethics)
 - [Selective empathy](/selective-empathy)
 - [Animals as property](/animals-as-property)
 - [Animal sanctuaries](/animal-rescue-and-sanctuaries)

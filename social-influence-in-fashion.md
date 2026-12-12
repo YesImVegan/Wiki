@@ -1,12 +1,12 @@
 ---
-title: Social influence in fashion
+title: Fashion trends
 description: Social proof, imitation, status, and the ethics of normalising animal-derived clothing.
 published: true
 editor: markdown
 tags: []
 ---
 
-Clothing can communicate identity, group membership, and status. People may use clothing choices they see in their communities as evidence of what is common or acceptable. **Social proof** describes relying on others’ behaviour as a cue. A descriptive norm concerns what people appear to do, while an injunctive norm concerns what people appear to approve of. Observational learning and conformity help explain imitation, but fashion can also change through commercial promotion, subcultures, and people deliberately differentiating themselves.
+**Fashion trends** are styles that spread within or between groups. Clothing can communicate identity, group membership, and status. People may use clothing choices they see in their communities as evidence of what is common or acceptable. **Social proof** describes relying on others’ behaviour as a cue. A descriptive norm concerns what people appear to do, while an injunctive norm concerns what people appear to approve of. Observational learning and conformity help explain imitation, but fashion can also change through commercial promotion, subcultures, and people deliberately differentiating themselves.
 
 ## How trends spread
 

@@ -13,7 +13,7 @@ citations_status: partially-verified
 ## Related core concepts
 
 - [Animal sentience](/sentience-and-veganism)
-- [Animal taxonomy and sentience](/animal-classification-sentience-and-ethics)
+- [Animal classification](/animal-classification-sentience-and-ethics)
 - [Moral status of animals](/moral-agency-and-moral-patienthood)
 - [Necessity in animal ethics](/necessity-and-preference-in-animal-use)
 - [Speciesism in vegan communities](/speciesism-in-vegan-communities)

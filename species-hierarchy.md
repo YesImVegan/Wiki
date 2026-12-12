@@ -20,7 +20,7 @@ These rankings help explain how [speciesism](/speciesism) can lead people to giv
 - [Selective empathy](/selective-empathy)
 - [Species lottery](/species-lottery)
 - [Human privilege](/human-privilege)
-- [Animal taxonomy and sentience](/animal-classification-sentience-and-ethics)
+- [Animal classification](/animal-classification-sentience-and-ethics)
 - [Invertebrates in animal ethics](/overlooked-animals-in-animal-ethics)
 - [Moral consideration across species](/species-and-the-scope-of-animal-liberation)
 - [Animal ethics in conservation](/individual-animals-and-conservation)

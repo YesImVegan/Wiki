@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-CORE-05
-title: Animal taxonomy and sentience
+title: Animal classification
 primary_volume: 9
 source_status: user-concept
 review_status: needs-scientific-and-editorial-review
