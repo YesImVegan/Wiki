@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-CORE-06
-title: Overlooked animals in animal ethics
+title: Invertebrates in animal ethics
 primary_volume: 9
 source_status: user-concept-and-research-summary
 review_status: needs-scientific-review

@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-CORE-11
-title: Animal welfare and animal liberation
+title: Animal welfare reform
 primary_volume: 6
 source_status: user-concept-and-ethical-position
 review_status: needs-editorial-review

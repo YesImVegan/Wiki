@@ -30,7 +30,7 @@ The Vegan Society’s later formulation describes veganism as a philosophy and w
 
 Non-exploitation opposes treating animals as resources for human ends. It applies to direct uses such as breeding animals for sale, using them in experiments, confining them for display, or taking their eggs and milk. It also asks what a purchase supports and what alternatives are available. Animal liberation extends the same principle to the institutions that organize those practices.
 
-[Animal welfare and animal liberation](/animal-welfare-and-animal-liberation) address different questions. A welfare measure may reduce pain or improve conditions for individuals. Abolition ends an exploitative practice. A person can recognize an improvement while continuing to oppose the practice. Welfare reform, reduction, and “baby steps” all leave remaining exploitation open to the same ethical scrutiny and cannot serve as the movement’s endpoint.
+[Animal welfare reform](/animal-welfare-and-animal-liberation) address different questions. A welfare measure may reduce pain or improve conditions for individuals. Abolition ends an exploitative practice. A person can recognize an improvement while continuing to oppose the practice. Welfare reform, reduction, and “baby steps” all leave remaining exploitation open to the same ethical scrutiny and cannot serve as the movement’s endpoint.
 
 An animal’s need for assistance creates a reason to care for them. [Rescue and sanctuary](/animal-rescue-and-sanctuaries) aim to protect the individual and respect their needs. They do not grant a right to breed the animal, profit from their body, or use their dependence for entertainment.
 
@@ -46,7 +46,7 @@ Animal exploitation can intersect with human injustice in the same industry or i
 
 ## Education, evidence, and accountability
 
-Education includes reading research and historical sources, learning from other vegans, and using documentary and investigative evidence to understand practices that are usually hidden. Films such as *Dominion* and *Earthlings* are examples of [documentaries about veganism and animal liberation](/documentaries-about-veganism-and-animal-liberation). Independent study and conversations with other vegans complement that material. Check who supplied footage, what it documents, and how broadly it supports a claim. Share evidence of animal abuse responsibly, apply what it teaches to the exploitation you can remove from your life, and help vegans and curious people understand the practices they encounter.
+Education includes reading research and historical sources, learning from other vegans, and using documentary and investigative evidence to understand practices that are usually hidden. Films such as *Dominion* and *Earthlings* are examples of [List of vegan and animal rights documentaries](/documentaries-about-veganism-and-animal-liberation). Independent study and conversations with other vegans complement that material. Check who supplied footage, what it documents, and how broadly it supports a claim. Share evidence of animal abuse responsibly, apply what it teaches to the exploitation you can remove from your life, and help vegans and curious people understand the practices they encounter.
 
 ### Accountability and reuse of educational material
 
@@ -55,7 +55,7 @@ Animal liberation takes priority over status, recognition, and pride. Reconsider
 ## See also
 
 - [Vegan](/vegan)
-- [Ethics of animal liberation](/ethics-of-animal-liberation)
-- [Sentience and veganism](/sentience-and-veganism)
+- [Animal ethics](/ethics-of-animal-liberation)
+- [Animal sentience](/sentience-and-veganism)
 - [Donald Watson](/donald-watson)
-- [Vegetarianism and veganism](/vegetarianism-and-veganism)
+- [Vegetarianism](/vegetarianism-and-veganism)

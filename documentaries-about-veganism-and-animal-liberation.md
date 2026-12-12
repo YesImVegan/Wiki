@@ -1,5 +1,5 @@
 ---
-title: Documentaries about veganism and animal liberation
+title: List of vegan and animal rights documentaries
 description: Documentaries on animal exploitation, captivity, environmental impacts, and plant-based diets.
 published: true
 editor: markdown

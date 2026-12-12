@@ -1,5 +1,5 @@
 ---
-title: Egg production and veganism
+title: Egg production
 description: Commercial and backyard eggs, hatchery culling, the needs of hens, and alternatives.
 published: true
 editor: markdown

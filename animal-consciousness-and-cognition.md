@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-VOL-09
-title: Animal consciousness and cognition
+title: Animal cognition
 volume: 9
 status: staged-for-review
 source_status: recovered-manuscript
@@ -12,12 +12,12 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Animal classification, sentience and ethics](/animal-classification-sentience-and-ethics)
-- [Overlooked animals in animal ethics](/overlooked-animals-in-animal-ethics)
+- [Animal taxonomy and sentience](/animal-classification-sentience-and-ethics)
+- [Invertebrates in animal ethics](/overlooked-animals-in-animal-ethics)
 - [Species lottery](/species-lottery)
-- [Sentience and veganism](/sentience-and-veganism)
-- [Individual animals and conservation](/individual-animals-and-conservation)
-- [Moral agency and moral patienthood](/moral-agency-and-moral-patienthood)
+- [Animal sentience](/sentience-and-veganism)
+- [Animal ethics in conservation](/individual-animals-and-conservation)
+- [Moral status of animals](/moral-agency-and-moral-patienthood)
 - [Equal consideration of interests](/equal-consideration-of-interests)
 
 ## Research sources

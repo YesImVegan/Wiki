@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-CORE-15
-title: Necessity and preference in animal use
+title: Necessity in animal ethics
 primary_volume: 6
 source_status: user-concept-and-ethical-framework
 review_status: needs-medical-veterinary-and-editorial-review

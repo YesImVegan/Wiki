@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-VOL-06
-title: Ethics of animal liberation
+title: Animal ethics
 volume: 6
 status: staged-for-review
 source_status: recovered-manuscript
@@ -13,19 +13,19 @@ citations_status: partially-verified
 ## Related core concepts
 
 - [Species lottery](/species-lottery)
-- [Sentience and veganism](/sentience-and-veganism)
-- [Species and the scope of animal liberation](/species-and-the-scope-of-animal-liberation)
-- [Individual animals and conservation](/individual-animals-and-conservation)
-- [Animal welfare and animal liberation](/animal-welfare-and-animal-liberation)
-- [Moral agency and moral patienthood](/moral-agency-and-moral-patienthood)
+- [Animal sentience](/sentience-and-veganism)
+- [Moral consideration across species](/species-and-the-scope-of-animal-liberation)
+- [Animal ethics in conservation](/individual-animals-and-conservation)
+- [Animal welfare reform](/animal-welfare-and-animal-liberation)
+- [Moral status of animals](/moral-agency-and-moral-patienthood)
 - [Equal consideration of interests](/equal-consideration-of-interests)
-- [Necessity and preference in animal use](/necessity-and-preference-in-animal-use)
+- [Necessity in animal ethics](/necessity-and-preference-in-animal-use)
 - [Speciesism](/speciesism)
 - [Human privilege](/human-privilege)
-- [Animal classification, sentience and ethics](/animal-classification-sentience-and-ethics)
+- [Animal taxonomy and sentience](/animal-classification-sentience-and-ethics)
 - [Selective empathy](/selective-empathy)
 - [Animals as property](/animals-as-property)
-- [Animal rescue and sanctuaries](/animal-rescue-and-sanctuaries)
+- [Animal sanctuaries](/animal-rescue-and-sanctuaries)
 - [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 
 MORAL PHILOSOPHY · ANIMAL RIGHTS · ABOLITIONISM · HUMAN PRIVILEGE · AUTONOMY · ETHICAL CONSISTENCY

@@ -19,7 +19,7 @@ The Worker Rights Consortium investigated garment production and severance after
 
 ## Environmental impacts and materials
 
-Apparel and footwear can involve manufacturing emissions, fuel for transport, solid waste, solvents and other chemicals, and impacts associated with producing the materials. Nike publishes metrics for carbon, manufacturing waste and chemical management. Check what sites and suppliers the metric covers and what, if anything, received independent assurance. The existence of a supplier standard does not establish implementation at every factory. For shoes or clothing, check the actual materials, including leather, trims and adhesives. [Nike FY24 sustainability data](https://nmp.about.nike.com/originals/about/prod/f37dfe60-0341-4db1-8ab9-6156da717313/FY24-NIKE%2C-Inc.-Sustainability-Data.pdf#page=24) · [Animal-derived ingredients and processing aids](/animal-derived-ingredients-and-processing-aids)
+Apparel and footwear can involve manufacturing emissions, fuel for transport, solid waste, solvents and other chemicals, and impacts associated with producing the materials. Nike publishes metrics for carbon, manufacturing waste and chemical management. Check what sites and suppliers the metric covers and what, if anything, received independent assurance. The existence of a supplier standard does not establish implementation at every factory. For shoes or clothing, check the actual materials, including leather, trims and adhesives. [Nike FY24 sustainability data](https://nmp.about.nike.com/originals/about/prod/f37dfe60-0341-4db1-8ab9-6156da717313/FY24-NIKE%2C-Inc.-Sustainability-Data.pdf#page=24) · [Animal-derived ingredients](/animal-derived-ingredients-and-processing-aids)
 
 ## Sponsorship and product responsibility
 

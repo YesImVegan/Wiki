@@ -1,5 +1,5 @@
 ---
-title: Honey and veganism
+title: Honey production
 description: Honey production, the use of bees, and alternatives to honey.
 published: true
 editor: markdown

@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-CORE-16
-title: Animal rescue and sanctuaries
+title: Animal sanctuaries
 primary_volume: 11
 source_status: user-concept-and-research-summary
 review_status: needs-animal-care-and-editorial-review

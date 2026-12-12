@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-CORE-09
-title: Individual animals and conservation
+title: Animal ethics in conservation
 primary_volume: 6
 source_status: user-concept-and-research-summary
 review_status: needs-scientific-and-editorial-review

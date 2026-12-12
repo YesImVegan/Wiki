@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-CORE-12
-title: Moral agency and moral patienthood
+title: Moral status of animals
 primary_volume: 6
 source_status: user-concept-and-philosophical-framework
 review_status: needs-philosophical-review

@@ -12,10 +12,10 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Sentience and veganism](/sentience-and-veganism)
-- [Animal classification, sentience and ethics](/animal-classification-sentience-and-ethics)
-- [Moral agency and moral patienthood](/moral-agency-and-moral-patienthood)
-- [Necessity and preference in animal use](/necessity-and-preference-in-animal-use)
+- [Animal sentience](/sentience-and-veganism)
+- [Animal taxonomy and sentience](/animal-classification-sentience-and-ethics)
+- [Moral status of animals](/moral-agency-and-moral-patienthood)
+- [Necessity in animal ethics](/necessity-and-preference-in-animal-use)
 - [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 
 BIOLOGY · NUTRITION · AGRICULTURE · ETHICS · TECHNOLOGY · ECONOMICS · RELIGION · ADVOCACY
@@ -1179,5 +1179,5 @@ We must evaluate the argument in context.
 - [Leslie Cross — Veganism Defined, 1951](https://gentleworld.org/veganism-defined-written-by-leslie-cross-1951/)
 
 ## See also
-- [Incidental harm and animal exploitation](/incidental-harm-and-animal-exploitation)
+- [Incidental harm to animals](/incidental-harm-and-animal-exploitation)
 - [Veganic agriculture](/veganic-agriculture)

@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-CORE-07
-title: Species and the scope of animal liberation
+title: Moral consideration across species
 primary_volume: 6
 source_status: user-concept-and-ethical-position
 review_status: needs-editorial-review

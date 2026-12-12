@@ -20,4 +20,4 @@ Bananas illustrate why the scope matters. Fairtrade International publishes bana
 
 ## Relationship to veganism
 
-Fairtrade concerns trading and production standards, including issues that affect people working in supply chains. A Fairtrade mark does not establish that a product meets a vegan standard. Ingredient origin, processing aids, and the use of animals are separate questions. See [animal-derived ingredients and processing aids](/animal-derived-ingredients-and-processing-aids) and [veganwashing](/veganwashing).
+Fairtrade concerns trading and production standards, including issues that affect people working in supply chains. A Fairtrade mark does not establish that a product meets a vegan standard. Ingredient origin, processing aids, and the use of animals are separate questions. See [Animal-derived ingredients](/animal-derived-ingredients-and-processing-aids) and [veganwashing](/veganwashing).

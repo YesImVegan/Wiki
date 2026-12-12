@@ -1,5 +1,5 @@
 ---
-title: Ethics of horseback riding
+title: Horse welfare in equestrianism
 description: The use of horses for riding, welfare, and animal autonomy.
 published: true
 editor: markdown

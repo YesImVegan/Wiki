@@ -2,7 +2,7 @@
 published: true
 editor: markdown
 canonical_id: YIV-CORE-04
-title: Sentience and veganism
+title: Animal sentience
 primary_volume: 6
 source_status: user-concept-and-ethical-position
 review_status: needs-scientific-and-editorial-review

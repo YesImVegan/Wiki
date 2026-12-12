@@ -1,5 +1,5 @@
 ---
-title: Dairy production and veganism
+title: Dairy farming
 description: Dairy farming, calf separation, animal welfare, and the evidence about milk and human nutrition.
 published: true
 editor: markdown
@@ -116,4 +116,4 @@ The claim that drinking milk causes osteoporosis by leaching calcium from bones 
 
 ## Environmental impacts
 
-Environmental comparisons can include greenhouse gases, land use, water withdrawal and pollution. Dairy and plant drinks have different production chains. Results depend on the crop or animal system, where it is produced, and what the comparison holds equal. See [vegan living](/vegan-living), [vegetarianism and veganism](/vegetarianism-and-veganism), and [animal-derived ingredients and processing aids](/animal-derived-ingredients-and-processing-aids).
+Environmental comparisons can include greenhouse gases, land use, water withdrawal and pollution. Dairy and plant drinks have different production chains. Results depend on the crop or animal system, where it is produced, and what the comparison holds equal. See [vegan living](/vegan-living), [Vegetarianism](/vegetarianism-and-veganism), and [Animal-derived ingredients](/animal-derived-ingredients-and-processing-aids).

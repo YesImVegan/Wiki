@@ -24,7 +24,7 @@ The company’s 2025 filings distinguish the parent company from its bottling pa
 
 [Food Standards Australia New Zealand, historical assessment of phytosterols in fruit juice](https://www.foodstandards.gov.au/sites/default/files/food-standards-code/applications/Documents/IAR_A604_Phytosterol_%20in_Fruit_Juice_drinks.pdf) · [Vegetarian Resource Group, 2007 product report](https://www.vrg.org/vrgnews/2007nov.htm) · [FDA, colour additives](https://www.fda.gov/food/color-additives-information-consumers/color-additives-foods)
 
-The historical orange-juice leads should not be generalized to all Minute Maid or Tropicana products. See [PepsiCo](/pepsico) for the Tropicana brands relationship and [animal-derived ingredients and processing aids](/animal-derived-ingredients-and-processing-aids) for ingredient verification.
+The historical orange-juice leads should not be generalized to all Minute Maid or Tropicana products. See [PepsiCo](/pepsico) for the Tropicana brands relationship and [Animal-derived ingredients](/animal-derived-ingredients-and-processing-aids) for ingredient verification.
 
 ## Labour and human rights
 

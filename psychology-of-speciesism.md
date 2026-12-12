@@ -14,7 +14,7 @@ citations_status: partially-verified
 
 - [Speciesism](/speciesism)
 - [Selective empathy](/selective-empathy)
-- [Systems of animal exploitation](/systems-of-animal-exploitation)
+- [Institutional animal exploitation](/systems-of-animal-exploitation)
 - [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 
 COGNITIVE DISSONANCE · MORAL DISENGAGEMENT · SELECTIVE EMPATHY · MOTIVATED REASONING · THE MEAT PARADOX

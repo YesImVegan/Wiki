@@ -14,9 +14,9 @@ citations_status: partially-verified
 
 - [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 - [Species lottery](/species-lottery)
-- [Species and the scope of animal liberation](/species-and-the-scope-of-animal-liberation)
-- [Animal welfare and animal liberation](/animal-welfare-and-animal-liberation)
-- [Animal rescue and sanctuaries](/animal-rescue-and-sanctuaries)
+- [Moral consideration across species](/species-and-the-scope-of-animal-liberation)
+- [Animal welfare reform](/animal-welfare-and-animal-liberation)
+- [Animal sanctuaries](/animal-rescue-and-sanctuaries)
 
 ## Research sources
 
@@ -1095,4 +1095,4 @@ These definitions are working encyclopedia entries. Some have broader meanings o
 - [Faunalytics — Advocate Retention](https://faunalytics.org/advocate-retention/)
 - [Animal Charity Evaluators — Theories of Change](https://animalcharityevaluators.org/research/methodology/theories-of-change/)
 
-See also [documentaries about veganism and animal liberation](/documentaries-about-veganism-and-animal-liberation).
+See also [List of vegan and animal rights documentaries](/documentaries-about-veganism-and-animal-liberation).

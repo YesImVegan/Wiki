@@ -1,5 +1,5 @@
 ---
-title: Examples of speciesist language
+title: List of speciesist expressions
 description: Extended examples and source leads on speciesist language.
 published: true
 editor: markdown

@@ -1,5 +1,5 @@
 ---
-title: Animal-derived ingredients and processing aids
+title: Animal-derived ingredients
 description: Animal-derived ingredients, coatings, and processing aids and how to identify them.
 published: true
 editor: markdown

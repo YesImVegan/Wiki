@@ -20,7 +20,7 @@ An ingredient claim, a certification and a company-wide ethical commitment answe
 
 Increasing the availability of plant-based foods can be useful, but increased sales are not synonymous with animal liberation. The ethical objection is that a compassionate image can obscure the continued use of animals in other parts of the business. Corporate ownership and product development illustrate different issues. [Field Roast](/field-roast) belongs to a group that also sells meat, while the [Impossible Foods case](/impossible-foods-animal-testing) involves documented animal studies during ingredient development. Either case requires looking at what the marketing actually claims. Processing and nutritional properties also need their own evidence. An ethical criticism of market conduct does not establish whether a particular food is healthy. Supporting independent vegan businesses, grassroots organisations, and animal liberation advocacy can address goals that grocery purchases alone cannot achieve. Animal testing for a new food product is incompatible with the principle of non-exploitation.
 
-Related topics include [plant-based capitalism](/plant_based_capitalism) and [animal welfare and animal liberation](/animal-welfare-and-animal-liberation).
+Related topics include [plant-based capitalism](/plant_based_capitalism) and [Animal welfare reform](/animal-welfare-and-animal-liberation).
 
 ## References and further reading
 

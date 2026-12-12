@@ -12,13 +12,13 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Animal rescue and sanctuaries](/animal-rescue-and-sanctuaries)
-- [Sentience and veganism](/sentience-and-veganism)
-- [Overlooked animals in animal ethics](/overlooked-animals-in-animal-ethics)
-- [Species and the scope of animal liberation](/species-and-the-scope-of-animal-liberation)
+- [Animal sanctuaries](/animal-rescue-and-sanctuaries)
+- [Animal sentience](/sentience-and-veganism)
+- [Invertebrates in animal ethics](/overlooked-animals-in-animal-ethics)
+- [Moral consideration across species](/species-and-the-scope-of-animal-liberation)
 - [Selective empathy](/selective-empathy)
 - [Equal consideration of interests](/equal-consideration-of-interests)
-- [Necessity and preference in animal use](/necessity-and-preference-in-animal-use)
+- [Necessity in animal ethics](/necessity-and-preference-in-animal-use)
 
 NUTRITION · FOOD · INGREDIENTS · CLOTHING · COSMETICS · MEDICINE · TECHNOLOGY · RESCUE · ETHICAL CONSUMPTION
 

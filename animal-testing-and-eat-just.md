@@ -1,5 +1,5 @@
 ---
-title: Animal testing and Eat Just
+title: Eat Just animal-testing allegations
 description: What public records establish about alleged animal testing in the development of JUST Egg.
 published: true
 editor: markdown
