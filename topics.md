@@ -41,7 +41,6 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Institutional speciesism](/institutional-speciesism)
 - [Kraft Heinz](/kraft-heinz)
 - [List of documentaries on veganism and animal rights](/list-of-documentaries-on-veganism-and-animal-rights)
-- [List of speciesist expressions](/list-of-speciesist-expressions)
 - [Meat paradox](/meat-paradox)
 - [Mondelēz International](/mondelez-international)
 - [Nestlé](/nestle)
