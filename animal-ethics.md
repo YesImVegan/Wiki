@@ -14,17 +14,11 @@ citations_status: partially-verified
 
 - [Species lottery](/species-lottery)
 - [Animal sentience](/animal-sentience)
-- [Moral consideration across species](/moral-consideration-across-species)
-- [Animal ethics in conservation](/animal-ethics-in-conservation)
-- [Animal welfare reform](/animal-welfare-reform)
-- [Moral status of animals](/moral-status-of-animals)
-- [Equal consideration of interests](/equal-consideration-of-interests)
-- [Necessity in animal ethics](/necessity-in-animal-ethics)
 - [Speciesism](/speciesism)
 - [Human privilege](/human-privilege)
-- [Animal classification](/animal-classification)
+- [Animal classification](/animal-sentience#classification-and-evidence)
 - [Selective empathy](/selective-empathy)
-- [Animals as property](/animals-as-property)
+- [Animals as property](/institutional-speciesism#animals-as-property)
 - [Animal sanctuaries](/animal-sanctuaries)
 - [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 
@@ -453,6 +447,10 @@ The encyclopedia should preserve these distinctions rather than treating every p
 ## **6. Animal welfare versus animal liberation**
 
 
+## Animal welfare reform
+
+Welfare reforms can reduce suffering or improve conditions for individuals. To assess their effects, distinguish changes in treatment, regulation of animal use, reductions in demand, the end of a specific practice, and the abolition of an institution. Improvements in treatment can coexist with ownership, confinement, breeding, commodification, and killing.
+
 ## **Animal welfare**
 
 How should animals be treated while humans use them?
@@ -715,6 +713,14 @@ However, the biological definition of an animal alone does not prove a particula
 
 The principle of non-exploitation applies to all animals, including species whose subjective experience remains uncertain.
 
+## Moral agency and patienthood
+
+Moral agency is the capacity to understand and act on moral responsibilities. Moral patienthood concerns whether someone can be owed moral consideration. An animal may be owed duties regardless of their ability to exercise moral responsibility. Moral status, sentience, rights, and legal personhood are distinct concepts whose relationships depend on the philosophical or legal framework involved.
+
+## Equal consideration of interests
+
+The principle of equal consideration gives comparable interests comparable weight across species. Different needs, capacities, environments, and relationships of dependency can justify different care, duties, or rights. Philosophers disagree about which interests and beings a theory covers.
+
 ## **11. Equal consideration versus identical treatment**
 
 Species equality does not mean that every individual should receive exactly the same treatment.
@@ -873,6 +879,18 @@ This is especially useful for understanding rescue.
 Ending commercial animal breeding does not mean abandoning animals who already exist and depend on human care.
 
 **Liberation includes responsibility for the consequences of past exploitation.**
+
+## Necessity and preference
+
+Survival, coercion, medical requirements, and unavoidable circumstances differ from taste, convenience, tradition, recreation, and profit. Genuine barriers matter to the individual decision. Exceptions for such circumstances cannot justify ordinary exploitation where workable alternatives exist. Medical, nutritional, and veterinary cases should be assessed with evidence relevant to the individual and the circumstances.
+
+## Conflicts between animals’ interests
+
+Non-exploitation applies across species. Benefits to humans or to other animals do not settle whether an arrangement is justified. Examples include prey animals used to feed rescued carnivores, harms caused in wildlife rescue or conservation, and species assigned a sacrificial role in research or agriculture. Assess the lives and interests of all animals affected and the feasible alternatives. In rescue, the nutritional and care needs of animals already dependent on humans remain part of that assessment.
+
+## Conservation and individual animals
+
+Conservation can prioritise biodiversity, extinction prevention, population viability, and ecosystem function. Individual-centred animal ethics asks how an intervention affects the animals involved. Conflicts arise in lethal population management, captive breeding, invasive-species control, and relocation. Population-level benefits are one part of the assessment, alongside the affected individuals, necessity, alternatives, uncertainty, consequences, and accountability. Compassionate conservation is one approach to these questions and has attracted both arguments in its favour and criticism.
 
 ## **15. Necessity, survival and unavoidable harm**
 

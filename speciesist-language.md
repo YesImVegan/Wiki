@@ -15,7 +15,7 @@ Speciesist language includes expressions and terminology that demean animals, re
 ## Related core concepts
 
 - [Speciesism](/speciesism)
-- [Institutional animal exploitation](/institutional-animal-exploitation)
+- [Institutional animal exploitation](/institutional-speciesism#institutional-practices)
 
 See [List of speciesist expressions](/list-of-speciesist-expressions) for a longer collection of expressions and alternatives.
 

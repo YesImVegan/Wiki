@@ -14,11 +14,11 @@ citations_status: partially-verified
 
 - [Animal sanctuaries](/animal-sanctuaries)
 - [Animal sentience](/animal-sentience)
-- [Invertebrates in animal ethics](/invertebrates-in-animal-ethics)
-- [Moral consideration across species](/moral-consideration-across-species)
+- [Invertebrates in animal ethics](/animal-sentience#evidence-across-animal-groups)
+- [Moral consideration across species](/animal-ethics#conflicts-between-animals-interests)
 - [Selective empathy](/selective-empathy)
-- [Equal consideration of interests](/equal-consideration-of-interests)
-- [Necessity in animal ethics](/necessity-in-animal-ethics)
+- [Equal consideration of interests](/animal-ethics#equal-consideration-of-interests)
+- [Necessity in animal ethics](/animal-ethics#necessity-and-preference)
 
 NUTRITION · FOOD · INGREDIENTS · CLOTHING · COSMETICS · MEDICINE · TECHNOLOGY · RESCUE · ETHICAL CONSUMPTION
 

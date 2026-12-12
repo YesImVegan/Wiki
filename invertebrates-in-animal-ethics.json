@@ -1,0 +1,12 @@
+{
+  "title": "Redirect to Evidence across animal groups",
+  "description": "",
+  "published": true,
+  "tags": [],
+  "editor": "redirect",
+  "content": {
+    "kind": "page",
+    "target": "/animal-sentience#evidence-across-animal-groups",
+    "showInterstitial": false
+  }
+}

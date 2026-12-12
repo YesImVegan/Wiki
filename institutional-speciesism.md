@@ -13,10 +13,8 @@ citations_status: partially-verified
 ## Related core concepts
 
 - [Human privilege](/human-privilege)
-- [Institutional animal exploitation](/institutional-animal-exploitation)
-- [Animals as property](/animals-as-property)
 - [Speciesism](/speciesism)
-- [Animal ethics in conservation](/animal-ethics-in-conservation)
+- [Animal ethics in conservation](/animal-ethics#conservation-and-individual-animals)
 
 LAW · ECONOMICS · EDUCATION · SCIENCE · RELIGION · GOVERNMENT · INSTITUTIONS
 
@@ -48,6 +46,22 @@ The system can reproduce the underlying assumptions through ordinary institution
 Our central investigation:
 
 **How do human institutions transform the exploitation of other animals from an ethical choice into an apparently normal, legally recognized, economically incentivized and culturally inherited practice?**
+
+## Animals as property
+
+Laws can classify animals as property and regulate the powers of owners. Legal classification, rights and protections, practical control, moral status, and ethical permission to use an animal are distinct. The details of ownership and statutory protection vary by jurisdiction and period.
+
+## Institutional practices
+
+One way to compare institutions is to examine five practices that can sustain exploitation.
+
+1. **Classification.** Animals are assigned categories such as livestock, pest, research subject, companion, or entertainment animal.
+2. **Claims.** People or organisations assert ownership, entitlement, jurisdiction, or control.
+3. **Control.** Institutions manage movement, reproduction, behaviour, living conditions, or access to an animal’s body.
+4. **Extraction.** They obtain flesh, secretions, labour, knowledge, entertainment, money, or other benefits.
+5. **Disposal or replacement.** Animals may be removed, sold, killed, or replaced when they cease to serve an institution’s purpose.
+
+This is a framework for comparing institutional practices. The sequence and outcomes vary by industry and individual. [Psychology of speciesism](/psychology-of-speciesism) examines how people come to accept and defend those practices.
 
 ## **1. Law: animals as property, commodities and legal subjects**
 

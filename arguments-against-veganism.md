@@ -13,9 +13,9 @@ citations_status: partially-verified
 ## Related core concepts
 
 - [Animal sentience](/animal-sentience)
-- [Animal classification](/animal-classification)
-- [Moral status of animals](/moral-status-of-animals)
-- [Necessity in animal ethics](/necessity-in-animal-ethics)
+- [Animal classification](/animal-sentience#classification-and-evidence)
+- [Moral status of animals](/animal-ethics#moral-agency-and-patienthood)
+- [Necessity in animal ethics](/animal-ethics#necessity-and-preference)
 - [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 
 BIOLOGY · NUTRITION · AGRICULTURE · ETHICS · TECHNOLOGY · ECONOMICS · RELIGION · ADVOCACY

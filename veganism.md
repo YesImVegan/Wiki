@@ -30,7 +30,7 @@ The Vegan Society’s later formulation describes veganism as a philosophy and w
 
 Non-exploitation opposes treating animals as resources for human ends. It applies to direct uses such as breeding animals for sale, using them in experiments, confining them for display, or taking their eggs and milk. It also asks what a purchase supports and what alternatives are available. Animal liberation extends the same principle to the institutions that organize those practices.
 
-[Animal welfare reform](/animal-welfare-reform) address different questions. A welfare measure may reduce pain or improve conditions for individuals. Abolition ends an exploitative practice. A person can recognize an improvement while continuing to oppose the practice. Welfare reform, reduction, and “baby steps” all leave remaining exploitation open to the same ethical scrutiny and cannot serve as the movement’s endpoint.
+[Animal welfare reform](/animal-ethics#animal-welfare-reform) address different questions. A welfare measure may reduce pain or improve conditions for individuals. Abolition ends an exploitative practice. A person can recognize an improvement while continuing to oppose the practice. Welfare reform, reduction, and “baby steps” all leave remaining exploitation open to the same ethical scrutiny and cannot serve as the movement’s endpoint.
 
 An animal’s need for assistance creates a reason to care for them. [Rescue and sanctuary](/animal-sanctuaries) aim to protect the individual and respect their needs. They do not grant a right to breed the animal, profit from their body, or use their dependence for entertainment.
 
@@ -38,7 +38,7 @@ An animal’s need for assistance creates a reason to care for them. [Rescue and
 
 Animal-exploitation apologism defends or excuses exploitation, including when it presents a practice as humane, natural, economically important, or unavoidable. These claims call for distinct questions. What happens to the animals? Is the practice actually necessary in this case? Who benefits, who bears the harm, and what could replace it? The animals who experience captivity, exploitation, and loss of liberty are the ones harmed by those practices. The comfort of people who benefit from them, including the comfort of advocates themselves, should not determine whether evidence of exploitation is made visible.
 
-[Coercion, necessity, and preference](/necessity-in-animal-ethics) matter when judging what choices a person has. A person facing violence or urgently needing treatment for which no viable vegan alternative exists is in a different position from a person choosing a discretionary product or activity. The practical response is to avoid the animal use that can be avoided and work to remove the barriers that keep the other uses in place.
+[Coercion, necessity, and preference](/animal-ethics#necessity-and-preference) matter when judging what choices a person has. A person facing violence or urgently needing treatment for which no viable vegan alternative exists is in a different position from a person choosing a discretionary product or activity. The practical response is to avoid the animal use that can be avoided and work to remove the barriers that keep the other uses in place.
 
 ## Intersectionality and animal-centred advocacy
 

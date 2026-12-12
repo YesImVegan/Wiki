@@ -1,0 +1,12 @@
+{
+  "title": "Redirect to Conservation and individual animals",
+  "description": "",
+  "published": true,
+  "tags": [],
+  "editor": "redirect",
+  "content": {
+    "kind": "page",
+    "target": "/animal-ethics#conservation-and-individual-animals",
+    "showInterstitial": false
+  }
+}

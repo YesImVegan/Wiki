@@ -14,8 +14,8 @@ citations_status: partially-verified
 
 - [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 - [Species lottery](/species-lottery)
-- [Moral consideration across species](/moral-consideration-across-species)
-- [Animal welfare reform](/animal-welfare-reform)
+- [Moral consideration across species](/animal-ethics#conflicts-between-animals-interests)
+- [Animal welfare reform](/animal-ethics#animal-welfare-reform)
 - [Animal sanctuaries](/animal-sanctuaries)
 
 ## Research sources
