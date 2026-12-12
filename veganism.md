@@ -10,15 +10,35 @@ tags: [veganism]
 
 Veganism concerns how humans relate to other animals in food, clothing, research, entertainment, labour, breeding, and other areas of life. Its practical expression is the refusal of animal exploitation. Its wider aim is **animal liberation**: an end to the practices and institutions that use animals for human purposes. The article on [being vegan](/vegan) explains how that principle applies to everyday choices.
 
-## Core concepts
+## Speciesism and human privilege
 
-- **[Speciesism](/speciesism).** Other animals are individuals with lives and interests of their own. Species membership, usefulness, and familiarity do not decide whether those interests deserve consideration.
-- **[Human privilege](/human-privilege).** Humans can benefit from laws, markets, and customs that give them control over other animals’ bodies, movement, and reproduction. Those advantages help explain why exploitation can appear ordinary to people who benefit from it.
-- **[Non-exploitation and animal welfare](/animal-welfare-and-animal-liberation).** Welfare measures can improve conditions for animals while their use continues. The abolitionist aim is to end the use. Appeals to tradition, convenience, profit, or human discomfort do not justify exploitation.
-- **[Intersectionality and animal liberation](/animal-liberation-advocacy).** Vegan advocacy can examine how animal exploitation intersects with injustices affecting humans. Its subject remains the treatment and liberation of other animals, including where there is no immediate human benefit from ending a practice.
-- **[Education and advocacy](/animal-liberation-advocacy).** Investigation, firsthand documentation, research, and discussion help make exploitation visible. Claims should be open to correction, and public credit should serve the work rather than displace attention from the animals.
+[Speciesism](/speciesism) gives animals’ comparable interests different weight because of their species. In many settings an animal’s assigned role also changes whose interests count: a rabbit can be cared for as a companion, bred for food, or used in a laboratory. Animals have their own interests in bodily integrity, freedom, and how they live. Their value does not depend on what people can obtain from them. Language that reduces them to stock, ingredients, or amusements can hide the individual affected.
 
-The principle also informs how people respond to [necessity and coercion](/necessity-and-preference-in-animal-use). Whether someone has a viable option matters when assessing an action. The aim is to end avoidable exploitation and build alternatives where choices are constrained.
+[Human privilege](/human-privilege) describes the advantages humans receive from arrangements that give them authority over other animals. Property systems, breeding practices, commercial industries, and cultural customs can allow humans to control animals’ movement, reproduction, labour, and lives. Seeing those arrangements from the animal’s position makes visible costs that can disappear from a consumer’s account of a product or service.
+
+## Non-exploitation and animal liberation
+
+Non-exploitation opposes treating animals as resources for human ends. It applies to direct uses such as breeding animals for sale, using them in experiments, confining them for display, or taking their eggs and milk. It also asks what a purchase supports and what alternatives are available. Animal liberation extends the same principle to the institutions that organize those practices.
+
+[Animal welfare and animal liberation](/animal-welfare-and-animal-liberation) address different questions. A welfare measure may reduce pain or improve conditions for individuals. Abolition ends an exploitative practice. A person can recognize an improvement while continuing to oppose the practice, and a reduction in consumption leaves the remaining exploitation open to the same ethical scrutiny.
+
+An animal’s need for assistance creates a reason to care for them. [Rescue and sanctuary](/animal-rescue-and-sanctuaries) aim to protect the individual and respect their needs. They do not grant a right to breed the animal, profit from their body, or use their dependence for entertainment.
+
+## Justifications, necessity, and access
+
+Animal-exploitation apologism defends or excuses exploitation, including when it presents a practice as humane, natural, economically important, or unavoidable. These claims call for distinct questions. What happens to the animals? Is the practice actually necessary in this case? Who benefits, who bears the harm, and what could replace it? Distinguish the interests of animals who experience captivity or violence from the social discomfort that may come with confronting those practices.
+
+[Coercion, necessity, and preference](/necessity-and-preference-in-animal-use) matter when judging what choices a person has. A person facing violence or urgently needing treatment for which no viable vegan alternative exists is in a different position from a person choosing a discretionary product or activity. The practical response is to avoid the animal use that can be avoided and work to remove the barriers that keep the other uses in place.
+
+## Intersectionality and animal-centred advocacy
+
+Animal exploitation can intersect with human injustice in the same industry or institution, including through labour, access to resources, and who is exposed to harm. Taking those connections seriously helps explain how systems persist and what effective change requires. [Animal liberation advocacy](/animal-liberation-advocacy) keeps the interests of other animals central, including when ending exploitation yields no immediate benefit for humans.
+
+## Education, evidence, and accountability
+
+Education includes reading research and historical sources, learning from other vegans, and using documentary and investigative evidence to understand practices that are usually hidden. Films such as *Dominion* and *Earthlings* are examples of advocacy documentaries. Check who supplied footage, what it documents, and how broadly it supports a claim. Share evidence and help interested people identify where they can remove exploitation from their lives.
+
+Advocacy benefits from openly correcting mistakes, updating practices when new information exposes harm, and sharing materials that others can improve or adapt when their terms allow. Credit can help readers trace a resource to its source. Public visibility, status, or personal credit should serve the work. They do not decide whose role matters. Living as a vegan does not require taking a public role.
 
 ## History and definition
 

@@ -11,9 +11,11 @@ tags: []
 
 ## Mission
 
-YesImVegan works to make veganism a clearer, more visible, and unapologetic voice for animal liberation. The project challenges speciesism, supports vegans, and develops resources activists can use and share. Its priorities include consistent visual design, research-based articles and graphics, practical nutrition education, and satire that exposes common defences of exploitation. The animals and what happens to them are the focus.
+YesImVegan works to make veganism a clearer, more visible, and unapologetic voice for animal liberation. The project challenges speciesism, supports vegans, and gives activists material they can use and share. Its focus is what happens to animals and what it takes to end their exploitation.
 
-Living as a vegan matters in its own right. People also contribute through public outreach, conversations, sharing resources, rescue and sanctuary work, and documenting or investigating exploitation.
+The project’s priorities include consistent visual design and higher-quality educational graphics, more research-driven resources, focused explanations of speciesism, practical nutrition education, and material for outreach. Humor and satire can expose rationalizations and respond to bad-faith arguments while keeping attention on the animals.
+
+Living as a vegan matters in its own right. People contribute in different ways: street outreach, online discussions, good-faith conversations, nutrition education, sharing resources, rescue and sanctuary work, investigations, and documenting exploitation. Public recognition and a visible campaign role are optional.
 
 ## Explore the wiki
 
