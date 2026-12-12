@@ -1,0 +1,19 @@
+---
+title: Tofurky
+description: The plant-based food brand, its acquisition by Morinaga, and questions about corporate ownership.
+published: true
+editor: markdown
+tags: []
+---
+
+**Tofurky** is a plant-based food brand operated by Turtle Island Foods. The business began in 1980 and launched the Tofurky brand in 1995. Its name is associated with a plant-based holiday roast, and its current range also includes products such as deli slices and sausages. [Tofurky, “Our Story”](https://tofurky.com/our-story/) · [Morinaga Milk, overseas operations](https://www.morinagamilk.co.jp/english/about/oversea/)
+
+## Acquisition by Morinaga
+
+Morinaga Milk announced the acquisition of Turtle Island Foods through its US subsidiary Morinaga Nutritional Foods in February 2023. The transaction adviser reports that it closed on 11 February 2023. Morinaga Milk describes itself as a dairy manufacturer, so the acquisition placed a plant-based brand within a group that also produces dairy products. [Morinaga Milk, acquisition announcement](https://www.morinagamilk.co.jp/assets/english_release/english_release-pdf-2.pdf) · [Houlihan Lokey, transaction summary](https://hl.com/about-us/transactions/morinaga-nutritional-foods/)
+
+## Ingredients, testing, and ownership
+
+A product’s ingredients, supplier relationships, and its parent company’s activities answer different questions. A plant-based product can contain no animal-derived ingredients while contributing revenue to a corporate group that also sells animal products. The acquisition documents establish the ownership change. They do not establish the date or length of any earlier tofu supply arrangement or what animal testing a particular group company carried out.
+
+Assessing a testing claim requires a dated source naming the legal entity, study, material, and commissioning relationship. A historical study, if documented, establishes conduct at that time. Current practices and the testing history of a particular Tofurky product require their own evidence. See [plant-based capitalism](/plant_based_capitalism) and [veganwashing](/veganwashing).

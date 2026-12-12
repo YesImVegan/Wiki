@@ -36,3 +36,5 @@ References:
 
 ## See also
 - [Veganwashing](/veganwashing)
+- [Tofurky](/tofurky)
+- [Animal testing by Impossible Foods](/impossible-foods-animal-testing)

@@ -26,3 +26,7 @@ Related topics include [plant-based capitalism](/plant_based_capitalism) and [an
 
 - [Plant Based Capitalism](/plant_based_capitalism)
 - [The Vegan Society: definition of veganism](https://www.vegansociety.com/go-vegan/definition-veganism)
+
+## See also
+- [Animal welfare marketing](/animal-welfare-marketing)
+- [Fairtrade certification](/fairtrade-certification)
