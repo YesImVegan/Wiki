@@ -1,29 +1,25 @@
 ---
-title: Secondhand Down
-description: 
+title: Secondhand animal-derived clothing
+description: Already-owned down, leather, fur and other animal materials, with attention to waste, social norms, and alternatives.
 published: true
-date: 2025-04-21T22:51:15.950Z
-tags: 
 editor: markdown
-dateCreated: 2025-04-21T22:51:13.086Z
+tags: []
 ---
 
-# Secondhand Down
-Down is a popular material for use in clothing and bedding due to its insulating properties. However, it is obtained by plucking feathers from ducks and geese, and the production process can be incredibly cruel to these animals. As such, many animal rights activists and vegans have opted to avoid products made from down entirely.
+Using already-owned or secondhand animal-derived clothing raises questions about the origin of the material, what its use communicates, and what to do with an item that has already been produced. These questions apply to down, leather and other hides, fur, and other materials made from animals.
 
-If you have already/accidentally purchased down products, it can be difficult to know what to do with them. Some people argue that it is wasteful to simply throw them away, but continuing to wear them can perpetuate the cycle of animal cruelty.
+## Down and animal hides
 
-One option is to donate the products to animal shelters or sanctuaries. Born Free USA, for example, has a [Fur for the Animals](https://www.bornfreeusa.org/campaigns/fur-trade/fur-for-the-animals/) campaign that accepts donations of fur and down products to be used for bedding and comfort for rescued animals. This can be a way to repurpose the items in a more ethical way.
+Down is the insulating layer of soft feathers from birds such as ducks and geese. Most commercial down is recovered after slaughter, while some production has involved removing feathers from live birds. Welfare standards such as the Responsible Down Standard prohibit live plucking and force-feeding within their scope. The standard still concerns down obtained through animal production. Leather and other hides also come from animals. Their production can involve animal farming, slaughter, and tanning. The environmental effects of tanning and of alternatives vary with the process and supply chain. [RSPCA, down and feathers](https://kb.rspca.org.au/categories/farmed-animals/poultry/turkeys-ducks-and-geese/what-are-the-animal-welfare-concerns-with-the-production-of-down-feathers) · [Textile Exchange, Responsible Down Standard](https://textileexchange.org/responsible-down-standard/)
 
-It is also important to note that a person cannot be considered vegan if they continue to wear animal products such as down. Veganism is a lifestyle that seeks to eliminate animal exploitation in all forms, including the use of animals for clothing and other products. While it may be difficult to let go of clothing items, it is important to consider the impact that continued use of down and other animal products has on animal welfare and liberation.
+## Prior purchase, waste, and social meaning
 
-Ultimately, the best course of action is to avoid purchasing down products altogether and instead opt for ethical and sustainable alternatives such as synthetic insulation, recycled materials, or plant-based fibers. By doing so, we can make a positive impact on animal welfare and reduce our contribution to animal exploitation.
+Ceasing to wear a garment does not undo the original purchase or waste the money a second time. Discarding it does create a decision about the material and its remaining use. Buying secondhand, receiving a gift, or wearing something bought before becoming vegan changes the immediate transaction. It does not change the source of the material or the ethical concern about treating an animal’s body as clothing.
 
-References:
+Wearing a visible hide or fur can also communicate that the material is accepted or desirable. Imitation varies, and reuse alone does not prove an increase in demand for a particular product. The ethical concern includes the social meaning of the practice as well as whether money changes hands. See [social influence in fashion](/social-influence-in-fashion).
 
-Born Free USA. (n.d.). Fur for the Animals. Retrieved from https://www.bornfreeusa.org/campaigns/fur-trade/fur-for-the-animals/
-The Vegan Society. (n.d.). What is Veganism? Retrieved from https://www.vegansociety.com/go-vegan/definition-veganism
-Humane Society International. (n.d.). Down and Feathers. Retrieved from https://www.hsi.org/news-media/down-and-feathers/
-Animal Charity Evaluators. "Clothing." Animal Charity Evaluators, 2022, animalcharityevaluators.org/resources/recommendations/clothing/
-PETA. "The Down Industry Exposed." PETA, 2022, www.peta.org/issues/animals-used-for-clothing/goose-down/
-Vegan Society. "Vegan Fashion." The Vegan Society, 2022, www.vegansociety.com/go-vegan/vegan-fashion
+## Reuse and alternatives
+
+A shelter, sanctuary, or specialist programme may sometimes use particular materials for animal care. Ask the recipient which clean materials it actually needs and accepts. Born Free USA’s historic *Fur for the Animals* campaign was a reference for donation. Its past existence does not establish that it accepts down, leather, or any specific item today. [Born Free USA, historical programme link](https://www.bornfreeusa.org/campaigns/fur-trade/fur-for-the-animals/)
+
+Alternative materials include cotton and other plant fibres, cork, some pineapple-fibre materials, synthetic substitutes, and plant-based or synthetic insulation. Products described as recycled can still contain animal material. Durability, repairability, water and energy use, chemical treatments, and shedding differ among products. A product can avoid using animals as its source material while still having environmental trade-offs. See [vegan living](/vegan-living).

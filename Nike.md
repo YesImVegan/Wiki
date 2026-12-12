@@ -34,3 +34,9 @@ CBS News. (2021). "Just do it": How Nike's slogan became a controversial call to
 Green America. (n.d.). Nike: Unethical Practices in Sweatshops. https://www.greenamerica.org/nike-unethical-practices-sweatshops
 War on Want. (2021). Nike: End exploitation now. https://waronwant.org/nike-end-exploitation-now
 Business & Human Rights Resource Centre. (2021). Nike. https://www.business-humanrights.org/en/nike
+
+## Supply-chain evidence and historical context
+
+Nike’s fiscal 2001 corporate-responsibility report discusses child-labour concerns in its supply chain, including sourcing footballs in Sialkot, Pakistan, in the 1990s and difficulties verifying workers’ ages in Bangladesh and Cambodia. Those records have different geographic and historical scopes. They do not establish the conditions in a particular factory today. For current claims, compare factory and supplier records, company policies, worker testimony and independent reporting. [Nike, FY2001 corporate-responsibility report](https://nmp.about.nike.com/originals/about/prod/d51a3065-bced-431b-874f-8aa9c9b3aa72/FY01_Nike_CR_report_original.pdf#page=37) · [Nike resource on foreign migrant workers](https://about.nike.com/en/resources/foreign-migrant-workers)
+
+See [child labour in supply chains](/child-labour-in-supply-chains) and [H&M](/hm).

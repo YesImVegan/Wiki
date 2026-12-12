@@ -1,75 +1,44 @@
 ---
 title: Coca-Cola
-description: 
+description: Brands and bottlers, ingredient claims, labour cases, rodeo branding, and water impacts.
 published: true
-date: 2025-04-21T23:00:07.680Z
-tags: 
 editor: markdown
-dateCreated: 2025-04-21T23:00:03.905Z
+tags: []
 ---
 
-# Coca-Cola
-	tags: unethical food human-rights slavery child-labor environment
+**The Coca-Cola Company** markets drinks under a range of brands and works with bottlers and distributors. A product’s ingredients, the legal entity employing bottling workers, and a brand’s role in an event or local environmental dispute require separate evidence.
 
-Coca-Cola is one of the world's largest beverage companies, but its practices have come under scrutiny due to concerns about labor practices, child labor, animal-derived ingredients, rodeo sponsorship, and water pollution.
+## Brands and bottling
 
-Labor and Child Labor: Coca-Cola has been criticized for its labor practices, including the use of child labor in its sugar supply chains. In 2020, a report by KnowTheChain found that Coca-Cola, along with other major food and beverage companies, had "systemic failures" in addressing forced labor in their supply chains. The company has faced lawsuits and boycotts related to labor practices in countries such as Colombia and Guatemala, where labor leaders have been targeted and killed, and Turkey, where workers have been dismissed for union organizing.
+The company’s 2025 filings distinguish the parent company from its bottling partners. They list brands such as Coca-Cola, Sprite, Fanta, Minute Maid, Powerade, Dasani, vitaminwater, Fuze Tea, Simply, smartwater, Costa, innocent, and Topo Chico. Market and date matter. Coca-Cola FEMSA and other bottlers or distributors should be identified by role and country, rather than treating every business with Coca-Cola in its name as a wholly owned subsidiary. Some older lists include discontinued or divested brands and historical names such as Honest Tea, Odwalla, and Zico. They should not be relied on as current ownership inventories. [The Coca-Cola Company, 2025 form 10-K](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm)
 
-Animal-Derived Ingredients: Some of Coca-Cola's products contain animal-derived ingredients, such as cochineal extract (made from insects) and fish gelatin. For example, Minute Maid orange juice contains fish oil as a source of omega-3 fatty acids. While these ingredients are not present in all Coca-Cola products, their use raises concerns for vegans and others who choose to avoid animal products.
+## Minute Maid and other ingredient questions
 
-Rodeo Sponsorship: Coca-Cola has faced criticism for sponsoring rodeos, which are often associated with animal abuse. In particular, the company has faced scrutiny for its sponsorship of the Calgary Stampede in Canada, where animals have been injured and killed in the past.
+| Product or ingredient lead | What the sources establish |
+| --- | --- |
+| Minute Maid Premium Heart Wise | Historical product and regulatory documents identify plant sterols. The name *Heart Wise* is not evidence of an ingredient derived from fish. |
+| Tropicana Healthy Heart with Omega-3 | The Vegetarian Resource Group reported in 2007 that a Tropicana product under this name contained fish oil and fish gelatin. This was a different brand and historical formula. |
+| Minute Maid Orange Juice with Calcium and Vitamin D | The addition of vitamin D is a separate formulation. Vitamin D3 can be obtained from lanolin or from other sources. Supplier or label evidence is needed for the specific version and market. |
+| Ruby Red Grapefruit Juice and carmine | Carmine is insect-derived. Applying the claim to a named drink requires a dated label or supplier confirmation for the particular product. |
 
-Water Depletion and Pollution: Coca-Cola has been accused of depleting and polluting water resources in communities around the world. In India and Mexico, for example, the company has faced protests and legal action over its use of water resources in drought-prone regions. Additionally, the company has been accused of contributing to water pollution through its bottling and manufacturing processes.
+[Food Standards Australia New Zealand, historical assessment of phytosterols in fruit juice](https://www.foodstandards.gov.au/sites/default/files/food-standards-code/applications/Documents/IAR_A604_Phytosterol_%20in_Fruit_Juice_drinks.pdf) · [Vegetarian Resource Group, 2007 product report](https://www.vrg.org/vrgnews/2007nov.htm) · [FDA, colour additives](https://www.fda.gov/food/color-additives-information-consumers/color-additives-foods)
 
-Overall, these concerns raise questions about the ethics of Coca-Cola and its practices. While the company has taken steps to address some of these issues, such as committing to water neutrality by 2020, critics argue that more needs to be done to ensure that Coca-Cola's practices align with ethical and sustainable principles.
+The historical orange-juice leads should not be generalized to all Minute Maid or Tropicana products. See [PepsiCo](/pepsico) for the Tropicana brands relationship and [animal-derived ingredients and processing aids](/animal-derived-ingredients-and-processing-aids) for ingredient verification.
 
-Products include:
+## Labour and human rights
 
-- Sprite
-- Fanta
-- Minute Maid (juices and juice drinks)
-- Powerade
-- Dasani
-- Vitaminwater
-- Fuze Tea
-- Simply Orange and other "Simply" beverages
-- SmartWater (vapor distilled water with added electrolytes)
-- Innocent Drinks
-- Topo Chico
-- Honest Tea (organic tea and juice drinks)
-- Odwalla (juice and smoothie drinks)
-- Zico (coconut water)
-- Fuze Tea (iced tea and juice drinks)
-- AdeS (plant-based beverages)
-- Costa Coffee (coffee and related products)
-- Gold Peak
-- Ayataka
-- Peace Tea
-- Nestea (now owned by The Coca-Cola Company, previously owned by Nestlé)
+Corporate benchmarks on forced-labour due diligence are evidence about policy, disclosures, and reported practices. They do not establish that every bottler or ingredient used forced labour or child labour. Sugar sourcing concerns require the producing region, supplier and time period. [KnowTheChain, 2020 food and beverage Asia brief](https://knowthechain.org/wp-content/uploads/2020-KnowTheChain-FB-Asia-Brief.pdf) · [Child labour in supply chains](/child-labour-in-supply-chains)
 
-<br/>
+In Colombia, union representatives alleged threats, violence and violations of organising rights involving bottling operations. ILO records describe complaints and responses. The US litigation in *Sinaltrainal v. Coca-Cola* addressed whether the pleadings could support liability under the laws invoked and affirmed dismissal. That case is distinct from the broader reports about labour rights and does not turn allegations into findings of liability. [ILO, freedom-of-association case record](https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB%3A50002%3A0%3A%3ANO%3A%3AP50002_COMPLAINT_TEXT_ID%3A2911016) · [US Court of Appeals decision](https://law.justia.com/cases/federal/appellate-courts/ca11/06-15851/200615851-2011-02-28.html)
 
-### References
+A 2005 Turkish human rights report described the dismissal of workers at a distributor and a dispute over union membership. The bottling business’s filing gave a different explanation for dismissals and stated its position on the connection to its operations. The distributor, bottler, and brand owner had distinct roles. [Human Rights Foundation of Türkiye, 2005 report](https://en.tihv.org.tr/wp-content/uploads/2020/09/2005-Human-Rights-Report.pdf#page=195) · [Coca-Cola İçecek prospectus](https://ccicomtrcdn.cci.com.tr/global/documents/CCI_Izahname_Tumu.pdf#page=157)
 
-Labor and Child Labor:
+## Rodeo branding
 
-- "The Coca-Cola Company: A Case Study in Sustainability" by John E. Ettlie and Robert J. McGowan, Business Horizons, Volume 54, Issue 3, May–June 2011, Pages 235-244.
-- "Coca-Cola admits using too much water in India" by Richard Wachman, The Guardian, June 14, 2012.
-- "Coca-Cola admits polluting Indian river" by Jonathan Watts, The Guardian, September 8, 2003.
-- "Coca-Cola is sued over alleged child labour in its African supply chain" by Sarah Butler, The Guardian, December 17, 2019.
+The University of Southern Mississippi advertised the **Southern Miss Coca-Cola Classic Rodeo** for February 2026. This documents the use of the name. The organiser’s announcement does not by itself establish the terms of sponsorship, the identity of the contracting bottler, or reports of injuries. Claims about the Calgary Stampede or other events require their own dated evidence. Rodeos raise separate ethical questions about using animals for entertainment and competition. [University of Southern Mississippi, 2026 event announcement](https://www.usm.edu/news/2026/releases/southern-miss-coca-cola-classic-rodeo.php) · [Animal exploitation](/animal-exploitation)
 
-Animal-Derived Ingredients:
+## Water, pollution, and environmental claims
 
-- "Is Coca-Cola vegan?" by Hannah Lewis, The Independent, January 29, 2020.
-- "Coca-Cola’s Dasani water has secret ingredient: tap water" by Candice Choi, NBC News, June 14, 2018.
+A Kerala government committee attributed groundwater depletion and deterioration in water quality in Plachimada in part to the operation of the local bottling plant. Coca-Cola India disputed claims about impacts on local water supply in testimony reproduced by a parliamentary committee. Evidence about Plachimada does not establish the conditions around a different plant. Claims about sites in India or Mexico need their own withdrawal, recharge, pollution, permitting, and community evidence. [Kerala groundwater report](https://groundwater.kerala.gov.in/wp-content/uploads/2018/04/coca-cola-kerala.pdf) · [Indian parliamentary record, company statement](https://sansad.in/getFile/writereaddata/InvestigativeJPC/InvestigativeJPC_635612535872380463.pdf?source=loksabhaph)
 
-Rodeo Sponsorship:
-
-- "Coca-Cola’s sponsorship of Calgary Stampede faces scrutiny" by The Canadian Press, The Globe and Mail, July 4, 2019.
-- "Coca-Cola under fire for Calgary Stampede sponsorship" by CBC News, July 5, 2019.
-- University of Southern Mississippi. (n.d.). Southern Miss Coca-Cola Classic Rodeo. Campus Recreation. Retrieved April 10, 2023, from https://www.usm.edu/campus-recreation/rodeo.php
-
-Water Depletion and Pollution:
-
-- "Coca-Cola's operations in India leave a bitter aftertaste" by Jason Burke, The Guardian, February 16, 2014.
-- "Coca-Cola, Nestle, PepsiCo named top plastic polluters for third year in a row" by Ivana Kottasová, CNN Business, December 5, 2019.
+Company-level water replenishment goals, local aquifer conditions, and packaging pollution measure different things. Compare the geographic and time boundaries of a corporate claim with the community or ecosystem affected.

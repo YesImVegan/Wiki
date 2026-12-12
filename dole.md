@@ -1,0 +1,19 @@
+---
+title: Dole
+description: Dole-branded businesses, fresh and packaged products, labour concerns, and banana sourcing.
+published: true
+editor: markdown
+tags: []
+---
+
+**Dole** is a name used on fresh and packaged fruit and vegetable products. Ownership depends on the business, product and market. Dole plc’s 2025 annual report describes fresh fruit, including bananas, pineapples and plantains, and diversified produce operations in Europe, the Americas, and other markets. [Dole plc 2025 annual report](https://s202.q4cdn.com/638653076/files/doc_financials/2025/q4/Dole-plc-Form-10-K-Annual-Report-2025.pdf)
+
+## Fresh produce and packaged foods
+
+The prior Dole Food Company agreed in 2012 to sell its worldwide packaged foods and Asia fresh produce businesses to Itochu. A subsequent filing describes the agreement’s regional and category-specific trademark licences. Fresh bananas, pineapples, vegetables and salads should therefore be checked separately from canned fruit, juices, fruit cups, smoothie products and pouches. Food-service products can also have a different supplying entity. The label and the distributor’s records identify the responsible company more accurately than the word *Dole* alone. [Itochu’s acquisition announcement](https://www.itochu.co.jp/en/news/press/2012/120918_1.html) · [Dole Food Company, 2013 SEC filing](https://www.sec.gov/Archives/edgar/data/18169/000119312513302705/d544092d10q.htm)
+
+## Labour and banana sourcing
+
+A civil-society investigation published in 2009 reported disputes over freedom of association and labour conditions in particular Latin American plantations that produced bananas for Dole. These are dated reports about the sites described. Dole plc publishes labour and human-rights policies and sustainability reports. Assess current conditions with records for the relevant grower, country and period, including what remedies were provided. [Banana Link, investigation and follow-up](https://www.bananalink.org.uk/wp-content/uploads/2019/10/new_dole_report_07oct09_eng.pdf) · [Dole plc, sustainability reports](https://www.doleplc.com/sustainability/reports/default.aspx)
+
+A consumer comparing suppliers can look for a specific banana product covered by a verified [Fairtrade certification](/fairtrade-certification), or examine other credible labour standards and reporting. Certification identifies a standard and scope, and is one source of evidence about the supply chain.

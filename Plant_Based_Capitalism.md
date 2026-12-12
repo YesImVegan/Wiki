@@ -40,3 +40,5 @@ References:
 - [Animal testing by Impossible Foods](/impossible-foods-animal-testing)
 - [Field Roast](/field-roast)
 - [Violife](/violife)
+- [Beyond Meat](/beyond-meat)
+- [PepsiCo](/pepsico)
