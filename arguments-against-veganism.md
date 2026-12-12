@@ -144,6 +144,16 @@ Human ancestors ate varied diets, and modern humans can digest meat and plant fo
 
 Canine teeth may be involved in feeding, defence, or display. Male horses, for example, can have canine teeth while eating a plant diet. Western lowland gorillas have prominent canines and predominantly eat plant foods. Hippopotamuses have enlarged canines and primarily graze on plants. These examples do not imply that every member of a broad group has the same teeth or diet. The long front teeth of beavers and porcupines are incisors. Prominent elephant tusks are also incisors. [Smithsonian’s National Zoo, western lowland gorilla](https://nationalzoo.si.edu/animals/western-lowland-gorilla) · [San Diego Zoo Wildlife Alliance, hippo diet](https://ielc.libguides.com/sdzg/factsheets/hippopotamus/diet) In comparisons across animals, distinguish true canines from tusks derived from incisors and from canine-shaped teeth of another type. A list of species with pronounced teeth is useful only when the teeth and the species’ actual diet are described accurately. [US National Park Service, mammal teeth](https://home.nps.gov/articles/000/mammal-teeth.htm)
 
+Comparative anatomy documents several other examples in plant-eating mammals.
+
+| Animal | Canine dentition |
+| --- | --- |
+| Chinese water deer (*Hydropotes inermis*) and muntjacs (*Muntiacus* spp.) | The projecting upper canines can move laterally in their sockets as the jaws move. |
+| Tufted deer (*Elaphodus cephalophus*) and Siberian musk deer (*Moschus moschiferus*) | Both have elongated upper canines. Musk deer belong to a different family from tufted deer, muntjacs, and water deer. |
+| Bactrian camel (*Camelus bactrianus*) | The upper jaw has a true canine alongside an incisor and a premolar that also have canine-like shapes. |
+
+A tooth’s shape alone can misidentify its anatomical type. In a camel, different tooth types can have similar shapes within the same jaw. Across species, even very large canines can coexist with a diet based on plants. [Comparative study of mammalian chewing anatomy](https://pmc.ncbi.nlm.nih.gov/articles/PMC10107165/) · [Comparative study of enlarged canines](https://pmc.ncbi.nlm.nih.gov/articles/PMC12506849/)
+
 The *circle of life* objection invokes predation and death in nature. Human agriculture, breeding systems, and supply chains are human choices. Where people can assess consequences and have viable alternatives, the existence of predation does not by itself justify participating in those systems. Natural events such as disease also illustrate the difference between what occurs and what people have reason to allow or reproduce.
 
 ## **Part II — Nutrition and health**
