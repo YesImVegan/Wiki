@@ -1,0 +1,12 @@
+{
+  "title": "Redirect to Dairy farming",
+  "description": "",
+  "published": true,
+  "tags": [],
+  "editor": "redirect",
+  "content": {
+    "kind": "page",
+    "target": "/dairy-farming",
+    "showInterstitial": false
+  }
+}

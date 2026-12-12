@@ -14,7 +14,7 @@ Child labour in supply chains is documented through labour surveys, inspections,
 | --- | --- |
 | Cocoa and [Nestlé](/nestle) | NORC documented child labour across cocoa-growing areas of Côte d’Ivoire and Ghana. A separate court case concerned claims by individuals against specific cocoa purchasers, and the judicial outcome addressed the reach of the law. |
 | Footwear and [Nike](/nike) | Historical reporting and the company’s earlier corporate responsibility report discuss soccer-ball sourcing in Sialkot, Pakistan, and difficulties with age verification in garment supply chains. The record varies by country, period and supplier. |
-| Garments and [H&M](/hm) | Dated reporting describes young workers at Myanmar supplier factories. Evidence concerning refugee workers in Türkiye has a different scope. |
+| Garments and [H&M](/h-m) | Dated reporting describes young workers at Myanmar supplier factories. Evidence concerning refugee workers in Türkiye has a different scope. |
 | Garments and Primark | A 2008 investigation and a 2011 editorial ruling document subcontracting in India and a dispute over part of the footage used to report it. |
 | Electronics and Samsung | China Labor Watch reported underage hiring at a named Samsung supplier in China in 2014. Samsung announced a suspension of business with that supplier. |
 | Minerals and electronics | Reports of child labour in mineral extraction, including in the Democratic Republic of the Congo, identify risks in specific supply chains. Applying a finding to a Samsung product or another brand requires traceability from the mine or supplier to the product and date. |

@@ -19,7 +19,7 @@ Independent vegan companies may make it easier to support businesses that avoid 
 
 *Plant-based* can describe a product’s composition without establishing an ethical commitment by the parent company. [Veganwashing](/veganwashing) concerns marketing that creates a wider ethical impression than the evidence supports. A plant-based product can also have questions about animal testing, worker treatment, or environmental damage, each of which needs its own evidence. Product certification should be interpreted within its scope.
 
-Examples include [Tofurky](/tofurky) and Morinaga’s acquisition, [Field Roast](/field-roast) and Maple Leaf Foods, [Violife](/violife) and its parent-group investors, and [Beyond Meat](/beyond-meat) and sensory product development. [Impossible Foods’ rat studies](/impossible-foods-animal-testing) document a separate development and regulatory issue. One company’s practices do not establish another’s.
+Examples include [Tofurky](/tofurky) and Morinaga’s acquisition, [Field Roast](/field-roast) and Maple Leaf Foods, [Violife](/violife) and its parent-group investors, and [Beyond Meat](/beyond-meat) and sensory product development. [Impossible Foods’ rat studies](/impossible-foods) document a separate development and regulatory issue. One company’s practices do not establish another’s.
 
 ## Markets and abolition
 

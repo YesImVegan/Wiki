@@ -1,0 +1,12 @@
+{
+  "title": "Redirect to List of speciesist expressions",
+  "description": "",
+  "published": true,
+  "tags": [],
+  "editor": "redirect",
+  "content": {
+    "kind": "page",
+    "target": "/list-of-speciesist-expressions",
+    "showInterstitial": false
+  }
+}

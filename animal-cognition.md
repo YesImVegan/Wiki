@@ -12,12 +12,12 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Animal classification](/animal-classification-sentience-and-ethics)
-- [Invertebrates in animal ethics](/overlooked-animals-in-animal-ethics)
+- [Animal classification](/animal-classification)
+- [Invertebrates in animal ethics](/invertebrates-in-animal-ethics)
 - [Species lottery](/species-lottery)
-- [Animal sentience](/sentience-and-veganism)
-- [Animal ethics in conservation](/individual-animals-and-conservation)
-- [Moral status of animals](/moral-agency-and-moral-patienthood)
+- [Animal sentience](/animal-sentience)
+- [Animal ethics in conservation](/animal-ethics-in-conservation)
+- [Moral status of animals](/moral-status-of-animals)
 - [Equal consideration of interests](/equal-consideration-of-interests)
 
 ## Research sources

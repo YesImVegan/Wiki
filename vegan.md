@@ -46,7 +46,7 @@ Hunting, fishing, and trapping use or kill animals. Food, sport, convenience, an
 
 ## Breeding, rescue, and companion animals
 
-Breeding, buying, and selling animals for companionship, work, products, or profit treats animals as a supply for human use. This includes commercial breeding presented as humane. Rescue, responsible adoption, rehabilitation, and genuine sanctuaries care for existing animals. Care does not create an entitlement to use their bodies, offspring, or labour. See [Animal sanctuaries](/animal-rescue-and-sanctuaries).
+Breeding, buying, and selling animals for companionship, work, products, or profit treats animals as a supply for human use. This includes commercial breeding presented as humane. Rescue, responsible adoption, rehabilitation, and genuine sanctuaries care for existing animals. Care does not create an entitlement to use their bodies, offspring, or labour. See [Animal sanctuaries](/animal-sanctuaries).
 
 Caring for a companion animal involves both meeting that individual’s needs and avoiding the use of other animals as food when suitable alternatives exist.
 
@@ -58,7 +58,7 @@ See [plant-based diets for cats](/plant-based-diets-for-cats) for the evidence a
 
 Labels such as *humane meat*, *cage-free*, and *higher welfare* describe claims about the conditions under which animals are used. A hen may have more space and still be bred, confined, and used for eggs. Welfare changes can reduce particular harms. Abolition aims to end the practice that causes them.
 
-Eating fewer animal products can reduce demand. A reduction campaign, a plant-based meal, or a welfare improvement has a narrower aim than veganism. “Baby steps” and “less harm” can describe changes along the way. The commitment to end animal exploitation still applies to the use that remains. See [Animal welfare reform](/animal-welfare-and-animal-liberation).
+Eating fewer animal products can reduce demand. A reduction campaign, a plant-based meal, or a welfare improvement has a narrower aim than veganism. “Baby steps” and “less harm” can describe changes along the way. The commitment to end animal exploitation still applies to the use that remains. See [Animal welfare reform](/animal-welfare-reform).
 
 ## Justifications, food access, and necessity
 
@@ -66,7 +66,7 @@ Environmental benefits, cultural traditions, scientific goals, and economic impo
 
 Privilege, necessity, and food deserts need to be considered in terms of the choices a person actually has. Plant-based staples can be inexpensive and widely available, while access varies with local shops, income, and transport. In each case, distinguish actual barriers from preferences and work to improve access to viable alternatives. [USDA Food Access Research Atlas](https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation)
 
-Coercion and medical need can also constrain choices. Vegans seek viable vegan medications where available. When urgent or life-saving treatment has no viable alternative, genuine necessity applies. The aim is to align choices, values, and actions with animal liberation as far as possible and practicable. See [Necessity in animal ethics](/necessity-and-preference-in-animal-use).
+Coercion and medical need can also constrain choices. Vegans seek viable vegan medications where available. When urgent or life-saving treatment has no viable alternative, genuine necessity applies. The aim is to align choices, values, and actions with animal liberation as far as possible and practicable. See [Necessity in animal ethics](/necessity-in-animal-ethics).
 
 ## Education and animal liberation advocacy
 
@@ -81,5 +81,5 @@ Feminism, anti-racism, environmentalism, and other movements can intersect with 
 - [Veganism](/veganism)
 - [Vegan living](/vegan-living)
 - [Animal exploitation](/animal-exploitation)
-- [Animal-derived ingredients](/animal-derived-ingredients-and-processing-aids)
-- [Honey production](/honey-and-veganism)
+- [Animal-derived ingredients](/animal-derived-ingredients)
+- [Honey production](/honey-production)

@@ -14,7 +14,7 @@ The US ingredient list for Original Oreo cookies includes wheat flour, sugar, ve
 
 The UK Oreo FAQ discusses possible milk cross-contact. A precautionary milk statement concerns unintended presence during manufacture, whereas milk listed as an ingredient is deliberately included in the recipe. Ingredient screening for vegan purposes, independent vegan certification, and suitability for someone with a milk allergy are separate questions. [Oreo UK FAQ](https://oreo.eu/uk/faq/)
 
-Bone char, made from animal bones, is a processing aid that can be used to refine some cane sugar. An ingredient list that says “sugar” gives no information about that refining method. Assessing its use for a particular Oreo product requires information from the manufacturer or its suppliers that applies to that product and market. See [Animal-derived ingredients](/animal-derived-ingredients-and-processing-aids).
+Bone char, made from animal bones, is a processing aid that can be used to refine some cane sugar. An ingredient list that says “sugar” gives no information about that refining method. Assessing its use for a particular Oreo product requires information from the manufacturer or its suppliers that applies to that product and market. See [Animal-derived ingredients](/animal-derived-ingredients).
 
 ## Cocoa and palm oil
 

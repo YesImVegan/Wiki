@@ -1,0 +1,12 @@
+{
+  "title": "Redirect to Fashion trends",
+  "description": "",
+  "published": true,
+  "tags": [],
+  "editor": "redirect",
+  "content": {
+    "kind": "page",
+    "target": "/fashion-trends",
+    "showInterstitial": false
+  }
+}

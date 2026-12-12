@@ -1,0 +1,12 @@
+{
+  "title": "Redirect to Animal-derived ingredients",
+  "description": "",
+  "published": true,
+  "tags": [],
+  "editor": "redirect",
+  "content": {
+    "kind": "page",
+    "target": "/animal-derived-ingredients",
+    "showInterstitial": false
+  }
+}

@@ -13,19 +13,19 @@ citations_status: partially-verified
 ## Related core concepts
 
 - [Species lottery](/species-lottery)
-- [Animal sentience](/sentience-and-veganism)
-- [Moral consideration across species](/species-and-the-scope-of-animal-liberation)
-- [Animal ethics in conservation](/individual-animals-and-conservation)
-- [Animal welfare reform](/animal-welfare-and-animal-liberation)
-- [Moral status of animals](/moral-agency-and-moral-patienthood)
+- [Animal sentience](/animal-sentience)
+- [Moral consideration across species](/moral-consideration-across-species)
+- [Animal ethics in conservation](/animal-ethics-in-conservation)
+- [Animal welfare reform](/animal-welfare-reform)
+- [Moral status of animals](/moral-status-of-animals)
 - [Equal consideration of interests](/equal-consideration-of-interests)
-- [Necessity in animal ethics](/necessity-and-preference-in-animal-use)
+- [Necessity in animal ethics](/necessity-in-animal-ethics)
 - [Speciesism](/speciesism)
 - [Human privilege](/human-privilege)
-- [Animal classification](/animal-classification-sentience-and-ethics)
+- [Animal classification](/animal-classification)
 - [Selective empathy](/selective-empathy)
 - [Animals as property](/animals-as-property)
-- [Animal sanctuaries](/animal-rescue-and-sanctuaries)
+- [Animal sanctuaries](/animal-sanctuaries)
 - [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 
 MORAL PHILOSOPHY · ANIMAL RIGHTS · ABOLITIONISM · HUMAN PRIVILEGE · AUTONOMY · ETHICAL CONSISTENCY

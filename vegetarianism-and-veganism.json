@@ -1,0 +1,12 @@
+{
+  "title": "Redirect to Vegetarianism",
+  "description": "",
+  "published": true,
+  "tags": [],
+  "editor": "redirect",
+  "content": {
+    "kind": "page",
+    "target": "/vegetarianism",
+    "showInterstitial": false
+  }
+}

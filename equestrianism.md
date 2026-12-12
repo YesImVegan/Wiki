@@ -18,7 +18,7 @@ A horse may approach a familiar human or cooperate with a learned activity. Coop
 
 ## Industry and lifelong care
 
-Commercial riding creates demand for breeding, training and the sale of animals. Breeding for traits such as speed or endurance can produce more horses than the industry wishes to retain. Horses who are injured, aging, or no longer suited to a desired activity may be rehomed, abandoned, or sent to slaughter. Outcomes vary, and industry-specific figures need evidence. Ethical care should not depend on an animal's ability to perform. A [sanctuary or responsible rescue](/animal-rescue-and-sanctuaries) can provide lifelong care without requiring a horse to repay the caregiver through labor or entertainment.
+Commercial riding creates demand for breeding, training and the sale of animals. Breeding for traits such as speed or endurance can produce more horses than the industry wishes to retain. Horses who are injured, aging, or no longer suited to a desired activity may be rehomed, abandoned, or sent to slaughter. Outcomes vary, and industry-specific figures need evidence. Ethical care should not depend on an animal's ability to perform. A [sanctuary or responsible rescue](/animal-sanctuaries) can provide lifelong care without requiring a horse to repay the caregiver through labor or entertainment.
 
 ## Care and advocacy
 

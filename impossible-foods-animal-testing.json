@@ -1,0 +1,12 @@
+{
+  "title": "Redirect to Impossible Foods",
+  "description": "",
+  "published": true,
+  "tags": [],
+  "editor": "redirect",
+  "content": {
+    "kind": "page",
+    "target": "/impossible-foods",
+    "showInterstitial": false
+  }
+}

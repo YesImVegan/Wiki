@@ -14,7 +14,7 @@ Farmers can build soil fertility through crop rotations, legumes, green manures 
 
 ## Protecting other animals
 
-Cultivation can harm animals through habitat disturbance, machinery and pest control. Veganic methods should be assessed not only for inputs but also for their consequences for animals living in and around fields. Cultivation can harm animals even when growers use no animal inputs. Reducing avoidable harm remains part of the assessment. See [Incidental harm to animals](/incidental-harm-and-animal-exploitation).
+Cultivation can harm animals through habitat disturbance, machinery and pest control. Veganic methods should be assessed not only for inputs but also for their consequences for animals living in and around fields. Cultivation can harm animals even when growers use no animal inputs. Reducing avoidable harm remains part of the assessment. See [Incidental harm to animals](/incidental-harm-to-animals).
 
 ## A structural transition
 

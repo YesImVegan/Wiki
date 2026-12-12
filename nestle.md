@@ -18,4 +18,4 @@ Plaintiffs alleged that they had been trafficked as children and forced to work 
 
 ## Product and company assessment
 
-A decision about a product can consider current ownership and licensing, its ingredients, sourcing policies, and independent evidence about working conditions. Check the specific category and market rather than transferring an allegation about cocoa to every other brand or product. See [child labour in supply chains](/child-labour-in-supply-chains), [Fairtrade certification](/fairtrade-certification) and [animal-derived ingredients](/animal-derived-ingredients-and-processing-aids).
+A decision about a product can consider current ownership and licensing, its ingredients, sourcing policies, and independent evidence about working conditions. Check the specific category and market rather than transferring an allegation about cocoa to every other brand or product. See [child labour in supply chains](/child-labour-in-supply-chains), [Fairtrade certification](/fairtrade-certification) and [animal-derived ingredients](/animal-derived-ingredients).

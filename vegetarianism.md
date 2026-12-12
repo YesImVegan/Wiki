@@ -18,7 +18,7 @@ Egg production also depends on controlled breeding and the management of hens as
 
 ## Environmental and nutrition questions
 
-Dairy and egg production use resources such as land, feed, and water and have environmental impacts. How alternative diets compare depends on which foods replace them and how those foods are produced. An appropriately planned vegan diet can meet adult nutritional needs. Nutritional adequacy, environmental comparisons, and the objection to using animals are distinct reasons to examine food choices. See [Dairy farming](/dairy-production-and-veganism), [Egg production](/egg-production-and-veganism), and [vegan living](/vegan-living). [Poore and Nemecek, food production impacts](https://doi.org/10.1126/science.aaq0216) · [Academy of Nutrition and Dietetics, adult vegetarian dietary patterns](https://doi.org/10.1016/j.jand.2025.02.002)
+Dairy and egg production use resources such as land, feed, and water and have environmental impacts. How alternative diets compare depends on which foods replace them and how those foods are produced. An appropriately planned vegan diet can meet adult nutritional needs. Nutritional adequacy, environmental comparisons, and the objection to using animals are distinct reasons to examine food choices. See [Dairy farming](/dairy-farming), [Egg production](/egg-production), and [vegan living](/vegan-living). [Poore and Nemecek, food production impacts](https://doi.org/10.1126/science.aaq0216) · [Academy of Nutrition and Dietetics, adult vegetarian dietary patterns](https://doi.org/10.1016/j.jand.2025.02.002)
 
 ## Beyond food
 

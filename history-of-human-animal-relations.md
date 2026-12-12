@@ -13,8 +13,8 @@ citations_status: partially-verified
 ## Related core concepts
 
 - [Human privilege](/human-privilege)
-- [Institutional animal exploitation](/systems-of-animal-exploitation)
-- [Animal welfare reform](/animal-welfare-and-animal-liberation)
+- [Institutional animal exploitation](/institutional-animal-exploitation)
+- [Animal welfare reform](/animal-welfare-reform)
 - [Animals as property](/animals-as-property)
 
 ## Research sources

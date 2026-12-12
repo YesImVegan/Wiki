@@ -1,0 +1,12 @@
+{
+  "title": "Redirect to Animal cognition",
+  "description": "",
+  "published": true,
+  "tags": [],
+  "editor": "redirect",
+  "content": {
+    "kind": "page",
+    "target": "/animal-cognition",
+    "showInterstitial": false
+  }
+}

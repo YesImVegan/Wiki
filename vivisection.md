@@ -26,4 +26,4 @@ From the principle of [veganism](/veganism), animals have interests in their bod
 
 The research framework known as the Three Rs distinguishes **replacement** of animals, **reduction** in the number used, and **refinement** to lessen suffering. Non-animal approaches include human cell and tissue models, organoids, and computational methods. The appropriate method depends on the research question. From an abolitionist perspective, replacement addresses the use itself, while reduction and refinement address the scale and conditions of that use. [NC3Rs, “The 3Rs”](https://nc3rs.org.uk/who-we-are/3rs) · [UKRI, replacement examples](https://www.ukri.org/who-we-are/mrc/our-policies-and-standards/research/research-involving-animals/3rs/)
 
-See [animal exploitation](/animal-exploitation) and the [History of human–animal relations](/history-of-animal-exploitation-and-animal-liberation).
+See [animal exploitation](/animal-exploitation) and the [History of human–animal relations](/history-of-human-animal-relations).

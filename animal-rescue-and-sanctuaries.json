@@ -1,0 +1,12 @@
+{
+  "title": "Redirect to Animal sanctuaries",
+  "description": "",
+  "published": true,
+  "tags": [],
+  "editor": "redirect",
+  "content": {
+    "kind": "page",
+    "target": "/animal-sanctuaries",
+    "showInterstitial": false
+  }
+}

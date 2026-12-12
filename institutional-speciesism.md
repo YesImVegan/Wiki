@@ -13,10 +13,10 @@ citations_status: partially-verified
 ## Related core concepts
 
 - [Human privilege](/human-privilege)
-- [Institutional animal exploitation](/systems-of-animal-exploitation)
+- [Institutional animal exploitation](/institutional-animal-exploitation)
 - [Animals as property](/animals-as-property)
 - [Speciesism](/speciesism)
-- [Animal ethics in conservation](/individual-animals-and-conservation)
+- [Animal ethics in conservation](/animal-ethics-in-conservation)
 
 LAW · ECONOMICS · EDUCATION · SCIENCE · RELIGION · GOVERNMENT · INSTITUTIONS
 
