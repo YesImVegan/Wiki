@@ -8,6 +8,10 @@ tags: []
 
 **Tofurky** is a plant-based food brand operated by Turtle Island Foods. The business began in 1980 and launched the Tofurky brand in 1995. Its name is associated with a plant-based holiday roast, and its current range also includes products such as deli slices and sausages. [Tofurky, “Our Story”](https://tofurky.com/our-story/) · [Morinaga Milk, overseas operations](https://www.morinagamilk.co.jp/english/about/oversea/)
 
+## Early roast production
+
+In a first-person account published by *Inc.* in November 2011, founder Seth Tibbott described developing the early roast from a recipe he bought from a business acquaintance. The batches used tofu, wheat gluten, soy sauce, and spices. He also described refining the texture and reducing package size in response to customer feedback. In a 2012 interview, he identified organic tofu as an ingredient in the roast. These accounts establish the use of tofu by those dates. They give no supplier name or purchase dates for a Morinaga supply arrangement. [Seth Tibbott’s 2011 account in *Inc.*](https://www.inc.com/articles/201111/tofurkey-seth-tibbott-building-real-profits-from-fake-meat.html) · [2012 FoodNavigator interview](https://www.foodnavigator.com/Article/2012/08/03/Tofurky-targets-meat-reducers-This-is-a-big-up-and-coming-market/)
+
 ## Acquisition by Morinaga
 
 Morinaga Milk announced the acquisition of Turtle Island Foods through its US subsidiary Morinaga Nutritional Foods in February 2023. The transaction adviser reports that it closed on 11 February 2023. Morinaga Milk describes itself as a dairy manufacturer, so the acquisition placed a plant-based brand within a group that also produces dairy products. [Morinaga Milk, acquisition announcement](https://www.morinagamilk.co.jp/assets/english_release/english_release-pdf-2.pdf) · [Houlihan Lokey, transaction summary](https://hl.com/about-us/transactions/morinaga-nutritional-foods/)
