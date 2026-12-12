@@ -29,19 +29,13 @@ Bring actions into alignment with ethical beliefs.
 
 Reinterpret, minimize, excuse or avoid confronting the behavior.
 
-Bastian and Loughnan's 2017 paper, *Resolving the Meat-Paradox*, connects dissonance reduction with habit formation, social influence and the development of cultural norms.
+Bastian and Loughnan’s 2017 paper, [*Resolving the Meat-Paradox*](https://pubmed.ncbi.nlm.nih.gov/27207840/), connects dissonance reduction with habit formation, social influence and the development of cultural norms.
 
 
-journals.sagepub.com+1
+A 2026 review, [*Disentangling the Meat Paradox*](https://onlinelibrary.wiley.com/doi/10.1111/bjso.70062), further distinguishes between ambivalence, cognitive dissonance, avoidance and different types of moral conflict.
 
 
-A 2026 review, *Disentangling the Meat Paradox*, further distinguishes between ambivalence, cognitive dissonance, avoidance and different types of moral conflict.
-
-
-pmc.ncbi.nlm.nih.gov+1
-
-
-### **An important distinction**
+## Ethical and psychological questions
 
 The meat paradox does not mean that everyone who consumes animals secretly feels guilty.
 

@@ -5,31 +5,28 @@ editor: markdown
 tags: []
 ---
 
-This is one of the most useful pieces of research for everyday vegan advocacy.
+The **Four Ns of meat consumption** are four recurring justifications for eating meat: that it is natural, normal, necessary, and nice.
 
-In 2015, Jared Piazza and colleagues published *Rationalizing Meat Consumption: The 4Ns* in the journal *Appetite*.
+Jared Piazza and colleagues examined these justifications in [*Rationalizing Meat Consumption: The 4Ns*](https://pubmed.ncbi.nlm.nih.gov/25865663/), published in *Appetite* in 2015.
 
 Across two initial studies, the four categories accounted for **83–91% of the justifications participants spontaneously offered in defense of eating meat.**
 
 
-pubmed.ncbi.nlm.nih.gov+1
+## The four justifications
 
-
-## **The Four Ns of meat consumption**
-
-## **Natural**
+### Natural
 
 Humans have always eaten animals.
 
-## **Normal**
+### Normal
 
 Everyone else does it.
 
-## **Necessary**
+### Necessary
 
 Humans need animal products.
 
-## **Nice**
+### Nice
 
 Animal products taste good.
 
