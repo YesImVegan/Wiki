@@ -36,7 +36,9 @@ A 2005 Turkish human rights report described the dismissal of workers at a distr
 
 ## Rodeo branding
 
-The University of Southern Mississippi advertised the **Southern Miss Coca-Cola Classic Rodeo** for February 2026. This documents the use of the name. The organiser’s announcement does not by itself establish the terms of sponsorship, the identity of the contracting bottler, or reports of injuries. Claims about the Calgary Stampede or other events require their own dated evidence. Rodeos raise separate ethical questions about using animals for entertainment and competition. [University of Southern Mississippi, 2026 event announcement](https://www.usm.edu/news/2026/releases/southern-miss-coca-cola-classic-rodeo.php) · [Animal exploitation](/animal-exploitation)
+The University of Southern Mississippi advertised the **Southern Miss Coca-Cola Classic Rodeo** for February 2026. This documents the use of the name. The organiser’s announcement does not by itself establish the terms of sponsorship, the identity of the contracting bottler, or reports of injuries. Rodeos raise separate ethical questions about using animals for entertainment and competition. [University of Southern Mississippi, 2026 event announcement](https://www.usm.edu/news/2026/releases/southern-miss-coca-cola-classic-rodeo.php) · [Animal exploitation](/animal-exploitation)
+
+The Calgary Stampede’s 2026 sponsorship brochure lists Coca-Cola as a partner and identifies the Coca-Cola Stage as a live music venue. This documents event-wide sponsorship and a branded venue within a festival that includes a rodeo. Sponsorship of a specific rodeo competition would require separate evidence. [Calgary Stampede 2026 sponsorship brochure](https://cdn.craft.cloud/284c7dbf-9389-4754-b7ea-50312329b835/assets/contentful/2026-SPONSORSHIP-INFO-BROCHURE.pdf#page=10) · [Calgary Stampede organiser’s announcement](https://news.calgarystampede.com/releases/coca-cola-stage-turns-up-the-volume-as-100-day-countdown-to-stampede-2026-begins)
 
 ## Water, pollution, and environmental claims
 
