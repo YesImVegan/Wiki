@@ -16,12 +16,24 @@ The US Dole Packaged Foods catalogue includes Fruit Bowls, Dole Whip, dried frui
 
 Some Dole-branded juices also appear in the Tropicana Brands Group portfolio. The Dole name on a juice drink may involve a different supplier and brand-rights arrangement from a carton of fresh fruit or a can of pineapple. See [PepsiCo](/pepsico) for the 2022 juice joint venture. [Tropicana Brands Group portfolio](https://www.tropicanabrandsgroup.com/about-us)
 
+### Regional product lines
+
+| Business or market | Product and brand examples |
+| --- | --- |
+| Dole Japan | Sweetio bananas and pineapples, other fresh fruit including avocados, canned mixed fruit, and packaged fruit desserts. [Dole Japan catalogue](https://www.dole.co.jp/products) · [Dole Japan business overview](https://www.dole.co.jp/company/business) |
+| Dole Packaged Foods in the United States | Fruit Bowls, Dole Whip, frozen fruit and snacks, dried fruit, canned and jarred fruit, and drinks. [US product catalogue](https://www.dolesunshine.com/us/en/products/) |
+| Dole plc produce distribution in North America | Oppy integrated Dole Diversified North America’s US sales operations in October 2025. Both businesses belonged to Dole plc’s diversified produce division. [Dole plc announcement](https://www.doleplc.com/news/company-news/company-news-details/2025/Oppy-and-Dole-Diversified-North-America-to-move-forward-together/default.aspx) |
+
 ## Labour and banana sourcing
 
 A civil-society investigation published in 2009 reported disputes over freedom of association and labour conditions in particular Latin American plantations that produced bananas for Dole. These are dated reports about the sites described. Dole plc publishes labour and human-rights policies and sustainability reports. Assess current conditions with records for the relevant grower, country and period, including what remedies were provided. [Banana Link, investigation and follow-up](https://www.bananalink.org.uk/wp-content/uploads/2019/10/new_dole_report_07oct09_eng.pdf) · [Dole plc, sustainability reports](https://www.doleplc.com/sustainability/reports/default.aspx)
+
+In May 2024, *La Nación* reported that Dole-owned Standard Fruit Company had dismissed 412 workers at banana farms in Limón, Costa Rica, citing confirmation from the company’s legal director. This is a dated employment decision by a named operator. Allegations about exposure, retaliation, or other working conditions require their own evidence. [*La Nación*, May 2024](https://www.nacion.com/economia/empleo/standard-fruit-despide-a-412-personas-de-fincas/VEX3EIZKQNAZBMT3M2JLMWDDC4/story/)
 
 A consumer comparing suppliers can look for a specific banana product covered by a verified [Fairtrade certification](/fairtrade-certification), or examine other credible labour standards and reporting. Certification identifies a standard and scope, and is one source of evidence about the supply chain.
 
 ## Pesticide exposure litigation
 
 Dole Food Company disclosed historical use of dibromochloropropane (DBCP) on banana farms in Latin America and the Philippines and on pineapple farms in Hawaii. Former banana workers in Nicaragua alleged that exposure to the pesticide caused sterility. In one case, a Nicaraguan court awarded about US$97 million to 150 plaintiffs. A US district court declined to enforce that judgment in Florida in 2009, and the Eleventh Circuit affirmed in 2011. The US decisions address whether that particular judgment could be recognized in Florida. The workers’ allegations, the Nicaraguan award, and the US enforcement decision are separate parts of the case. [Dole Food Company’s 2013 SEC filing](https://www.sec.gov/Archives/edgar/data/18169/000119312513302705/d544092d10q.htm) · [2009 US district court decision](https://www.govinfo.gov/content/pkg/USCOURTS-flsd-1_07-cv-22693/pdf/USCOURTS-flsd-1_07-cv-22693-1.pdf) · [2011 appellate decision](https://cases.justia.com/federal/appellate-courts/ca11/10-11143/1116192030/0.pdf)
+
+Dole also disclosed a separate agreement signed on 3 October 2011 with plaintiffs represented by Provost & Umphrey. According to the filing, the agreement covered five US lawsuits and 33 lawsuits in Nicaragua brought by that group. The reported US$97 million judgment and this settlement describe different proceedings. The filing does not support a US$47 million settlement in 2020. [Dole’s November 2011 SEC filing](https://www.sec.gov/Archives/edgar/data/18169/000119312511315791/d254843d10q.htm)

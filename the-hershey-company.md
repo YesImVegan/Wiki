@@ -18,6 +18,8 @@ PETA reports that Hershey committed in 2007 to avoiding animal tests used to sup
 
 Hershey’s published policy says it does not conduct, fund, or contribute to animal testing. The mouse experiment establishes a historical research contribution. The publication and PETA’s account do not establish funding by Hershey, a dog experiment, or later testing. For readers deciding whether to boycott, the documented contribution and the company’s subsequent commitments are both relevant to assessing its conduct. [Hershey’s animal-testing policy](https://www.thehersheycompany.com/en_us/home/sustainability/sustainability-issues/animal-welfare.html)
 
+PETA’s current *Eat Without Experiments* directory places Hershey’s and Hershey’s Kisses in its category for brands it considers to support animal testing. The directory entry does not identify a dog study or give a study date. It is an advocacy classification and can be read alongside the dated mouse-study record and Hershey’s published policy. [PETA, Eat Without Experiments directory](https://eatwithoutexperiments.peta.org/list/)
+
 ## Environmental and product questions
 
 Cocoa and palm-oil cultivation can affect forests and wildlife habitat. Hershey’s policy gives a 2030 target for a deforestation- and conversion-free supply chain for in-scope materials and sets out exclusions. That target should be evaluated separately from progress and conditions on the ground. Product ingredients, [Fairtrade certification](/fairtrade-certification), labour concerns, and animal-testing policies address different aspects of a purchase. [Hershey, deforestation and conversion-free policy](https://www.thehersheycompany.com/content/dam/hershey-corporate/documents/pdf/deforestation-and-conversion-free-policy.pdf)
