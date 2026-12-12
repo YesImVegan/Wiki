@@ -16,4 +16,4 @@ Provide access to clean water and pay attention to changes in the amount and fre
 
 A diet’s nutrient balance, moisture content, and effects on urine can matter to urinary health. Neither the label *vegan* nor the presence of animal ingredients determines whether a food prevents or treats FLUTD. Available diet studies are limited and do not establish that a vegan diet prevents FLUTD. Caregiver reports of health outcomes cannot establish the suitability of a particular formula for cats who have already had stones or obstruction. Discuss the individual cat and the proposed food with a veterinarian, and seek assessment for any new urinary signs. [Domínguez-Oliva et al., systematic review of vegan diets in dogs and cats](https://pubmed.ncbi.nlm.nih.gov/36669053/) · [2025 International Cat Care consensus guidelines](https://doi.org/10.1177/1098612X241309176)
 
-See [plant-based diets for cats](/plant-based-diets-for-cats) for the dietary evidence, commercial formulations, and home preparation.
+See [plant-based diets for cats](/cat#plant-based-diets) for the dietary evidence, commercial formulations, and home preparation.

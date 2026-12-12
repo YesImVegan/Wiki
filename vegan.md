@@ -52,7 +52,7 @@ Caring for a companion animal involves both meeting that individual’s needs an
 
 Reject avoidable animal exploitation in food for animals in your care. Any diet must be complete and suitable for the animal’s species, life stage, and health. Evolution Diet and Ami are examples of plant-based options to investigate. A brand name alone cannot establish suitability for an individual animal. Check the specific formula and discuss a change with a veterinarian, particularly for cats or animals with medical needs. [British Small Animal Veterinary Association, “Companion animal nutrition”](https://bsava.com/position-statement/companion-animal-nutrition/) · [British Veterinary Association, “Diet choices for cats and dogs”](https://www.bva.co.uk/take-action/our-policies/diet-choices-for-cats-and-dogs/)
 
-See [plant-based diets for cats](/plant-based-diets-for-cats) for the evidence and distinct questions about commercial foods, home-prepared meals, and urinary health.
+See [plant-based diets for cats](/cat#plant-based-diets) for the evidence and distinct questions about commercial foods, home-prepared meals, and urinary health.
 
 ## Welfare reform and reduction
 

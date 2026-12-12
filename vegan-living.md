@@ -1054,7 +1054,7 @@ That does not establish that every plant-based dog food is complete or appropria
 
 ### Cats
 
-Cats have species-specific requirements, including taurine, preformed vitamin A, arachidonic acid, and adequate digestible protein. Suitability depends on the complete formulation and the individual cat. See [plant-based diets for cats](/plant-based-diets-for-cats) for the research, commercial foods, home-prepared diets, and evidence limitations.
+Cats have species-specific requirements, including taurine, preformed vitamin A, arachidonic acid, and adequate digestible protein. Suitability depends on the complete formulation and the individual cat. See [plant-based diets for cats](/cat#plant-based-diets) for the research, commercial foods, home-prepared diets, and evidence limitations.
 
 ### **The responsible ethical standard**
 
@@ -1067,7 +1067,7 @@ Cats have species-specific requirements, including taurine, preformed vitamin A,
 | Individual requirements  | Account for disease, age and nutritional tolerances.                  |
 | Avoidable exploitation   | Continue investigating suitable non-animal formulations.              |
 
-For commercial products, home formulation and veterinary monitoring, see [plant-based diets for cats](/plant-based-diets-for-cats). Care should protect the animals who depend on us while reducing avoidable exploitation of other animals.
+For commercial products, home formulation and veterinary monitoring, see [plant-based diets for cats](/cat#plant-based-diets). Care should protect the animals who depend on us while reducing avoidable exploitation of other animals.
 
 
 ## **36. Wildlife encountered at home**
