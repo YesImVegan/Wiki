@@ -1052,21 +1052,9 @@ pubmed.ncbi.nlm.nih.gov
 
 That does not establish that every plant-based dog food is complete or appropriate for every dog.
 
-### **Cats**
+### Cats
 
-Cats are obligate carnivores with specialized nutritional requirements.
-
-Their requirements include taurine, preformed vitamin A, arachidonic acid, adequate digestible protein and other nutrients.
-
-Some of these nutrients can be synthesized or obtained from non-animal sources.
-
-However, the presence of these nutrients on an ingredient list does not independently establish the long-term safety, digestibility and adequacy of a finished formulation.
-
-The available systematic reviews contain promising findings but also methodological limitations. Veterinary organizations, including the British Veterinary Association, remain cautious about vegan feline diets.
-
-
-pubmed.ncbi.nlm.nih.gov+2
-
+Cats have species-specific requirements, including taurine, preformed vitamin A, arachidonic acid, and adequate digestible protein. Suitability depends on the complete formulation and the individual cat. See [plant-based diets for cats](/plant-based-diets-for-cats) for the research, commercial foods, home-prepared diets, and evidence limitations.
 
 ### **The responsible ethical standard**
 
@@ -1079,11 +1067,8 @@ pubmed.ncbi.nlm.nih.gov+2
 | Individual requirements  | Account for disease, age and nutritional tolerances.                  |
 | Avoidable exploitation   | Continue investigating suitable non-animal formulations.              |
 
-Commercial products such as those from Ami and Evolution Diet may warrant investigation as potential alternatives, but their current formulations and suitability must be evaluated individually. Their existence alone is not proof of nutritional adequacy for a particular animal.
+For commercial products, home formulation and veterinary monitoring, see [plant-based diets for cats](/plant-based-diets-for-cats). Care should protect the animals who depend on us while reducing avoidable exploitation of other animals.
 
-Never improvise a homemade vegan feline diet without specialist veterinary nutritional formulation.
-
-**Animals in our care should not become casualties of our desire to avoid exploiting other animals. The objective is to find solutions that protect both.**
 
 ## **36. Wildlife encountered at home**
 

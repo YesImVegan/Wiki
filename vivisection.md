@@ -12,6 +12,14 @@ tags: []
 
 In nineteenth-century Britain, campaigns against animal experiments grew alongside experimental physiology. Frances Power Cobbe and other campaigners formed the Victoria Street Society in 1875. The Cruelty to Animals Act 1876 established controls over animal experiments. The society continued to campaign and later took the name National Anti-Vivisection Society. [“Vivisection, Virtue, and the Law in the Nineteenth Century”](https://www.ncbi.nlm.nih.gov/books/NBK513716/)
 
+## Procedures and welfare
+
+Animal experiments can involve confinement, restraint, induced disease, exposure to chemicals or radiation, invasive procedures, or killing animals to examine tissues. Procedures and severity vary. The animals cannot agree to become research subjects, and acceptable care conditions cannot settle whether humans are justified in using them.
+
+## What animal studies can establish
+
+An animal model may illuminate mechanisms of disease or help identify a potential effect. Physiological and anatomical differences mean a result in another species does not, by itself, demonstrate safety or efficacy in humans. Some findings fail to transfer. Human tissue models, cell cultures, and computer simulations can address specific questions without using whole animals, and their usefulness depends on the question, their validation, and what the model represents. Scientific usefulness and the ethical permissibility of using animals are separate questions. [UKRI, replacement examples](https://www.ukri.org/who-we-are/mrc/our-policies-and-standards/research/research-involving-animals/3rs/)
+
 ## Vegan objections and alternatives
 
 From the principle of [veganism](/veganism), animals have interests in their bodily integrity and freedom. Using them as experimental subjects to advance somebody else’s objectives is a form of exploitation. Pain relief or less invasive methods can lessen harms while the research continues to use animals.

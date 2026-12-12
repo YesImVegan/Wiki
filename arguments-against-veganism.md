@@ -138,6 +138,14 @@ An activity that helped a population survive under historical circumstances need
 
 **Historical necessity is not permanent moral permission.**
 
+### Human digestion, canine teeth, and appeals to nature
+
+Human ancestors ate varied diets, and modern humans can digest meat and plant foods. Claims that humans lack the enzymes to digest meat, or that total gut length can by itself establish what humans should eat, do not follow from comparative anatomy. Ability to eat a food is separate from needing to eat it, and both questions are separate from the ethics of obtaining it. [Smithsonian Human Origins Program, early human diets](https://humanorigins.si.edu/human-characteristics/tools-food) · [Pobiner, evidence of meat-eating by early humans](https://www.nature.com/scitable/knowledge/library/evidence-for-meat-eating-by-early-humans-103874273/)
+
+Canine teeth may be involved in feeding, defence, or display. Male horses, for example, can have canine teeth while eating a plant diet. In comparisons across animals, distinguish true canines from tusks derived from incisors and from canine-shaped teeth of another type. A list of species with pronounced teeth is useful only when the teeth and the species’ actual diet are described accurately. [US National Park Service, mammal teeth](https://home.nps.gov/articles/000/mammal-teeth.htm)
+
+The *circle of life* objection invokes predation and death in nature. Human agriculture, breeding systems, and supply chains are human choices. Where people can assess consequences and have viable alternatives, the existence of predation does not by itself justify participating in those systems. Natural events such as disease also illustrate the difference between what occurs and what people have reason to allow or reproduce.
+
 ## **Part II — Nutrition and health**
 
 ## **4. Establishing the scientifically defensible position**
@@ -260,6 +268,10 @@ We should also distinguish leaving an ethical commitment from changing a diet fo
 
 **Nutritional education should remove misconceptions about the necessity of animal exploitation, not redefine veganism as a health program.**
 
+### Protein from plant foods
+
+Legumes, soy foods, grains, nuts, and seeds contribute protein. A varied diet meeting energy needs can supply all essential amino acids over the course of the day. Athletes’ needs vary with training and other factors. Examples of plant-based athletes illustrate that avoiding animal products does not rule out athletic performance, while anecdotes do not set an individual’s requirements. The Academy’s position concerns appropriately planned diets for adults. Blanket claims that animal protein inevitably causes kidney disease or cancer require evidence for the particular food, exposure, and outcome. [Academy of Nutrition and Dietetics, position paper on adult vegetarian dietary patterns](https://doi.org/10.1016/j.jand.2025.02.002) · [Practical vegan nutrition](/vegan-living)
+
 ## **Part III — Plants, crop deaths and agricultural harm**
 
 ## **6. The plants and crop-deaths arguments dictionary**
@@ -307,6 +319,10 @@ By contrast, the 2024 New York Declaration on Animal Consciousness identifies su
 
 sites.google.com
 
+
+Plants respond to light, touch, temperature, injury, and other stimuli. Physiological signalling and growth responses do not by themselves establish experienced pain. A review of plants’ responses to anaesthetics describes why those observations can be explained without the mechanisms associated with animal pain. Even if one granted a hypothetical concern about plant suffering, growing feed for animals can add crop production to the animal use involved. Feed sources vary, and the magnitude of any comparison depends on the system. [Mallatt et al., plants’ responses to anaesthetics](https://link.springer.com/article/10.1007/s00709-020-01550-9)
+
+Another recurring portrayal treats vegan eating as necessarily restrictive or joyless. Plant foods can be prepared within varied culinary traditions, from simple meals made with beans, grains, and vegetables to dishes served in restaurants. Enjoyment and convenience can explain why people make particular choices. They do not determine the ethical principle. See [vegan living](/vegan-living).
 
 ### **The two-part rebuttal**
 
@@ -683,6 +699,8 @@ This is important because it challenges both extreme claims:
 
 Vegan diets are not inherently expensive luxury diets, but neither can we claim that every person everywhere has equal access to an affordable, nutritionally adequate plant-based diet.
 
+In some areas, shelf-stable options such as canned or dried beans, lentils, grains, and nuts may be easier to obtain than fresh produce. Availability varies by store and household. Local markets or community gardens can supplement access where they operate, and changes to transport, incomes, and food distribution can address barriers at a wider scale. See [the USDA Food Access Research Atlas methodology](https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation).
+
 ### **Access and the ability to act**
 
 **A barrier to someone's ability to act on an ethical principle is not a refutation of the principle itself.**
@@ -864,6 +882,10 @@ Rescuing hens, maintaining their health and managing unfertilized eggs responsib
 Similarly, supporting insect biodiversity does not require treating bees as commercial honey-production systems.
 
 **Providing care is not a purchase of ownership rights over another individual's body.**
+
+### Effects beyond the purchaser
+
+An individual can have the legal freedom to choose a product while the choice still affects other animals. Purchases can support systems in which animals are confined, bred, and killed. Diets are also associated with environmental and health outcomes, but those are distinct from the animal-rights argument. Environmental impacts vary by production system and can include land conversion, water pollution, and greenhouse-gas emissions. Health comparisons should distinguish specific foods and outcomes and avoid treating group-level associations as a prediction for each person. [Poore and Nemecek, food production impacts](https://doi.org/10.1126/science.aaq0216) · [Dinu et al., review of observational health studies](https://doi.org/10.1080/10408398.2016.1138447)
 
 ## **Part X — Plant-based capitalism and corporate ethics**
 
