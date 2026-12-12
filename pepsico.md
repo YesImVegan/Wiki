@@ -12,13 +12,18 @@ tags: []
 
 | Product family | Examples |
 | --- | --- |
-| Frito-Lay snacks | Lay’s, Ruffles, Doritos, Tostitos, Cheetos, Fritos, SunChips, Smartfood, Stacy’s, Rold Gold, PopCorners, and Miss Vickie’s. |
-| Cereals and grain products | Quaker oats, granola bars, cereals, and rice cakes, along with Cap’n Crunch, Life, Pearl Milling Company, Rice-A-Roni, and Pasta Roni. |
-| Dips and regional foods | Sabra, Obela, Siete, Kurkure, Walkers, Sabritas, and Gamesa. |
-| Sports drinks and other beverages | Gatorade, Gatorlyte, Propel, Mountain Dew, Starry, Mug, Aquafina, Lifewtr, Bubly, and Poppi. |
+| Frito-Lay snacks | Lay’s, Ruffles, Doritos, Tostitos, Cheetos, Fritos, SunChips, Smartfood, Stacy’s, Rold Gold, PopCorners, Miss Vickie’s, Chester’s, Cracker Jack, Munchies, Santitas, and Off the Eaten Path. |
+| Cereals and grain products | Quaker oats, granola bars, cereals, and rice cakes, along with Cap’n Crunch, Life, Pearl Milling Company, Rice-A-Roni, Pasta Roni, Near East, Health Warrior, Bokomo, and Futurelife. |
+| Dips and regional foods | Sabra, Obela, Siete, Kurkure, Walkers, Sabritas, Gamesa, Emperador, Chokis, Elma Chips, Duyvis, Matutano, Simba, Smith’s, Sakata, and Snack a Jacks. |
+| Sports drinks and other beverages | Gatorade, Gatorlyte, Propel, Mountain Dew, Starry, Mug, Aquafina, Lifewtr, Bubly, Poppi, Mirinda, Manzanita Sol, Kas, and Paso de los Toros. |
+| Energy drinks and protein products | Amp Energy, Sting Energy, Adrenaline Rush, Fast Twitch, Muscle Milk, and Evolve. |
 | Home drinks equipment | SodaStream. |
 
 In 2022 PepsiCo sold a controlling stake in selected juice businesses to PAI Partners and retained a 39% non-controlling interest in the joint venture. Tropicana Brands Group lists Tropicana, Naked, KeVita, Izze, Twister, Dole, Copella, and Punica. Pure Leaf has been marketed through a tea partnership. Alvalle appears in historical European product lists. [PepsiCo, 2022 quarterly filing](https://pepsico.gcs-web.com/static-files/432bba4c-dfd8-47a4-9884-a33a0e987115#page=27) · [Tropicana Brands Group, brand portfolio](https://www.tropicanabrandsgroup.com/about-us) Confirm current ownership or distribution in the market of interest. A trademark inventory and a list of individual retail products are different records. [PepsiCo 2025 form 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+
+## Regional rights and distribution
+
+PepsiCo lists 7UP and 7UP Free among its trademarks outside the United States. In August 2025, Celsius Holdings bought Rockstar Energy’s US and Canadian rights from PepsiCo. PepsiCo retained rights outside those markets and became the primary distributor for Rockstar, Celsius, and Alani Nu in the US and Canada under the revised agreement. PepsiCo also reports distributing certain drinks that use separately owned trademarks, including through arrangements involving Lipton and Starbucks. Brand ownership, licensing, distribution, and an equity investment can each involve different companies and markets. [PepsiCo annual report, brand and trademark section](https://pepsico.gcs-web.com/static-files/23c95492-6a12-4315-b888-d52d81e9d8ed#page=13) · [Celsius Holdings annual report](https://www.sec.gov/Archives/edgar/data/1341766/000134176626000024/celh-20251231.htm)
 
 ## Ingredients, labour, and environmental impacts
 
