@@ -1,14 +1,18 @@
 ---
-title: Equestrianism
-description: The use of horses for riding, welfare, and animal autonomy.
+title: Horse
+description: Domestic horses, riding, the horse industry, and welfare and care.
 published: true
 editor: markdown
 tags: []
 ---
 
+The **horse** (*Equus caballus*) is a domesticated mammal in the family Equidae, which also includes asses and zebras. Humans have kept and bred horses for purposes including transportation, work, sport, and companionship. Domestic horses also include free-ranging populations descended from animals previously kept by humans. [ITIS, domestic horse](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=180691) · [American Museum of Natural History, horse](https://www.amnh.org/explore/ology/ology-cards/292-horse)
+
+## Equestrianism
+
 **Equestrianism** includes horseback riding for recreation, sport, and work. Riding is also described as companionship or a mutually beneficial relationship. In [vegan ethics](/veganism), the use of a horse’s body for leisure or sport raises a question about the horse’s autonomy as well as their welfare.
 
-## Physical and behavioral consequences
+### Physical and behavioral consequences
 
 A rider’s weight, saddle fit, training, duration of work, and equipment can affect a horse’s movement and comfort. Horses also need opportunities for social contact, movement, and forage, independent of whether people ride them. Pain-related behaviours may be subtle or mistaken for disobedience. Research on the Ridden Horse Pain Ethogram examines behaviours that can help an observer identify musculoskeletal pain in a ridden horse. It is evidence about assessment and does not establish that every horse experiences the same pain. [Dyson, “The Ridden Horse Pain Ethogram”](https://fchorse.com/wp-content/uploads/2024/10/Equine-Veterinary-Education-2021-Dyson-The-Ridden-Horse-Pain-Ethogram1.pdf) Bits, spurs and whips can be used to apply pressure and control behavior; their use can cause distress or injury. The degree of harm varies, so the argument should not depend on asserting that every ridden horse experiences identical pain.
 

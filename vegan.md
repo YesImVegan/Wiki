@@ -82,4 +82,4 @@ Feminism, anti-racism, environmentalism, and other movements can intersect with 
 - [Vegan living](/vegan-living)
 - [Animal exploitation](/animal-exploitation)
 - [Animal-derived ingredients](/animal-derived-ingredients)
-- [Honey production](/honey-production)
+- [Honey production](/honey)

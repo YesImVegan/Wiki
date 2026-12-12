@@ -1,14 +1,14 @@
 ---
-title: Honey production
+title: Honey
 description: Honey production, the use of bees, and alternatives to honey.
 published: true
 editor: markdown
 tags: []
 ---
 
-Honey is produced by bees from nectar and stored as food for their colony. It is commonly used by humans as a sweetener, but its availability to humans does not establish a right to take it. [Veganism](/veganism) rejects the treatment of other animals as resources, including insects.
+**Honey** is produced by bees from nectar and stored as food for their colony. It is commonly used by humans as a sweetener, but its availability to humans does not establish a right to take it. [Veganism](/veganism) rejects the treatment of other animals as resources, including insects.
 
-## Exploitation of bees
+## Production and exploitation of bees
 
 Commercial beekeeping manages colonies to obtain honey and other products. Transport to pollination sites and pesticide exposure are separate welfare and environmental considerations. Their significance depends on the operation and the wider growing system. Depending on the operation, practices may include transporting hives, controlling queens and reproduction, harvesting stored honey and replacing some of it with a sugar solution or other feed. Handling can injure or kill individual bees. [The Vegan Society, “The honey industry”](https://www.vegansociety.com/go-vegan/why-go-vegan/honey-industry) Practices vary, and not all beekeepers use the same methods. The ethical question remains even where a beekeeper avoids particularly harmful methods: are the bees being maintained for their own interests, or for human access to their labor and products?
 
