@@ -27,7 +27,7 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Dairy farming](/dairy-production-and-veganism)
 - [Dole](/dole)
 - [Donald Watson](/donald-watson)
-- [Eat Just animal-testing allegations](/animal-testing-and-eat-just)
+- [Eat Just](/animal-testing-and-eat-just)
 - [Egg production](/egg-production-and-veganism)
 - [Equal consideration of interests](/equal-consideration-of-interests)
 - [Equestrianism](/ethics-of-horseback-riding)
