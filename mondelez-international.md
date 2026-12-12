@@ -10,7 +10,11 @@ tags: []
 
 ## Nabisco and Oreo
 
-Nabisco is the historical biscuit and cracker business associated with Oreo, Ritz, Chips Ahoy!, Wheat Thins, and Triscuit. Earlier Nabisco ownership and product listings should be read in their historical context. Oreo is a brand with multiple products and market-specific ingredients. Whether a particular Oreo product uses dairy or other animal-derived materials must be checked on the local packet. A precautionary cross-contact statement and a deliberately added ingredient answer different questions. The corporate ethics question applies separately even when a recipe has no animal-derived ingredients. [Mondelēz, corporate and brand history](https://www.mondelezinternational.com/about-us/who-we-are/our-history/index.html)
+Nabisco is the historical biscuit and cracker business associated with [Oreo](/oreo), Ritz, Chips Ahoy!, Wheat Thins, Triscuit, and Nutter Butter. Earlier ownership and product listings should be read in their historical context. The Oreo article covers product ingredients, milk cross-contact, sugar refining, and cocoa labelling. [Mondelēz corporate history](https://www.mondelezinternational.com/about-us/who-we-are/our-history/index.html)
+
+## Nabisco factory labour
+
+In 2015, Mondelēz announced that it would install four new production lines in Salinas, Mexico, replacing nine older lines at its Chicago biscuit plant. About 600 Chicago jobs were affected in 2016. The Chicago plant continued to produce other snacks after the shift. Workers and their union opposed the layoffs, citing lost livelihoods and pressure on wages and benefits. In 2021, Nabisco workers struck over contract demands that included working hours and concerns about outsourcing. [Mondelēz investment announcement](https://ir.mondelezinternational.com/static-files/79ee6749-f32a-4e76-b9bb-53593a22e0bc#page=1) · [Chicago worker accounts](https://chicago.suntimes.com/2016/4/4/18326429/workers-nabisco-layoffs-more-than-campaign-trail-sound-bites) · [Los Angeles Times on the production shift](https://www.latimes.com/business/la-fi-mexico-jobs-20161212-story.html) · [2021 strike coverage](https://www.axios.com/2021/08/17/nabisco-workers-strike-outsourcing)
 
 ## Cocoa, palm oil, and labour
 

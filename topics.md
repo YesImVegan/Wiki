@@ -46,6 +46,7 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Kraft Heinz](/kraft-heinz)
 - [Meat paradox](/meat-paradox)
 - [Mondelēz International](/mondelez-international)
+- [Oreo](/oreo)
 - [Moral agency and moral patienthood](/moral-agency-and-moral-patienthood)
 - [Necessity and preference in animal use](/necessity-and-preference-in-animal-use)
 - [Nestlé](/nestle)
