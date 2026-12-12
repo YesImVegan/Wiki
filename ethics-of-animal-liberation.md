@@ -10,8 +10,6 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-# Ethics of animal liberation
-
 ## Related core concepts
 
 - [Species lottery](/species-lottery)
@@ -48,7 +46,7 @@ An individual can oppose animal cruelty while supporting animal exploitation. An
 
 Understanding these distinctions is essential to protecting the meaning of veganism.
 
-# **1. The historical foundation of veganism and animal liberation**
+## **1. The historical foundation of veganism and animal liberation**
 
 Veganism did not originate as an environmental initiative, a health movement or a contemporary dietary trend.
 
@@ -137,7 +135,7 @@ This is a selected intellectual history, not an exhaustive account of animal eth
 The Vegan Society+5
 
 
-# **2. Leslie J. Cross: veganism as a principle, not a diet**
+## **2. Leslie J. Cross: veganism as a principle, not a diet**
 
 THE PRINCIPLE OF NON-EXPLOITATION
 
@@ -189,7 +187,7 @@ Conversely, veganism's ethical scope does not end when someone finishes eating.
 
 **A diet determines what you consume. Veganism concerns your relationship with other animals.**
 
-# **3. Richard Ryder: naming speciesism**
+## **3. Richard Ryder: naming speciesism**
 
 Richard Ryder introduced the term *speciesism* in 1970.
 
@@ -221,7 +219,7 @@ A fish does not need the right to vote in a human election. But their inability 
 
 **Equal moral consideration does not mean identical treatment.**
 
-# **4. The major philosophical schools of animal ethics**
+## **4. The major philosophical schools of animal ethics**
 
 One of the most important things to understand is that animal advocacy is not philosophically unified.
 
@@ -425,7 +423,7 @@ Rather than treating them automatically as intruders, the framework asks what ri
 Will Kymlicka+1
 
 
-# **5. Comparing the philosophical frameworks**
+## **5. Comparing the philosophical frameworks**
 
 | Thinker                | Ethical foundation              | Central emphasis                            |
 | ---------------------- | ------------------------------- | ------------------------------------------- |
@@ -452,7 +450,7 @@ One can agree with Nussbaum that animals should flourish while maintaining that 
 
 The encyclopedia should preserve these distinctions rather than treating every prominent animal advocate as a representative of the same philosophy.
 
-# **6. Animal welfare versus animal liberation**
+## **6. Animal welfare versus animal liberation**
 
 
 ## **Animal welfare**
@@ -522,7 +520,7 @@ The first follows from the definitions. The second is a contested empirical and 
 
 Reducing immediate suffering can benefit an animal while the institution causing that suffering continues to exploit animals.
 
-# **7. Abolitionism, reductionism and welfarism**
+## **7. Abolitionism, reductionism and welfarism**
 
 These terms need permanent dictionary entries.
 
@@ -547,7 +545,7 @@ Similarly, someone who stops exploiting animals for food but continues exploitin
 
 **Reducing participation in exploitation and rejecting exploitation as a principle are different things.**
 
-# **8. The argument from species overlap**
+## **8. The argument from species overlap**
 
 Historically, this has also been called the *argument from marginal cases*. The terminology *species overlap* avoids characterizing humans with particular disabilities as marginal individuals.
 
@@ -609,7 +607,7 @@ The essential message is:
 
 **The species you were born into was not an achievement, a choice or a moral qualification.**
 
-# **9. Moral agents versus moral patients**
+## **9. Moral agents versus moral patients**
 
 This distinction addresses many recurring anti-vegan arguments.
 
@@ -652,7 +650,7 @@ The ability to bear ethical responsibility does not establish permission to expl
 
 If anything, greater capacity for ethical reasoning can create greater responsibilities.
 
-# **10. Sentience versus animality**
+## **10. Sentience versus animality**
 
 The scope of non-exploitation and the role of sentience are separate questions.
 
@@ -717,7 +715,7 @@ However, the biological definition of an animal alone does not prove a particula
 
 The principle of non-exploitation applies to all animals, including species whose subjective experience remains uncertain.
 
-# **11. Equal consideration versus identical treatment**
+## **11. Equal consideration versus identical treatment**
 
 Species equality does not mean that every individual should receive exactly the same treatment.
 
@@ -737,7 +735,7 @@ The governing principle is that differences in treatment require morally relevan
 
 **Equality does not require biological sameness.**
 
-# **12. Intrinsic value versus instrumental value**
+## **12. Intrinsic value versus instrumental value**
 
 Instrumental value describes something's usefulness in achieving another objective.
 
@@ -773,7 +771,7 @@ But they do not necessarily challenge the assumption that human utility determin
 
 **An animal does not need to earn the right to exist by performing a service for humans.**
 
-# **13. Bodily autonomy, consent and exploitation**
+## **13. Bodily autonomy, consent and exploitation**
 
 Bodily autonomy concerns an individual's ability to exercise control over their own body.
 
@@ -836,7 +834,7 @@ Restraining an injured bird to provide necessary medical treatment is ethically 
 
 The purpose, proportionality, circumstances and available alternatives matter.
 
-# **14. Negative rights and positive obligations**
+## **14. Negative rights and positive obligations**
 
 Animal liberation is not exclusively about what humans should refrain from doing.
 
@@ -876,7 +874,7 @@ Ending commercial animal breeding does not mean abandoning animals who already e
 
 **Liberation includes responsibility for the consequences of past exploitation.**
 
-# **15. Necessity, survival and unavoidable harm**
+## **15. Necessity, survival and unavoidable harm**
 
 This is one of the most difficult sections because necessity is routinely invoked both in legitimate ethical dilemmas and as a justification for ordinary convenience.
 
@@ -962,7 +960,7 @@ Unclear
 
 This framework deliberately examines the circumstances rather than treating every inconvenience as an exception.
 
-# **16. Moral perfectionism and the impossibility argument**
+## **16. Moral perfectionism and the impossibility argument**
 
 One of the most common objections to veganism is that humans cannot exist without causing any animal harm.
 
@@ -1011,7 +1009,7 @@ They can differ in intention, necessity, avoidability, causation, economic suppo
 
 This distinction applies to crop deaths, technology and other cases where animal harm occurs within broader systems.
 
-# **17. Human privilege**
+## **17. Human privilege**
 
 Human privilege describes the advantages humans claim on the basis of species membership.
 
@@ -1052,7 +1050,7 @@ Ethics concerns what humans should do.
 
 **Power is a capability, not a justification.**
 
-# **18. Apologism and the dilution of ethical principles**
+## **18. Apologism and the dilution of ethical principles**
 
 Apologism is a general term for the defense or justification of a particular belief, institution or practice.
 
@@ -1088,7 +1086,7 @@ It is important to distinguish:
 
 The distinction depends on the reasoning, not merely the identity of the person presenting the argument.
 
-# **19. Free-living animals and the ethics of natural suffering**
+## **19. Free-living animals and the ethics of natural suffering**
 
 This is an area of genuine philosophical disagreement.
 
@@ -1132,7 +1130,7 @@ Ending human exploitation and preventing every occurrence of suffering in nature
 
 Veganism does not become incoherent merely because it does not immediately solve every problem affecting every animal.
 
-# **20. The strongest objections to animal liberation**
+## **20. The strongest objections to animal liberation**
 
 A comprehensive encyclopedia should preserve opposing philosophical arguments and examine their premises.
 
@@ -1155,7 +1153,7 @@ The point is not that ethical philosophy has no remaining disagreements.
 
 It is that a defense of animal exploitation requires actual moral reasoning rather than simply invoking an existing social arrangement.
 
-# **21. The philosophical fallacies dictionary**
+## **21. The philosophical fallacies dictionary**
 
 See Volume V for related concepts in psychology.
 
@@ -1213,10 +1211,10 @@ See Volume V for related concepts in psychology.
 | Virtue ethics                | Ethical approaches emphasizing character and moral virtues.                                                 |
 | Welfarism                    | In animal advocacy, an approach emphasizing improvements to animals' treatment and welfare.                 |
 
-# **22. The ethical framework**
+## **22. The ethical framework**
 
 
-# **The twelve principles of animal liberation**
+## **The twelve principles of animal liberation**
 
 ## **01**
 
@@ -1290,7 +1288,7 @@ Recognize obligations arising from harm, captivity and dependency created by hum
 
 The objective is ending exploitation, rather than merely making exploitation more acceptable.
 
-# **23. Essential philosophical reading library**
+## **23. Essential philosophical reading library**
 
 **Historical foundations**
 

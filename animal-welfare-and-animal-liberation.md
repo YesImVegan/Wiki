@@ -8,8 +8,6 @@ source_status: user-concept-and-ethical-position
 review_status: needs-editorial-review
 ---
 
-# Animal welfare and animal liberation
-
 Improving an animal's treatment does not necessarily end the exploitative relationship.
 
 Welfare reforms may reduce suffering or improve conditions for individuals. That potential benefit should be described accurately. It does not automatically establish that ownership, confinement, breeding, commodification or killing has ended.

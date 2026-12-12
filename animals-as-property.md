@@ -8,8 +8,6 @@ source_status: user-concept-and-ethical-position
 review_status: needs-legal-and-philosophical-review
 ---
 
-# Animals as property
-
 A legal system may classify animals as property or regulate ownership. That legal status does not, by itself, establish that every use of an animal is ethically justified.
 
 Separate:

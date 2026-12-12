@@ -8,8 +8,6 @@ source_status: user-concept
 review_status: needs-editorial-review
 ---
 
-# Species lottery
-
 **Core formulation:** You didn't choose your species. Neither did they.
 
 The Species Lottery is a thought experiment examining the arbitrary circumstances into which individuals are born. Humans do not choose their species before existence; neither do pigs, chickens, cows, lobsters, spiders, mosquitoes or other animals.

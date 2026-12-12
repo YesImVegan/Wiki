@@ -8,8 +8,6 @@ source_status: user-concept-and-research-summary
 review_status: needs-editorial-review
 ---
 
-# Selective empathy
-
 Selective empathy occurs when concern, recognition or protection is distributed unevenly among animals based on familiarity, appearance, charisma, utility, cultural role or species membership.
 
 Applications include:

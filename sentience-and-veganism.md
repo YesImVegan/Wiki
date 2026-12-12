@@ -8,8 +8,6 @@ source_status: user-concept-and-ethical-position
 review_status: needs-scientific-and-editorial-review
 ---
 
-# Sentience and veganism
-
 Veganism is the principle that humans should live without exploiting other animals. The obligation falls on humans. It applies to our conduct regardless of how much we know about an animal’s intelligence, nervous system, or subjective experience.
 
 ## What the evidence can tell us

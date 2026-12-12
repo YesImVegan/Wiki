@@ -8,8 +8,6 @@ source_status: user-concept-and-research-summary
 review_status: needs-animal-care-and-editorial-review
 ---
 
-# Animal rescue and sanctuaries
-
 Distinguish care organized around an animal's needs from institutions that maintain animals primarily for production, entertainment, sale or other human objectives.
 
 Relevant questions:

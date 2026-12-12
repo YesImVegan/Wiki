@@ -8,8 +8,6 @@ source_status: user-concept-and-research-summary
 review_status: needs-scientific-review
 ---
 
-# Overlooked animals in animal ethics
-
 The animal reference must not be limited to familiar vertebrates or animals with centralized nervous systems.
 
 Ensure coverage of:

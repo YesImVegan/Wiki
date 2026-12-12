@@ -10,8 +10,6 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-# Animal liberation advocacy
-
 ## Related core concepts
 
 - [Speciesism in vegan communities](/speciesism-in-vegan-communities)
@@ -41,7 +39,7 @@ The guiding principle for this volume is:
 
 **The purpose of animal liberation advocacy is not to make exploitation more socially acceptable. It is to challenge and ultimately end the exploitation itself.**
 
-# **Part I — Establishing the purpose of advocacy**
+## **Part I — Establishing the purpose of advocacy**
 
 ## **1. Education versus conversion**
 
@@ -126,7 +124,7 @@ A company introducing a plant-based burger demonstrates a commercial decision. I
 
 These outcomes can contribute to broader change, but they should be described accurately.
 
-# **Part II — What the scientific research says about advocacy**
+## **Part II — What the scientific research says about advocacy**
 
 ## **3. The effectiveness problem**
 
@@ -142,25 +140,25 @@ Green, Smith and Mathur published a major meta-analysis in *Appetite*, first rel
 
 ## **Research into reducing animal-product consumption**
 
-# **35**
+## **35**
 
 Research papers
 
-# **41**
+## **41**
 
 Studies
 
-# **112**
+## **112**
 
 Interventions
 
-# **\~87,000**
+## **\~87,000**
 
 Participants
 
 Overall standardized effect on consumption
 
-# **0.07**
+## **0.07**
 
 95% confidence interval: 0.02–0.12
 
@@ -214,7 +212,7 @@ An accurate statement about animal exploitation might fail to persuade someone. 
 
 The preferable objective is to develop strategies that preserve ethical integrity while improving their ability to produce meaningful change.
 
-# **Part III — Abolitionism, reductionism and movement integrity**
+## **Part III — Abolitionism, reductionism and movement integrity**
 
 ## **6. Unapologetic vegan advocacy**
 
@@ -318,7 +316,7 @@ Health, environmental, financial and culinary benefits can make non-animal alter
 
 But they should not displace the animals as the central ethical concern of the movement.
 
-# **Part IV — Moral accountability, shame and social pressure**
+## **Part IV — Moral accountability, shame and social pressure**
 
 ## **10. Is shaming an effective form of advocacy?**
 
@@ -391,7 +389,7 @@ The purpose of accountability is to make the ethical issue visible, not simply t
 
 **Discomfort can accompany education, but it is not a reliable substitute for education.**
 
-# **Part V — The silencing of vegans**
+## **Part V — The silencing of vegans**
 
 ## **12. The silencing taxonomy**
 
@@ -450,7 +448,7 @@ One response is:
 
 > You could also leave the animals alone and live your life.
 
-# **Part VI — Debate methodology**
+## **Part VI — Debate methodology**
 
 ## **14. The three audiences in a public debate**
 
@@ -529,7 +527,7 @@ Ending an unproductive conversation does not concede the argument.
 
 An activist's time is a finite resource that can be used to educate others, develop materials or support broader institutional change.
 
-# **Part VII — Anti-vegan trolling and social media dynamics**
+## **Part VII — Anti-vegan trolling and social media dynamics**
 
 ## **18. Why antagonistic engagement can increase visibility**
 
@@ -605,7 +603,7 @@ Without additional evidence, we cannot establish which effect predominates.
 
 **Virality is a distribution outcome, not a moral outcome.**
 
-# **Part VIII — Educational formats and content creation**
+## **Part VIII — Educational formats and content creation**
 
 ## **22. The educational depth model**
 
@@ -662,7 +660,7 @@ The Meatflake Brain, for example, should remain identifiable as satirical anatom
 
 Its exaggerated regions can correspond to real psychological concepts without suggesting that anti-vegans possess a scientifically distinct brain structure.
 
-# **Part IX — Investigative footage and documentary evidence**
+## **Part IX — Investigative footage and documentary evidence**
 
 ## **24. Why visual documentation matters**
 
@@ -737,7 +735,7 @@ Content warnings, appropriate placement and non-graphic alternatives can make in
 
 Someone can acquire an accurate understanding of exploitation without being subjected to repeated psychological distress.
 
-# **Part XI — Intersectionality and animal-centered advocacy**
+## **Part XI — Intersectionality and animal-centered advocacy**
 
 ## **30. The distinction between overlapping issues and identical movements**
 
@@ -767,7 +765,7 @@ However, the justification for respecting other animals should not depend exclus
 
 **Animals should not have to become relevant to a human social justice issue before their exploitation becomes worthy of opposition.**
 
-# **Part XII — Institutional transformation**
+## **Part XII — Institutional transformation**
 
 ## **31. Why individual consumer choices are not the entire movement**
 
@@ -797,7 +795,7 @@ In 2024, researchers published results from six randomized controlled trials acr
 
 Change in probability of selecting a plant-based meal
 
-# **+43 percentage points**
+## **+43 percentage points**
 
 When the plant-based meal was presented as the default option rather than the meat-containing meal.
 
@@ -884,7 +882,7 @@ Care for existing dependent animals and prevent the reemergence of exploitative 
 
 Proposed conceptual framework. Societal transitions are nonlinear and different industries may progress at different rates.
 
-# **Part XIV — Measuring the impact of advocacy**
+## **Part XIV — Measuring the impact of advocacy**
 
 ## **38. The theory of change**
 
@@ -949,7 +947,7 @@ A useful advocacy measurement system should include more than social media engag
 
 We should avoid claiming precise numbers of animals saved by individual graphics or social media interactions without a defensible causal model.
 
-# **Part XV — Activist sustainability**
+## **Part XV — Activist sustainability**
 
 ## **41. Burnout and the responsibility to continue**
 
@@ -983,7 +981,7 @@ It is part of maintaining the capacity to continue doing useful work for them.
 
 **You do not have to answer every anti-vegan comment to remain committed to animal liberation.**
 
-# **Part XVI — The master advocacy terminology dictionary**
+## **Part XVI — The master advocacy terminology dictionary**
 
 | Term                     | Working definition                                                                                      |
 | ------------------------ | ------------------------------------------------------------------------------------------------------- |
@@ -1038,7 +1036,7 @@ It is part of maintaining the capacity to continue doing useful work for them.
 
 These definitions are working encyclopedia entries. Some have broader meanings or competing interpretations in academic literature.
 
-# **Part XVII — Research library**
+## **Part XVII — Research library**
 
 ## **42. Principal academic and institutional references**
 

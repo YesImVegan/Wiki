@@ -10,8 +10,6 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-# Speciesism in culture
-
 RESEARCH EXPANSION · 5 DECEMBER 2026 · CONTINUATION OF EDITION 1.0
 
 This research uncovered something particularly important: speciesism isn't confined to insults, idioms or agricultural terminology. It is also embedded in the stories we tell children, the language used by entertainment businesses, religious interpretations of humanity's relationship with other animals, and the marketing techniques used to make animal exploitation appealing.
@@ -38,7 +36,7 @@ pmc.ncbi.nlm.nih.gov+1
 
 Cultural institutions help shape which animals people value, fear, exploit or overlook.
 
-# **18. Entertainment: turning animals into performers, attractions and exhibits**
+## **18. Entertainment: turning animals into performers, attractions and exhibits**
 
 High-priority category
 
@@ -205,7 +203,7 @@ An animal being called a star doesn't establish that they have a choice about pa
 
 **Encyclopedia distinction:** We should classify these as context-dependent objectification, not automatically condemn every production that identifies an animal actor.
 
-# **19. Hunting and fishing: the vocabulary of killing without saying killing**
+## **19. Hunting and fishing: the vocabulary of killing without saying killing**
 
 High-priority category
 
@@ -366,7 +364,7 @@ Taylor & Francis Online+2
 
 We should never claim that every fish dies after release. That would be inaccurate. The problem is that the expression can conceal injury and risk even when the individual survives.
 
-# **20. Religion and theology: the language of human dominion**
+## **20. Religion and theology: the language of human dominion**
 
 This section requires particular care.
 
@@ -494,7 +492,7 @@ OUP Academic+1
 
 We should also examine Buddhist, Hindu, Jain, Islamic and Jewish traditions separately rather than treating Christianity as representative of religion in general.
 
-# **21. Folklore, mythology and animal characters**
+## **21. Folklore, mythology and animal characters**
 
 Cultural and historical analysis
 
@@ -640,7 +638,7 @@ Taylor & Francis Online+1
 
 **Encyclopedia rule:** We should distinguish animal representation from animal degradation. A story that gives an animal a personality is not inherently speciesist. A story that systematically presents animality as inferior deserves closer examination.
 
-# **22. Children's media: teaching children which animals matter**
+## **22. Children's media: teaching children which animals matter**
 
 High-priority category
 
@@ -768,7 +766,7 @@ For instance, *Who Killed Cock Robin?* makes the death of a bird the central nar
 
 The point is to investigate what children are taught to associate with animals, death, hunting and human control.
 
-# **23. Companion animals, ownership and breeding language**
+## **23. Companion animals, ownership and breeding language**
 
 High-priority category
 
@@ -867,7 +865,7 @@ Ending an individual's suffering when there is no reasonable alternative is diff
 
 The same word can conceal very different circumstances.
 
-# **24. Advertising and consumer marketing: selling exploitation through emotion**
+## **24. Advertising and consumer marketing: selling exploitation through emotion**
 
 High-priority category
 
@@ -968,7 +966,7 @@ An especially important distinction:
 
 Not every environmental or welfare claim is necessarily false. A claim can be factually accurate about a particular production standard while still failing to address the underlying exploitation.
 
-# **25. Additional alphabetical entries from Volume II**
+## **25. Additional alphabetical entries from Volume II**
 
 These should be added to the main A–Z dictionary.
 
@@ -1057,7 +1055,7 @@ These should be added to the main A–Z dictionary.
 | Farm-to-table              | COM, EUP       | Hides the journey from living individual to commodity                |
 | Locally raised             | SEL            | Geographic origin is not evidence that exploitation has ended        |
 
-# **26. The intersectional audit**
+## **26. The intersectional audit**
 
 A definitive encyclopedia should not examine speciesism in isolation from other forms of discrimination.
 

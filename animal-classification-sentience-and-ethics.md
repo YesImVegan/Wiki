@@ -8,8 +8,6 @@ source_status: user-concept
 review_status: needs-scientific-and-editorial-review
 ---
 
-# Animal classification, sentience and ethics
-
 Keep four different questions separate:
 
 1. **Biological classification:** Is the organism an animal?

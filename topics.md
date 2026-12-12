@@ -6,8 +6,6 @@ editor: markdown
 tags: []
 ---
 
-# Topics
-
 - [Animal classification, sentience and ethics](/animal-classification-sentience-and-ethics)
 - [Animal consciousness and cognition](/animal-consciousness-and-cognition)
 - [Animal exploitation](/animal-exploitation)

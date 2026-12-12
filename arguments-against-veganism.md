@@ -10,8 +10,6 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-# Arguments against veganism
-
 ## Related core concepts
 
 - [Sentience and veganism](/sentience-and-veganism)
@@ -68,7 +66,7 @@ Not every argument in these categories is fallacious. Some raise legitimate ques
 
 The fallacy arises when the conclusion exceeds what the argument actually establishes.
 
-# **Part I — Biology, evolution and human nature**
+## **Part I — Biology, evolution and human nature**
 
 ## **3. The biological arguments**
 
@@ -140,7 +138,7 @@ An activity that helped a population survive under historical circumstances need
 
 **Historical necessity is not permanent moral permission.**
 
-# **Part II — Nutrition and health**
+## **Part II — Nutrition and health**
 
 ## **4. Establishing the scientifically defensible position**
 
@@ -262,7 +260,7 @@ We should also distinguish leaving an ethical commitment from changing a diet fo
 
 **Nutritional education should remove misconceptions about the necessity of animal exploitation, not redefine veganism as a health program.**
 
-# **Part III — Plants, crop deaths and agricultural harm**
+## **Part III — Plants, crop deaths and agricultural harm**
 
 ## **6. The plants and crop-deaths arguments dictionary**
 
@@ -376,7 +374,7 @@ Mottet and colleagues' 2017 analysis estimated:
 
 ## **Global livestock feed by dry matter**
 
-# **86%**
+## **86%**
 
 not currently eaten by humans
 
@@ -384,7 +382,7 @@ not currently eaten by humans
 
 14% human-edible
 
-# **6 billion tonnes**
+## **6 billion tonnes**
 
 Estimated annual global livestock feed consumption, dry matter, in the 2017 analysis.
 
@@ -409,7 +407,7 @@ Third, even a particular food-production system with fewer incidental deaths wou
 
 **Veganism is not the claim that existing plant agriculture is harmless. It is opposition to animal exploitation, alongside the responsibility to address avoidable harms.**
 
-# **Part IV — Land use, sustainability and regenerative agriculture**
+## **Part IV — Land use, sustainability and regenerative agriculture**
 
 ## **9. The environmental arguments dictionary**
 
@@ -453,7 +451,7 @@ Relative to the study's 2010 reference scenario
 
 24%
 
-# **−76%**
+## **−76%**
 
 Estimated reduction in food-related land use, approximately 3.1 billion hectares.
 
@@ -534,7 +532,7 @@ Even if a particular grazing system provides an environmental benefit, a separat
 
 That is why environmentalism and veganism should not be treated as interchangeable ethical positions.
 
-# **Part V — Technology, medicine and unavoidable systemic involvement**
+## **Part V — Technology, medicine and unavoidable systemic involvement**
 
 ## **13. The technology arguments dictionary**
 
@@ -625,7 +623,7 @@ Someone taking medically necessary medication without a suitable alternative is 
 
 **Necessary treatment should not be discontinued on the basis of animal-testing concerns.** Discuss suitable alternatives with the prescribing clinician.
 
-# **Part VI — Poverty, accessibility and economic arguments**
+## **Part VI — Poverty, accessibility and economic arguments**
 
 ## **16. The economics arguments dictionary**
 
@@ -691,7 +689,7 @@ Vegan diets are not inherently expensive luxury diets, but neither can we claim 
 
 If access is the problem, then improving access is the appropriate response.
 
-# **Part VII — Personal choice, morality and human privilege**
+## **Part VII — Personal choice, morality and human privilege**
 
 ## **18. The ethical arguments dictionary**
 
@@ -781,7 +779,7 @@ The objective of animal liberation is not to maintain enormous artificially bred
 
 It is to end the exploitative relationship while responsibly caring for animals who already exist.
 
-# **Part VIII — Religion and tradition**
+## **Part VIII — Religion and tradition**
 
 ## **21. The religious arguments dictionary**
 
@@ -814,7 +812,7 @@ But we should not categorically claim the Bible contains no references to permit
 
 A more defensible religious argument examines whether permission in a historical context establishes a present-day obligation or justifies every modern system of exploitation.
 
-# **Part IX — Common attempts to create vegan exceptions**
+## **Part IX — Common attempts to create vegan exceptions**
 
 ## **22. The definitional arguments dictionary**
 
@@ -867,7 +865,7 @@ Similarly, supporting insect biodiversity does not require treating bees as comm
 
 **Providing care is not a purchase of ownership rights over another individual's body.**
 
-# **Part X — Plant-based capitalism and corporate ethics**
+## **Part X — Plant-based capitalism and corporate ethics**
 
 ## **24. The corporate arguments dictionary**
 
@@ -909,7 +907,7 @@ It is equally inaccurate to pretend purchasing beans sends the same product-dema
 
 Where practical alternatives exist, purchasing from vegan companies directs spending toward businesses that avoid animal products.
 
-# **Part XI — Companion animals, rescue and feeding**
+## **Part XI — Companion animals, rescue and feeding**
 
 ## **26. The companion-animal arguments dictionary**
 
@@ -970,7 +968,7 @@ But any dietary transition must prioritize the health of the animal already in o
 
 Homemade experimental feline diets should not be substituted for properly formulated nutrition.
 
-# **Part XII — Attacks on vegans and vegan advocacy**
+## **Part XII — Attacks on vegans and vegan advocacy**
 
 ## **28. The rhetorical arguments dictionary**
 
@@ -1026,7 +1024,7 @@ The concern arises when criticism of the messenger is substituted for evaluation
 
 **You can disagree with how someone advocates without establishing that the exploitation they oppose is ethically acceptable.**
 
-# **Part XIII — Historical misinformation**
+## **Part XIII — Historical misinformation**
 
 ## **30. The historical arguments dictionary**
 
@@ -1059,7 +1057,7 @@ That reasoning is guilt by association.
 
 The vegan ethical principle must be evaluated on its own merits.
 
-# **Part XIV — The master fallacy and argument classification system**
+## **Part XIV — The master fallacy and argument classification system**
 
 ## **31. The logical fallacies glossary**
 
@@ -1104,7 +1102,7 @@ For example, invoking expert opinion is not automatically an appeal-to-authority
 
 We must evaluate the argument in context.
 
-# **Source register**
+## **Source register**
 
 ## **32. Nutrition, biology and health**
 

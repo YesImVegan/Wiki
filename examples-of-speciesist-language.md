@@ -9,8 +9,6 @@ review_status: needs-editorial-review
 citations_status: needs-verification
 ---
 
-# Examples of speciesist language
-
 Companion to [Volume I](/speciesist-language).
 
 Let's go considerably deeper than a list of animal-related insults.
@@ -114,7 +112,7 @@ These categories overlap. An expression can belong to several simultaneously.
 
 Let's unpack them.
 
-# **3. Violent idioms: making animal killing ordinary**
+## **3. Violent idioms: making animal killing ordinary**
 
 High-priority category
 
@@ -603,7 +601,7 @@ This is especially interesting when compared with the scientific research showin
 
 The problem isn't that humans should never describe behavior using an animal analogy. The problem is the recurring assumption that being like another animal is inherently degrading.
 
-# **7. Food language: turning individuals into ingredients**
+## **7. Food language: turning individuals into ingredients**
 
 High-priority category
 
@@ -840,7 +838,7 @@ Similarly, "bag limit" makes animals sound like quantities of permissible acquis
 
 "Non-target species" can obscure the individuals who were unintentionally captured or killed.
 
-# **8. Industrial euphemisms: concealing what happens to animals**
+## **8. Industrial euphemisms: concealing what happens to animals**
 
 This is where speciesist language becomes especially powerful.
 
@@ -983,7 +981,7 @@ Vegan Australia+1
 
 **Nuance:** Terms such as euthanasia, culling and harvesting can have legitimate technical uses. Euthanasia, for example, can describe a veterinary decision made to end an individual's suffering. We should not automatically equate that with killing healthy animals for commercial convenience. The actual action and context matter.
 
-# **9. Grammar that turns animals into objects**
+## **9. Grammar that turns animals into objects**
 
 This is one of the most important areas because speciesism can be encoded into sentence structure without using a single insult.
 
@@ -1131,7 +1129,7 @@ Likewise, legal ownership terminology may be necessary when describing the law.
 
 The important distinction is between recognizing a relationship of care and reducing the individual to an owned possession.
 
-# **10. Human exceptionalism: when being an animal becomes an insult**
+## **10. Human exceptionalism: when being an animal becomes an insult**
 
 This is an especially revealing category.
 
@@ -1207,7 +1205,7 @@ The important point is that the underlying hierarchy makes animality a convenien
 
 Again, these expressions have different histories and meanings. A zoologist discussing animal instincts is not automatically expressing speciesism. The problem is using animality as a synonym for inferiority.
 
-# **11. Pests, vermin, invasive species and unwanted animals**
+## **11. Pests, vermin, invasive species and unwanted animals**
 
 High-priority category
 
@@ -1338,7 +1336,7 @@ Just Language in Ecology Education+1
 
 **The principle:** We can describe ecological consequences without turning individual animals into villains.
 
-# **12. A much larger inventory of speciesist idioms**
+## **12. A much larger inventory of speciesist idioms**
 
 The following is an expanded working catalogue, drawing on PETA's animal-friendly idiom collection, linguistic research and additional commonly used English expressions.
 
@@ -1512,7 +1510,7 @@ PETA's collection alone includes dozens of expressions and alternatives, and the
 Acta Linguistica Lithuanica+1
 
 
-# **13. Are positive animal expressions speciesist too?**
+## **13. Are positive animal expressions speciesist too?**
 
 We need to be careful here.
 
@@ -1548,7 +1546,7 @@ These associations can be affectionate, but they can also reduce animals to a co
 
 The answer isn't to eliminate every metaphor. It's to recognize when the metaphor becomes degrading, inaccurate or exploitative.
 
-# **14. The language reform standard**
+## **14. The language reform standard**
 
 The following principles guide the analysis.
 
@@ -1646,7 +1644,7 @@ This distinction is also reflected in Vegan Australia's language guide.
 Vegan Australia
 
 
-# **15. Where we should NOT overreach**
+## **15. Where we should NOT overreach**
 
 This is important if we want a reference that survives serious scrutiny.
 
@@ -1688,7 +1686,7 @@ Positive animal expressions exist, and some animal names have been reclaimed by 
 
 We should investigate historical meaning, current meaning, context and impact rather than inventing etymologies.
 
-# **16. The research library: essential reading**
+## **16. The research library: essential reading**
 
 These are the resources I'd prioritize for developing the definitive reference.
 

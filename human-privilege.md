@@ -8,8 +8,6 @@ source_status: user-concept
 review_status: needs-editorial-review
 ---
 
-# Human privilege
-
 Human privilege does not mean every human has an easy life, wealth, good health, physical independence or meaningful control over their circumstances.
 
 It describes the collective and institutional distribution of power through which human societies classify, own, breed, confine, use, manage and kill other animals.

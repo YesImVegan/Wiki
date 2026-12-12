@@ -10,8 +10,6 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-# Animal consciousness and cognition
-
 ## Related core concepts
 
 - [Animal classification, sentience and ethics](/animal-classification-sentience-and-ethics)
@@ -44,7 +42,7 @@ One principle remains central throughout this volume:
 
 Scientific evidence helps us understand their experiences. It should not become an admission test for animal liberation.
 
-# **Part I — The foundations of animal consciousness**
+## **Part I — The foundations of animal consciousness**
 
 ## **1. Understanding the terminology**
 
@@ -163,7 +161,7 @@ There is no reason to assume that every dimension of an animal's experience can 
 
 **Different does not mean inferior.**
 
-# **Part II — Mammals**
+## **Part II — Mammals**
 
 ## **5. Pigs: cognition, emotions and individuality**
 
@@ -357,7 +355,7 @@ These are examples of capacities worth investigating, not moral qualifications.
 
 A rat does not become more deserving of protection because scientists discover a complex behavior. The discovery changes human knowledge, not the rat's fundamental identity.
 
-# **Part III — Birds**
+## **Part III — Birds**
 
 ## **11. Chickens: dismantling the birdbrain stereotype**
 
@@ -442,7 +440,7 @@ Their cognition deserves investigation within their own ecological and evolution
 
 Birds demonstrate why mammalian brain anatomy should not be treated as the only possible foundation for complex cognition.
 
-# **Part IV — Fish, reptiles and amphibians**
+## **Part IV — Fish, reptiles and amphibians**
 
 ## **14. Fish: individuals who are routinely underestimated**
 
@@ -550,7 +548,7 @@ Their inclusion in the New York Declaration demonstrates that uncertainty about 
 
 Amphibians deserve particular attention because their lives are closely connected to environmental conditions, making habitat destruction, pollution and climate change relevant to their welfare.
 
-# **Part V — Cephalopods and crustaceans**
+## **Part V — Cephalopods and crustaceans**
 
 ## **17. Octopuses: radically different nervous systems**
 
@@ -682,7 +680,7 @@ The absence of a human-style cerebral cortex does not independently establish th
 pmc.ncbi.nlm.nih.gov+1
 
 
-# **Part VI — Insects and arachnids**
+## **Part VI — Insects and arachnids**
 
 ## **20. Insect pain: one of the most consequential research developments**
 
@@ -820,7 +818,7 @@ That research gap deserves acknowledgment, not automatic exclusion.
 
 **Fear of an animal does not constitute scientific evidence about their capacity for experience.**
 
-# **Part VII — The animals largely absent from animal-rights discussions**
+## **Part VII — The animals largely absent from animal-rights discussions**
 
 This may be the most distinctive section of Volume IX.
 
@@ -986,7 +984,7 @@ It would be inaccurate to claim that all animals are scientifically established 
 
 Our project instead rejects making scientifically demonstrated sentience a prerequisite for every application of animal non-exploitation.
 
-# **Part VIII — The sensory worlds of other animals**
+## **Part VIII — The sensory worlds of other animals**
 
 ## **32. Umwelt: the world as perceived by another organism**
 
@@ -1061,7 +1059,7 @@ Likewise, assessing another animal exclusively through human sensory and cogniti
 
 **An inability to perceive what humans perceive does not establish perceptual inferiority.**
 
-# **Part IX — Emotions, relationships and individuality**
+## **Part IX — Emotions, relationships and individuality**
 
 ## **34. Animal emotions and judgment bias**
 
@@ -1189,7 +1187,7 @@ Protecting a population is not necessarily equivalent to preserving its learned 
 
 An animal population may possess socially transmitted information that is not contained solely within the genetics of its members.
 
-# **Part X — Evidence, scientific uncertainty and advocacy integrity**
+## **Part X — Evidence, scientific uncertainty and advocacy integrity**
 
 ## **39. The animal science myth dictionary**
 
@@ -1271,9 +1269,9 @@ Classify claims about animals by the quality and scope of the available evidence
 
 Keeping these categories separate protects the credibility of the entire encyclopedia.
 
-# **Part XI — The scientific species reference**
+## **Part XI — The scientific species reference**
 
-# **Animal consciousness and cognition reference**
+## **Animal consciousness and cognition reference**
 
 
 MammalsPigs, cows, dogs, rats, elephants, whales
@@ -1330,7 +1328,7 @@ Sponges and placozoansPorifera, Placozoa
 
 Working synthesis of the scientific literature and New York Declaration. Evidence classifications use different source frameworks and must not be interpreted as a standardized ranking of consciousness.
 
-# **Part XII — Scientific research library**
+## **Part XII — Scientific research library**
 
 ## **42. Foundational references**
 

@@ -10,8 +10,6 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-# Institutional speciesism
-
 ## Related core concepts
 
 - [Human privilege](/human-privilege)
@@ -774,7 +772,7 @@ We should distinguish actual legal requirements from procurement habits and orga
 
 A purchasing policy can normalize animal-derived food without explicitly requiring it.
 
-# **8. Institutional speciesist language dictionary**
+## **8. Institutional speciesist language dictionary**
 
 This is the practical terminology expansion for Volume IV.
 
@@ -811,7 +809,7 @@ NEW ENTRIES · ORGANIZATIONAL, LEGAL, ECONOMIC AND GOVERNMENT LANGUAGE
 | Ethical sourcing         | SEL          | May leave exploitation unexamined                                   |
 | Responsible production   | SEL          | Defines responsibility within a production system                   |
 
-# **9. The architecture: how speciesism reproduces itself**
+## **9. The architecture: how speciesism reproduces itself**
 
 Here is the complete conceptual model emerging from our four research volumes.
 
@@ -857,7 +855,7 @@ Institutional structures reproduce the assumptions that made the practices seem 
 
 And the cycle continues.
 
-# **10. What an institutional speciesism audit should ask**
+## **10. What an institutional speciesism audit should ask**
 
 These questions can guide research into any organization.
 
@@ -899,7 +897,7 @@ These questions can guide research into any organization.
 24\. Which individuals bear the consequences?\
 25\. What would the institution look like if animals' interests were considered independently of human profit?
 
-# **11. Research bibliography — Volume IV**
+## **11. Research bibliography — Volume IV**
 
 These are the principal references worth retaining.
 

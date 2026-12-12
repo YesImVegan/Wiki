@@ -8,8 +8,6 @@ source_status: user-concept-and-editorial-framework
 review_status: needs-editorial-review
 ---
 
-# Speciesism in vegan communities
-
 Self-identification as vegan does not automatically eliminate every culturally inherited speciesist assumption.
 
 Patterns to examine include:

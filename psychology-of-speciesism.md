@@ -10,8 +10,6 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-# Psychology of speciesism
-
 ## Related core concepts
 
 - [Speciesism](/speciesism)
@@ -157,7 +155,7 @@ Humans need animal products.
 
 Animal products taste good.
 
-# **83–91%**
+## **83–91%**
 
 Proportion of spontaneously offered meat-consumption justifications captured by the four categories in the initial studies. Not a percentage of all people or all arguments worldwide.
 
@@ -242,7 +240,7 @@ Common expressions include:
 
 The Four Ns framework is particularly valuable because it gives us a concise way to recognize recurring defenses without pretending every conversation requires an entirely new rebuttal.
 
-# **4. Moral disengagement: how people justify harmful behavior**
+## **4. Moral disengagement: how people justify harmful behavior**
 
 Psychologist Albert Bandura developed a framework describing how individuals can disengage their moral self-regulation, allowing them to participate in conduct that might otherwise conflict with their values.
 
@@ -256,7 +254,7 @@ The following examples are our application of Bandura's framework to speciesism.
 
 ## **The eight mechanisms of moral disengagement**
 
-# **01**
+## **01**
 
 ### **Moral justification**
 
@@ -266,7 +264,7 @@ Reframing harmful conduct as serving a worthy purpose.
 
 Does a beneficial objective automatically justify the means?
 
-# **02**
+## **02**
 
 ### **Euphemistic labeling**
 
@@ -276,7 +274,7 @@ Using sanitized terminology to reduce the perceived severity of an action.
 
 What actually happens to the individuals?
 
-# **03**
+## **03**
 
 ### **Advantageous comparison**
 
@@ -286,7 +284,7 @@ Comparing an action with something worse to make the original action seem accept
 
 Does something worse existing make this action ethical?
 
-# **04**
+## **04**
 
 ### **Displacement of responsibility**
 
@@ -296,7 +294,7 @@ Assigning responsibility to another person, authority or institution.
 
 What role does your purchasing decision play?
 
-# **05**
+## **05**
 
 ### **Diffusion of responsibility**
 
@@ -306,7 +304,7 @@ Distributing responsibility across a group until individual responsibility feels
 
 Does collective participation eliminate individual responsibility?
 
-# **06**
+## **06**
 
 ### **Distortion of consequences**
 
@@ -316,7 +314,7 @@ Ignoring, minimizing or denying the harm caused.
 
 What evidence establishes that the harm is insignificant?
 
-# **07**
+## **07**
 
 ### **Devaluation of the victim**
 
@@ -326,7 +324,7 @@ Withholding recognition of the victim's characteristics or moral significance. A
 
 Why does their species determine whether exploitation is acceptable?
 
-# **08**
+## **08**
 
 ### **Attribution of blame**
 
@@ -342,7 +340,7 @@ A person can retain a general belief that cruelty is wrong while constructing ex
 
 **They don't necessarily change their morality. They change how they classify the situation to which their morality applies.**
 
-# **5. Motivated reasoning: starting with the conclusion**
+## **5. Motivated reasoning: starting with the conclusion**
 
 Motivated reasoning describes how a person's desired conclusion can influence the way they search for, interpret and evaluate information.
 
@@ -442,7 +440,7 @@ This is an illustrative pattern, not proof of someone's internal motivation.
 
 A person can sincerely have several objections. The important test is whether their conclusion is open to revision when those objections are answered.
 
-# **6. Strategic ignorance: choosing not to know**
+## **6. Strategic ignorance: choosing not to know**
 
 This may be one of the most consequential mechanisms for vegan activism.
 
@@ -495,7 +493,7 @@ Not everyone who refuses to watch graphic footage is strategically ignorant. Tra
 
 The more revealing question is whether someone is willing to examine the relevant facts through any credible, accessible format.
 
-# **7. Denial of animal minds**
+## **7. Denial of animal minds**
 
 One of the most interesting findings in the entire psychology of speciesism concerns the attribution of mental capacities to animals.
 
@@ -535,11 +533,11 @@ Moral concern
 
 Animal described as food
 
-# **4.66**
+## **4.66**
 
 Animal not described as food
 
-# **4.81**
+## **4.81**
 
 Mean mental-capacity ratings. The experimental difference was statistically significant, with a standardized effect size of d = 0.30.
 
@@ -570,7 +568,7 @@ Each factual assertion must be evaluated against the relevant scientific evidenc
 
 And more importantly, even where animals genuinely differ from humans, those differences do not automatically justify exploiting them.
 
-# **8. Dissociation: separating the animal from the product**
+## **8. Dissociation: separating the animal from the product**
 
 This connects directly to Volume I of our speciesist language encyclopedia.
 
@@ -618,7 +616,7 @@ This is why the language project matters.
 
 Changing a word will not necessarily change behavior, but terminology can influence whether an individual remains psychologically visible.
 
-# **9. Do-gooder derogation: attacking the person who challenges the behavior**
+## **9. Do-gooder derogation: attacking the person who challenges the behavior**
 
 This is probably one of the most immediately recognizable phenomena for vegan activists.
 
@@ -628,7 +626,7 @@ Their research investigated how people who consumed meat evaluated vegetarians.
 
 Participants spontaneously associating negative terms with vegetarians in Study 1
 
-# **47%**
+## **47%**
 
 In the second experiment, participants evaluated vegetarians less positively after being prompted to consider how vegetarians might morally judge their behavior.
 
@@ -680,7 +678,7 @@ In other words, admiration and derogation can coexist.
 
 Someone can recognize that a person is acting on an ethical principle while disliking the implications of that principle for their own behavior.
 
-# **10. Psychological reactance: perceived threats to personal freedom**
+## **10. Psychological reactance: perceived threats to personal freedom**
 
 Psychological reactance occurs when someone perceives a threat to their freedom and becomes motivated to restore that freedom.
 
@@ -721,7 +719,7 @@ A person can legitimately dislike coercive communication while still being respo
 
 **Freedom of choice is not freedom from ethical criticism.**
 
-# **11. Identity-protective reasoning**
+## **11. Identity-protective reasoning**
 
 Eating habits, traditions and attitudes toward animals can become connected to personal and social identity.
 
@@ -800,7 +798,7 @@ Speciesism crosses political boundaries.
 
 The more relevant psychological question is whether a person considers dominance over other beings inherently legitimate.
 
-# **12. Selective empathy and the empathy gap**
+## **12. Selective empathy and the empathy gap**
 
 Empathy is not distributed evenly.
 
@@ -835,7 +833,7 @@ Educational thought experiment
 
 1 of 8
 
-# **Dog**
+## **Dog**
 
 Companion animalConfined and killed for human consumption.
 
@@ -855,7 +853,7 @@ Different animals have different interests and needs.
 
 The purpose is to identify when species membership or social classification is doing the moral reasoning instead of an examination of the actual circumstances.
 
-# **13. Moral licensing: using good behavior as permission**
+## **13. Moral licensing: using good behavior as permission**
 
 Moral licensing describes the possibility that performing or recalling a morally positive action can make someone more willing to engage in a subsequent morally questionable action.
 
@@ -889,7 +887,7 @@ Moral licensing is not a universal law that every charitable action causes later
 
 **Doing something compassionate does not cancel out a separate act of exploitation.** That ethical principle stands independently of whether psychological moral licensing occurred.
 
-# **14. Social conformity and normalization**
+## **14. Social conformity and normalization**
 
 Humans are social beings.
 
@@ -938,7 +936,7 @@ It can be useful to show that existing norms are capable of changing.
 
 This does not mean we should invent statistics about vegan population growth or claim that a particular trend exists without evidence.
 
-# **15. Carnism: the ideology behind eating certain animals**
+## **15. Carnism: the ideology behind eating certain animals**
 
 The term **carnism**, popularized by social psychologist Melanie Joy, refers to the ideological framework that conditions people to consider eating certain animals acceptable.
 
@@ -964,7 +962,7 @@ A person can abstain from consuming animals while still endorsing animal testing
 
 That distinction is especially important for maintaining the meaning of veganism.
 
-# **16. Defensive debate patterns: an extensive catalogue**
+## **16. Defensive debate patterns: an extensive catalogue**
 
 This section connects the psychology research to the actual arguments encountered during vegan outreach.
 
@@ -1051,7 +1049,7 @@ The goal is not to memorize the names of fallacies so that we can shout them at 
 
 The goal is to understand what has happened to the conversation and return it to the relevant ethical question.
 
-# **17. The anti-vegan trolling phenomenon**
+## **17. The anti-vegan trolling phenomenon**
 
 This is where the Meatflake Psychology satire becomes particularly relevant.
 
@@ -1094,7 +1092,7 @@ These are possible explanations, not conclusions about particular individuals.
 
 The best response depends on the purpose of the interaction. If someone is not engaging substantively, an activist does not owe them unlimited attention.
 
-# **18. The scientific foundations of the Meatflake Brain**
+## **18. The scientific foundations of the Meatflake Brain**
 
 Satire can illustrate how these findings apply to everyday defenses of animal exploitation.
 
@@ -1120,7 +1118,7 @@ That gives us two complementary educational formats:
 
 **The satire exposes recognizable behavior. The encyclopedia explains the actual mechanisms and evidence behind the broader phenomena.**
 
-# **19. The Speciesism Psychology Dictionary**
+## **19. The Speciesism Psychology Dictionary**
 
 This is the new glossary to incorporate into the main encyclopedia.
 
@@ -1193,7 +1191,7 @@ This is the new glossary to incorporate into the main encyclopedia.
 
 This is a working reference combining established psychological terminology with relevant philosophical and social concepts. It is not a single validated psychological classification system.
 
-# **20. What actually works in vegan advocacy?**
+## **20. What actually works in vegan advocacy?**
 
 An argument’s ethical validity and its persuasive effect are separate questions.
 
@@ -1221,19 +1219,19 @@ We can maintain an uncompromising ethical principle without making unsupported c
 
 A particularly important 2026 meta-analysis by Green, Smith and Mathur examined:
 
-# **35**
+## **35**
 
 Research papers
 
-# **41**
+## **41**
 
 Studies
 
-# **112**
+## **112**
 
 Interventions
 
-# **\~87,000**
+## **\~87,000**
 
 Participants
 
@@ -1269,7 +1267,7 @@ But an activist cannot guarantee what another person ultimately chooses to do.
 
 The individual's ethical realization remains their own.
 
-# **21. A practical response system for vegan outreach**
+## **21. A practical response system for vegan outreach**
 
 Instead of responding to every comment as though it represents an entirely new argument, identify the type of response being presented.
 
@@ -1293,7 +1291,7 @@ Does an action occurring in nature make that action ethically justified for huma
 
 The objective is to return the conversation to the underlying ethical issue, not psychoanalyze the other participant.
 
-# **22. The complete psychological reproduction cycle**
+## **22. The complete psychological reproduction cycle**
 
 
 1\.
@@ -1354,7 +1352,7 @@ Education can challenge the classifications. Accurate language can reduce dissoc
 
 But none of these interventions guarantees that another person will change.
 
-# **23. Foundational research bibliography — Volume V**
+## **23. Foundational research bibliography — Volume V**
 
 | Research                                                                                                      | Contribution                                          |
 | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |

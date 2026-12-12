@@ -8,8 +8,6 @@ source_status: user-concept-and-research-summary
 review_status: needs-editorial-review
 ---
 
-# Speciesism
-
 Speciesism is unjustified discrimination based on species membership. It includes giving an animal’s interests less weight solely because of their species, or treating species membership as permission to exploit them.
 
 Imagine two animals with comparable interests in avoiding confinement. One is treated as an individual whose distress calls for action. The other is treated primarily as a resource. A difference in their needs can justify different care. The question is whether the species label alone decides whose interests count.

@@ -10,8 +10,6 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-# Species hierarchy
-
 A species hierarchy is a social ranking that influences how people value and treat other animals. In human societies, these rankings can reflect perceived intelligence, familiarity, attractiveness, danger, cultural significance, economic value, or usefulness to humans. They also depend on the role people assign an animal. A rat may receive veterinary care as a companion, be used in an experiment as a research subject, or be killed when classified as a pest. The same species can occupy several positions in the hierarchy.
 
 These rankings help explain how [speciesism](/speciesism) can lead people to give comparable interests different weight. Differences in animals’ needs can justify different forms of care. A social label describes how humans regard or use an animal, and does not by itself justify the treatment.
@@ -295,7 +293,7 @@ The researchers surveyed 320 participants and investigated attitudes toward the 
 
 The study used three broad social categories:
 
-# **PET**
+## **PET**
 
 
 [naturalpetfoods.ca](https://naturalpetfoods.ca/collections/all-products/nature-pet)
@@ -304,7 +302,7 @@ The study used three broad social categories:
 
 Dogs, cats, horses and rabbits.
 
-# **PROFIT**
+## **PROFIT**
 
 
 [wakkerdier.nl](https://www.wakkerdier.nl/doe-mee/doneren/)
@@ -313,7 +311,7 @@ Dogs, cats, horses and rabbits.
 
 Cows, chickens, pigs, shrimp and other species used for economic purposes.
 
-# **PEST**
+## **PEST**
 
 
 [bpca.org.uk](https://bpca.org.uk/training-programme/detail?id=182572&type=qualifications)
@@ -850,7 +848,7 @@ But we should also reject the assumption that individuals must impress humans wi
 
 The central question is why humans believe their own preferences entitle them to exploit other animals.
 
-# **8. How the hierarchy is learned: childhood, culture and social conditioning**
+## **8. How the hierarchy is learned: childhood, culture and social conditioning**
 
 This is one of the most consequential parts of the research.
 
@@ -915,7 +913,7 @@ It deserves further research into:
 
 We shouldn't assume every child starts with precisely the same moral position. But we have substantial evidence that animal categories and moral judgments develop over time.
 
-# **9. The language that maintains the hierarchy**
+## **9. The language that maintains the hierarchy**
 
 Now let's connect the psychological research back to our original encyclopedia.
 
@@ -962,7 +960,7 @@ A keystone species is not more morally worthy than an animal who doesn't play th
 
 A species doesn't need to be endangered, ecologically indispensable or commercially useful to matter.
 
-# **10. The moral circle: who gets included?**
+## **10. The moral circle: who gets included?**
 
 
 [vethelpdirect.com](https://vethelpdirect.com/vetblog/2026/01/09/new-animal-rights-reforms-whats-included-and-will-it-help/)
@@ -1007,7 +1005,7 @@ The moral judgment differs.
 
 This is why speciesism education must address the categories people use, not merely provide facts about individual species.
 
-# **11. The comprehensive species-hierarchy inventory**
+## **11. The comprehensive species-hierarchy inventory**
 
 Here is the expanded classification system I propose for the encyclopedia.
 
@@ -1144,7 +1142,7 @@ The point is that none of those differences gives humans an automatic entitlemen
 4. Are you using intelligence, beauty, usefulness or familiarity as a substitute for moral consideration?
 5. Are you defending the individual, or defending the human-defined category that makes their exploitation socially acceptable?
 
-# **13. What this means for vegan advocacy**
+## **13. What this means for vegan advocacy**
 
 
 Instead of asking people to memorize every animal insult or every industry euphemism, we teach them to recognize the underlying mechanism.

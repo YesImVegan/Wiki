@@ -8,8 +8,6 @@ source_status: user-concept-and-ethical-position
 review_status: needs-editorial-review
 ---
 
-# Species and the scope of animal liberation
-
 The principle of non-exploitation applies to all species. A benefit to humans or to other animals does not by itself justify exploiting an animal.
 
 Examples requiring examination include:

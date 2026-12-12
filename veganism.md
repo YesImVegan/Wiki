@@ -6,8 +6,6 @@ editor: markdown
 tags: [veganism]
 ---
 
-# Veganism
-
 **Veganism is the principle that humans should live without exploiting other animals.**
 
 A [**vegan**](/vegan) is a person who puts that principle into practice. Veganism asks how our choices affect the individual animals whose bodies, labor, or lives are used for human purposes. Food is one application of the principle. Clothing, entertainment, experimentation, and other uses of animals raise the same ethical question.

@@ -8,8 +8,6 @@ source_status: user-concept-and-research-summary
 review_status: needs-scientific-and-editorial-review
 ---
 
-# Individual animals and conservation
-
 Species-level conservation and individual animal liberation are related but distinct objectives.
 
 Conservation may prioritize extinction prevention, population viability, biodiversity and ecosystem function. Individual-centered animal ethics asks how interventions affect the lives and interests of the animals involved.

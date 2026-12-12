@@ -10,8 +10,6 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-# Vegan living
-
 ## Related core concepts
 
 - [Animal rescue and sanctuaries](/animal-rescue-and-sanctuaries)
@@ -37,7 +35,7 @@ The foundational distinction remains:
 
 **Veganism is not a collection of foods, a shopping list, a health program or a particular aesthetic. It is an ethical principle from which practical decisions follow.**
 
-# **Part I — Establishing the practical foundation**
+## **Part I — Establishing the practical foundation**
 
 ## **1. What veganism encompasses**
 
@@ -95,7 +93,7 @@ Circumstances, products, technologies and available alternatives can change.
 
 The objective is informed ethical consistency, not an obsessive search for imaginary contamination or unsupported claims about every product.
 
-# **Part II — Comprehensive human nutrition**
+## **Part II — Comprehensive human nutrition**
 
 ## **3. The scientific foundation**
 
@@ -179,7 +177,7 @@ Planning target
 
 Estimated daily protein
 
-# **58 g**
+## **58 g**
 
 Calculated from 72.6 kg body weight. These are educational planning targets, not personalized prescriptions. Medical conditions, age, activity and pregnancy can affect requirements.
 
@@ -235,19 +233,19 @@ Nutrient Recommendations and Databases
 
 ## **Vitamin B12**
 
-# **2.4 mcg/day**
+## **2.4 mcg/day**
 
 US recommended dietary allowance for most adults. Supplement doses are often higher because absorption varies with dose and frequency.
 
 **The Vegan Society's general adult supplementation options**
 
-# **10 mcg**
+## **10 mcg**
 
 At least this amount daily
 
 OR
 
-# **2,000 mcg**
+## **2,000 mcg**
 
 At least this amount weekly
 
@@ -432,7 +430,7 @@ CDC+1
 
 These are practical responsibilities, not arguments for abandoning veganism.
 
-# **Part III — Food purchasing, preparation and ingredients**
+## **Part III — Food purchasing, preparation and ingredients**
 
 ## **13. Building an ordinary plant-based kitchen**
 
@@ -603,7 +601,7 @@ Shared-equipment concerns can be relevant to purchasing decisions, but possible 
 
 For anyone with a food allergy, vegan labeling is not a substitute for allergy-specific safety information.
 
-# **Part IV — Hidden processing methods**
+## **Part IV — Hidden processing methods**
 
 ## **18. Sugar and bone char**
 
@@ -694,7 +692,7 @@ These concerns can be substantial, but they do not make palm oil an animal-deriv
 
 Environmental responsibility and animal non-exploitation can reinforce one another without being identical principles.
 
-# **Part V — Clothing, footwear and accessories**
+## **Part V — Clothing, footwear and accessories**
 
 ## **22. The textile reference**
 
@@ -738,7 +736,7 @@ The appropriate question concerns the entire product rather than merely its prim
 
 A non-animal material is not automatically environmentally perfect. That is another important research question, but environmental shortcomings do not automatically make animal skin ethically preferable.
 
-# **Part VI — Cosmetics, hygiene and household products**
+## **Part VI — Cosmetics, hygiene and household products**
 
 ## **23. Vegan versus cruelty-free**
 
@@ -808,7 +806,7 @@ A practical approach is to verify the products you routinely purchase, then main
 
 There is no need to discard every object in a household merely because its complete manufacturing history is uncertain.
 
-# **Part VII — Certifications and product verification**
+## **Part VII — Certifications and product verification**
 
 ## **26. Understanding certification standards**
 
@@ -859,7 +857,7 @@ Keep a record of the manufacturer's response and the date it was received.
 
 A formula or supplier can change, so an answer from several years ago should not automatically be treated as permanent verification.
 
-# **Part VIII — Medicine, supplements and technology**
+## **Part VIII — Medicine, supplements and technology**
 
 ## **28. Necessary medications**
 
@@ -940,7 +938,7 @@ Nor should technological necessity become a blanket excuse for known, avoidable 
 
 **Using infrastructure within an imperfect society is not an ethical endorsement of every practice used to build that society.**
 
-# **Part IX — Commercial purchasing and plant-based capitalism**
+## **Part IX — Commercial purchasing and plant-based capitalism**
 
 ## **31. The distinction between products and corporations**
 
@@ -1016,7 +1014,7 @@ The distinction should not be distorted into an assertion that money somehow sto
 
 Instead, it is an ethical purchasing judgment involving the available alternatives and the nature of the commercial relationship.
 
-# **Part X — Companion animals, rescue and coexistence**
+## **Part X — Companion animals, rescue and coexistence**
 
 ## **34. Rescue versus breeding**
 
@@ -1108,7 +1106,7 @@ Self-protection and public-health concerns remain legitimate.
 
 The objective is to distinguish actual threats from discomfort, fear or mere inconvenience, and to prefer effective nonlethal methods where available and safe.
 
-# **Part XI — Gifts, secondhand goods and difficult ethical situations**
+## **Part XI — Gifts, secondhand goods and difficult ethical situations**
 
 ## **37. Gifts containing animal-derived products**
 
@@ -1157,7 +1155,7 @@ Two recurring cases illustrate the difference between providing care and claimin
 
 The existence of an unavoidable biological process does not automatically establish a human entitlement to commercialize its outputs.
 
-# **Part XII — Restaurants, travel and accessibility**
+## **Part XII — Restaurants, travel and accessibility**
 
 ## **40. Eating outside the home**
 
@@ -1212,7 +1210,7 @@ An ethical principle can remain valid even when a person's circumstances prevent
 
 The appropriate response is to identify and address barriers rather than either dismissing those barriers or using them to redefine unnecessary exploitation as vegan.
 
-# **Part XIII — The daily-life audit**
+## **Part XIII — The daily-life audit**
 
 This checklist covers the major practical domains developed throughout this volume.
 
@@ -1281,7 +1279,7 @@ I remain willing to correct misinformation and refine my understanding.
 
 This is an educational self-audit, not a test of moral worth or a certification of vegan identity. Circumstances and access require individual consideration.
 
-# **Part XIV — The practical veganism myth dictionary**
+## **Part XIV — The practical veganism myth dictionary**
 
 | ID     | Myth                                               | Correction                                                                              |
 | ------ | -------------------------------------------------- | --------------------------------------------------------------------------------------- |
@@ -1316,7 +1314,7 @@ This is an educational self-audit, not a test of moral worth or a certification 
 | PRA-29 | Gifts cannot involve exploitation.                 | Another person's purchase can still create demand.                                      |
 | PRA-30 | Buying from a mixed retailer invalidates veganism. | Product demand, corporate revenue and realistic alternatives require separate analysis. |
 
-# **Part XV — Practical research and resource library**
+## **Part XV — Practical research and resource library**
 
 **Human nutrition**
 

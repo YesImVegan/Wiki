@@ -10,8 +10,6 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-# Speciesist language
-
 Speciesist language includes expressions and terminology that demean animals, reduce them to their uses for humans, or obscure how they are treated. The meaning of a term can depend on its history, context, and audience.
 
 ## Related core concepts
