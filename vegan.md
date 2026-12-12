@@ -17,5 +17,5 @@ The word *vegan* also describes food or other products made without animal-deriv
 ## See also
 
 - [Veganism](/veganism)
-- [Vegan living](/encyclopedia/volume-11-practical-veganism)
-- [Speciesism](/core-concepts/01-speciesism)
+- [Vegan living](/vegan-living)
+- [Speciesism](/speciesism)

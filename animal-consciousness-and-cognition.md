@@ -14,13 +14,13 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Animal classification, sentience and ethics](/core-concepts/05-four-layer-distinction)
-- [Overlooked animals in animal ethics](/core-concepts/06-overlooked-animal-groups)
-- [Species lottery](/core-concepts/02-species-lottery)
-- [Sentience and veganism](/core-concepts/04-not-a-sentience-test)
-- [Individual animals and conservation](/core-concepts/09-individuals-and-conservation)
-- [Moral agency and moral patienthood](/core-concepts/12-moral-agency-and-patienthood)
-- [Equal consideration of interests](/core-concepts/13-equal-consideration)
+- [Animal classification, sentience and ethics](/animal-classification-sentience-and-ethics)
+- [Overlooked animals in animal ethics](/overlooked-animals-in-animal-ethics)
+- [Species lottery](/species-lottery)
+- [Sentience and veganism](/sentience-and-veganism)
+- [Individual animals and conservation](/individual-animals-and-conservation)
+- [Moral agency and moral patienthood](/moral-agency-and-moral-patienthood)
+- [Equal consideration of interests](/equal-consideration-of-interests)
 
 ## Research sources
 

@@ -24,5 +24,5 @@ Evidence about experience helps us understand an animal’s needs and what might
 
 ## Related concepts
 
-- [Speciesism](/core-concepts/01-speciesism)
-- [Four-Layer Biological and Ethical Distinction](/core-concepts/05-four-layer-distinction)
+- [Speciesism](/speciesism)
+- [Four-Layer Biological and Ethical Distinction](/animal-classification-sentience-and-ethics)

@@ -14,20 +14,20 @@ citations_status: partially-verified
 
 A species hierarchy is a social ranking that influences how people value and treat other animals. In human societies, these rankings can reflect perceived intelligence, familiarity, attractiveness, danger, cultural significance, economic value, or usefulness to humans. They also depend on the role people assign an animal. A rat may receive veterinary care as a companion, be used in an experiment as a research subject, or be killed when classified as a pest. The same species can occupy several positions in the hierarchy.
 
-These rankings help explain how [speciesism](/core-concepts/01-speciesism) can lead people to give comparable interests different weight. Differences in animals’ needs can justify different forms of care. A social label describes how humans regard or use an animal, and does not by itself justify the treatment.
+These rankings help explain how [speciesism](/speciesism) can lead people to give comparable interests different weight. Differences in animals’ needs can justify different forms of care. A social label describes how humans regard or use an animal, and does not by itself justify the treatment.
 
 ## Related core concepts
 
-- [Speciesism](/core-concepts/01-speciesism)
-- [Selective empathy](/core-concepts/08-selective-empathy)
-- [Species lottery](/core-concepts/02-species-lottery)
-- [Human privilege](/core-concepts/03-human-privilege)
-- [Animal classification, sentience and ethics](/core-concepts/05-four-layer-distinction)
-- [Overlooked animals in animal ethics](/core-concepts/06-overlooked-animal-groups)
-- [Species and the scope of animal liberation](/core-concepts/07-no-sacrificial-species)
-- [Individual animals and conservation](/core-concepts/09-individuals-and-conservation)
-- [Equal consideration of interests](/core-concepts/13-equal-consideration)
-- [Speciesism in vegan communities](/core-concepts/17-speciesism-in-vegan-communities)
+- [Speciesism](/speciesism)
+- [Selective empathy](/selective-empathy)
+- [Species lottery](/species-lottery)
+- [Human privilege](/human-privilege)
+- [Animal classification, sentience and ethics](/animal-classification-sentience-and-ethics)
+- [Overlooked animals in animal ethics](/overlooked-animals-in-animal-ethics)
+- [Species and the scope of animal liberation](/species-and-the-scope-of-animal-liberation)
+- [Individual animals and conservation](/individual-animals-and-conservation)
+- [Equal consideration of interests](/equal-consideration-of-interests)
+- [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 
 ## Research on speciesist attitudes
 

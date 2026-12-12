@@ -15,9 +15,8 @@ YesImVegan is a vegan-run wiki for people who want to understand that principle 
 
 - [Vegan](/vegan) explains what it means to put the principle into practice.
 - [Veganism](/veganism) explains the principle and its history.
-- [Speciesism](/core-concepts/01-speciesism) explains how species membership affects the way animals are treated.
-- [Encyclopedia of speciesism and animal liberation](/encyclopedia) covers culture, history, ethics, animal cognition, exploitation, and advocacy.
-- [Core concepts in animal ethics](/core-concepts) defines terms used across the encyclopedia.
+- [Speciesism](/speciesism) explains how species membership affects the way animals are treated.
+- [Browse topics](/topics) to find articles on animal ethics, exploitation, history, behaviour, and advocacy.
 
 ## About this wiki
 

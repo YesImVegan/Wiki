@@ -14,11 +14,11 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Speciesism in vegan communities](/core-concepts/17-speciesism-in-vegan-communities)
-- [Species lottery](/core-concepts/02-species-lottery)
-- [Species and the scope of animal liberation](/core-concepts/07-no-sacrificial-species)
-- [Animal welfare and animal liberation](/core-concepts/11-welfare-is-not-liberation)
-- [Animal rescue and sanctuaries](/core-concepts/16-rescue-and-sanctuary)
+- [Speciesism in vegan communities](/speciesism-in-vegan-communities)
+- [Species lottery](/species-lottery)
+- [Species and the scope of animal liberation](/species-and-the-scope-of-animal-liberation)
+- [Animal welfare and animal liberation](/animal-welfare-and-animal-liberation)
+- [Animal rescue and sanctuaries](/animal-rescue-and-sanctuaries)
 
 ## Research sources
 

@@ -14,11 +14,11 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Sentience and veganism](/core-concepts/04-not-a-sentience-test)
-- [Animal classification, sentience and ethics](/core-concepts/05-four-layer-distinction)
-- [Moral agency and moral patienthood](/core-concepts/12-moral-agency-and-patienthood)
-- [Necessity and preference in animal use](/core-concepts/15-necessity-and-preference)
-- [Speciesism in vegan communities](/core-concepts/17-speciesism-in-vegan-communities)
+- [Sentience and veganism](/sentience-and-veganism)
+- [Animal classification, sentience and ethics](/animal-classification-sentience-and-ethics)
+- [Moral agency and moral patienthood](/moral-agency-and-moral-patienthood)
+- [Necessity and preference in animal use](/necessity-and-preference-in-animal-use)
+- [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 
 BIOLOGY · NUTRITION · AGRICULTURE · ETHICS · TECHNOLOGY · ECONOMICS · RELIGION · ADVOCACY
 

@@ -11,7 +11,7 @@ citations_status: needs-verification
 
 # Examples of speciesist language
 
-Companion to [Volume I](/encyclopedia/volume-01-speciesist-language).
+Companion to [Volume I](/speciesist-language).
 
 Let's go considerably deeper than a list of animal-related insults.
 

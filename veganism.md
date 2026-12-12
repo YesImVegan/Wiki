@@ -24,6 +24,6 @@ The word **plant-based** can describe food or ingredients. Veganism describes th
 
 ## Read more
 
-- [Speciesism](/core-concepts/01-speciesism)
-- [Sentience and veganism](/core-concepts/04-not-a-sentience-test)
-- [Encyclopedia of speciesism and animal liberation](/encyclopedia)
+- [Speciesism](/speciesism)
+- [Sentience and veganism](/sentience-and-veganism)
+- [Browse topics](/topics)

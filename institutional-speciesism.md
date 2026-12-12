@@ -14,11 +14,11 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Human privilege](/core-concepts/03-human-privilege)
-- [Systems of animal exploitation](/core-concepts/10-machinery-of-exploitation)
-- [Animals as property](/core-concepts/14-property-is-not-permission)
-- [Speciesism](/core-concepts/01-speciesism)
-- [Individual animals and conservation](/core-concepts/09-individuals-and-conservation)
+- [Human privilege](/human-privilege)
+- [Systems of animal exploitation](/systems-of-animal-exploitation)
+- [Animals as property](/animals-as-property)
+- [Speciesism](/speciesism)
+- [Individual animals and conservation](/individual-animals-and-conservation)
 
 LAW · ECONOMICS · EDUCATION · SCIENCE · RELIGION · GOVERNMENT · INSTITUTIONS
 

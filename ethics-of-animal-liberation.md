@@ -14,21 +14,21 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Species lottery](/core-concepts/02-species-lottery)
-- [Sentience and veganism](/core-concepts/04-not-a-sentience-test)
-- [Species and the scope of animal liberation](/core-concepts/07-no-sacrificial-species)
-- [Individual animals and conservation](/core-concepts/09-individuals-and-conservation)
-- [Animal welfare and animal liberation](/core-concepts/11-welfare-is-not-liberation)
-- [Moral agency and moral patienthood](/core-concepts/12-moral-agency-and-patienthood)
-- [Equal consideration of interests](/core-concepts/13-equal-consideration)
-- [Necessity and preference in animal use](/core-concepts/15-necessity-and-preference)
-- [Speciesism](/core-concepts/01-speciesism)
-- [Human privilege](/core-concepts/03-human-privilege)
-- [Animal classification, sentience and ethics](/core-concepts/05-four-layer-distinction)
-- [Selective empathy](/core-concepts/08-selective-empathy)
-- [Animals as property](/core-concepts/14-property-is-not-permission)
-- [Animal rescue and sanctuaries](/core-concepts/16-rescue-and-sanctuary)
-- [Speciesism in vegan communities](/core-concepts/17-speciesism-in-vegan-communities)
+- [Species lottery](/species-lottery)
+- [Sentience and veganism](/sentience-and-veganism)
+- [Species and the scope of animal liberation](/species-and-the-scope-of-animal-liberation)
+- [Individual animals and conservation](/individual-animals-and-conservation)
+- [Animal welfare and animal liberation](/animal-welfare-and-animal-liberation)
+- [Moral agency and moral patienthood](/moral-agency-and-moral-patienthood)
+- [Equal consideration of interests](/equal-consideration-of-interests)
+- [Necessity and preference in animal use](/necessity-and-preference-in-animal-use)
+- [Speciesism](/speciesism)
+- [Human privilege](/human-privilege)
+- [Animal classification, sentience and ethics](/animal-classification-sentience-and-ethics)
+- [Selective empathy](/selective-empathy)
+- [Animals as property](/animals-as-property)
+- [Animal rescue and sanctuaries](/animal-rescue-and-sanctuaries)
+- [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 
 MORAL PHILOSOPHY · ANIMAL RIGHTS · ABOLITIONISM · HUMAN PRIVILEGE · AUTONOMY · ETHICAL CONSISTENCY
 

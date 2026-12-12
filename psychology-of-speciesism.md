@@ -14,10 +14,10 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Speciesism](/core-concepts/01-speciesism)
-- [Selective empathy](/core-concepts/08-selective-empathy)
-- [Systems of animal exploitation](/core-concepts/10-machinery-of-exploitation)
-- [Speciesism in vegan communities](/core-concepts/17-speciesism-in-vegan-communities)
+- [Speciesism](/speciesism)
+- [Selective empathy](/selective-empathy)
+- [Systems of animal exploitation](/systems-of-animal-exploitation)
+- [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 
 COGNITIVE DISSONANCE · MORAL DISENGAGEMENT · SELECTIVE EMPATHY · MOTIVATED REASONING · THE MEAT PARADOX
 

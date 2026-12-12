@@ -22,6 +22,6 @@ Caviola, Everett, and Faber developed and tested a Speciesism Scale to measure i
 
 ## Related concepts
 
-- [The Species Lottery](/core-concepts/02-species-lottery)
-- [Human Privilege as Structural Power](/core-concepts/03-human-privilege)
-- [Veganism Is Not a Sentience Test](/core-concepts/04-not-a-sentience-test)
+- [The Species Lottery](/species-lottery)
+- [Human Privilege as Structural Power](/human-privilege)
+- [Veganism Is Not a Sentience Test](/sentience-and-veganism)

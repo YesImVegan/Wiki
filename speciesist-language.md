@@ -16,10 +16,10 @@ Speciesist language includes expressions and terminology that demean animals, re
 
 ## Related core concepts
 
-- [Speciesism](/core-concepts/01-speciesism)
-- [Systems of animal exploitation](/core-concepts/10-machinery-of-exploitation)
+- [Speciesism](/speciesism)
+- [Systems of animal exploitation](/systems-of-animal-exploitation)
 
-See [examples of speciesist language](/encyclopedia/volume-01-speciesist-language/crash-course) for a longer collection of expressions and alternatives.
+See [examples of speciesist language](/examples-of-speciesist-language) for a longer collection of expressions and alternatives.
 
 ## **The language taxonomy**
 
