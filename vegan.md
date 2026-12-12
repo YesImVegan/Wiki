@@ -6,9 +6,11 @@ editor: markdown
 tags: [veganism]
 ---
 
+A vegan adheres to the principles of [veganism](/veganism). **Veganism is the principle that humans should live without exploiting other animals.** This is a modern wording of Leslie J. Cross’s formulation.
+
 ## Vegan and plant-based
 
-**Plant-based** describes what a food or diet is made from. **Vegan** describes a person’s commitment to [non-exploitation](/veganism) and how they apply it. Someone can eat plant-based meals and still buy leather, pay to ride horses, or breed animals for sale. Those choices still use animals for human purposes. Vegetarian diets can also include eggs and dairy, which are obtained through the use of animals.
+**Plant-based** describes what a food or diet is made from. Someone can eat plant-based meals and still buy leather, pay to ride horses, or breed animals for sale. Those choices still use animals for human purposes. Vegetarian diets can also include eggs and dairy, which are obtained through the use of animals.
 
 On products, *vegan* refers to the product and how it was made. A plant-based ingredient list gives information about the formula. Animal testing, processing aids, and materials may need separate checks.
 
