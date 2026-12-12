@@ -8,6 +8,8 @@ source_status: user-concept-and-ethical-position
 review_status: needs-scientific-and-editorial-review
 ---
 
+**Animal sentience** is the capacity for subjective experience, including experiences such as pain or pleasure. Researchers assess it through evidence about nervous systems, behaviour, and responses to different conditions.
+
 Veganism is the principle that humans should live without exploiting other animals. The obligation falls on humans. It applies to our conduct regardless of how much we know about an animal’s intelligence, nervous system, or subjective experience.
 
 ## Classification and evidence
