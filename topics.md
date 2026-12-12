@@ -6,6 +6,8 @@ editor: markdown
 tags: []
 ---
 
+Browse articles on how humans treat other animals, the evidence about their lives, and the history, ethics, and practice of animal liberation.
+
 - [Animal classification, sentience and ethics](/animal-classification-sentience-and-ethics)
 - [Animal consciousness and cognition](/animal-consciousness-and-cognition)
 - [Animal exploitation](/animal-exploitation)

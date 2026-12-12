@@ -18,6 +18,8 @@ YesImVegan is a vegan-run wiki for people who want to understand that principle 
 
 ## Site history
 
+The original wiki launched in April 2023. After data loss in 2024, it was rebuilt on Wiki.js and returned in April 2025. Archived articles and research continue to inform the restored wiki.
+
 - Origin ~ YesImVegan.com is a Vegan operated and supported website launched some time prior to April 10, 2023. With an initial Wiki launched some time around that date. The site was launched with the hope of providing clear documentation of issues directly related to the Vegan lifestyle in order to educate those who are interested in the principles of Veganism.
 
 2024 Data Loss Incident:
