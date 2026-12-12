@@ -1165,3 +1165,7 @@ We must evaluate the argument in context.
 - [The Vegan Society — Definition of Veganism](https://www.vegansociety.com/go-vegan/definition-veganism)
 - [The Vegan Society — The Honey Industry](https://www.vegansociety.com/go-vegan/why-go-vegan/honey-industry)
 - [Leslie Cross — Veganism Defined, 1951](https://gentleworld.org/veganism-defined-written-by-leslie-cross-1951/)
+
+## See also
+- [Incidental harm and animal exploitation](/incidental-harm-and-animal-exploitation)
+- [Veganic agriculture](/veganic-agriculture)

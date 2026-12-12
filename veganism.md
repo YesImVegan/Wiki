@@ -57,3 +57,5 @@ Animal liberation takes priority over status, recognition, and pride. Reconsider
 - [Vegan](/vegan)
 - [Ethics of animal liberation](/ethics-of-animal-liberation)
 - [Sentience and veganism](/sentience-and-veganism)
+- [Donald Watson](/donald-watson)
+- [Vegetarianism and veganism](/vegetarianism-and-veganism)

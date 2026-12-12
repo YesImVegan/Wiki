@@ -20,7 +20,7 @@ Furthermore, plant-based capitalism may undermine the very principles of veganis
 
 In addition, plant-based capitalism may lead to the marginalization of smaller, independent vegan businesses that cannot compete with larger corporations. This can lead to a homogenization of the plant-based market and limit consumer choice, reducing the diversity of vegan options available.
 
-Another concern is that plant-based capitalism can lead to the co-opting of the vegan movement. Corporations may use veganism as a marketing tool, using vegan labeling to make products appear more ethical and environmentally friendly, even if they are not truly aligned with vegan values. This practice, known as "[vegan washing](https://wiki.yesimvegan.com/Vegan_Washing)," can mislead consumers and dilute the message of the vegan movement.
+Another concern is that plant-based capitalism can lead to the co-opting of the vegan movement. Corporations may use veganism as a marketing tool, using vegan labeling to make products appear more ethical and environmentally friendly, even if they are not truly aligned with vegan values. This practice, known as "[vegan washing](/veganwashing)," can mislead consumers and dilute the message of the vegan movement.
 
 Finally, some argue that the growth of plant-based capitalism may distract from the root causes of animal exploitation, such as the systemic and institutionalized nature of animal agriculture. By focusing on individual consumer choices and promoting plant-based alternatives rather than systemic change, the vegan movement may be neglecting the larger issues at play.
 
@@ -33,3 +33,6 @@ References:
 "Is the Plant-Based Movement Helping or Hurting Veganism?" by Katherine Martinko, published on Treehugger
 "The Vegan Capitalist Problem: Why Animal Liberation Is Incompatible With Capitalism" by Dylan Powell, published on The Independent Left
 "Why Vegan Capitalism Is Not The Answer" by Andy Letcher, published on The Ecologist
+
+## See also
+- [Veganwashing](/veganwashing)
