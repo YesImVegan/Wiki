@@ -10,6 +10,8 @@ tags: []
 
 ## Early roast production
 
+The Higher Taste prepared the original stuffed tofu roast for the 1995 launch, when Turtle Island Foods handled marketing and distribution and made the drumettes. Tibbott later recalled that Island Spring, run by Luke Lukoskie on Vashon Island, Washington, made a custom seasoned tofu for the 1996 roast. This establishes a named supplier for that year. [Soyinfo Center, historical interviews and correspondence, p. 657](https://www.soyinfocenter.com/pdf/199/Tenn.pdf#page=657)
+
 In a first-person account published by *Inc.* in November 2011, founder Seth Tibbott described developing the early roast from a recipe he bought from a business acquaintance. The batches used tofu, wheat gluten, soy sauce, and spices. He also described refining the texture and reducing package size in response to customer feedback. In a 2012 interview, he identified organic tofu as an ingredient in the roast. These accounts establish the use of tofu by those dates. They give no supplier name or purchase dates for a Morinaga supply arrangement. [Seth Tibbott’s 2011 account in *Inc.*](https://www.inc.com/articles/201111/tofurkey-seth-tibbott-building-real-profits-from-fake-meat.html) · [2012 FoodNavigator interview](https://www.foodnavigator.com/Article/2012/08/03/Tofurky-targets-meat-reducers-This-is-a-big-up-and-coming-market/)
 
 ## Acquisition by Morinaga
