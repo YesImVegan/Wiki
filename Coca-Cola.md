@@ -3,6 +3,7 @@ title: Coca-Cola
 description: Brands and bottlers, ingredient claims, labour cases, rodeo branding, and water impacts.
 published: true
 editor: markdown
+dateCreated: 2025-04-21T23:00:03.905Z
 tags: []
 ---
 

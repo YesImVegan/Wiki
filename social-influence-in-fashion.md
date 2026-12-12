@@ -10,7 +10,7 @@ Clothing can communicate identity, group membership, and status. People may use 
 
 ## How trends spread
 
-Trends can develop through peer groups, celebrities, designers, retailers, online communities, or influencers. They can spread in several directions, including from subcultures to larger markets. Research on fashion image sources has compared runway collections, influencer outfits, and best-selling items. A separate study of retail choices around relocation found patterns consistent with conformity to higher-status peers in its sample. Neither study establishes that a specific outfit will make another person imitate it. [Crane, fashion diffusion models](https://doi.org/10.1177/000271629956600102) · [Fashion trend information study](https://doi.org/10.1186/s40691-024-00394-8) · [Gottesman and Cuddy, fashion conformity study](https://doi.org/10.1371/journal.pone.0153448)
+Trends can develop through peer groups, celebrities, designers, retailers, online communities, or influencers. They can spread in several directions, including from subcultures to larger markets. Research on fashion image sources has compared runway collections, influencer outfits, and best-selling items. A separate study of retail choices around relocation found patterns consistent with conformity to higher-status peers in its sample. Neither study establishes that a specific outfit will make another person imitate it. [Crane, fashion diffusion models](https://doi.org/10.1177/000271629956600102) · [Fashion trend information study](https://doi.org/10.1186/s40691-024-00394-8) · [Galak et al., fashion conformity study](https://doi.org/10.1371/journal.pone.0153448)
 
 ## Animal-derived materials
 

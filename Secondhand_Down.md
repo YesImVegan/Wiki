@@ -3,6 +3,7 @@ title: Secondhand animal-derived clothing
 description: Already-owned down, leather, fur and other animal materials, with attention to waste, social norms, and alternatives.
 published: true
 editor: markdown
+dateCreated: 2025-04-21T22:51:13.086Z
 tags: []
 ---
 

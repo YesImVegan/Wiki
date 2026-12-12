@@ -1,44 +1,33 @@
 ---
-title: Plant Based Capitalism
-description: 
+title: Plant-based capitalism
+description: Corporate ownership, product demand, and the relationship between markets and animal liberation.
 published: true
-date: 2025-04-21T22:54:18.078Z
-tags: 
 editor: markdown
-dateCreated: 2025-04-21T22:54:15.155Z
+dateCreated: '2025-04-21T22:54:15.155Z'
+tags: []
 ---
 
-# Plant Based Capitalism
-For a list of companies you should boycott due to PBC, please see: [PBC Food Brand Guide](https://docs.google.com/spreadsheets/d/1aXXK8FwXE79xK2SgOb2AEc8w3UUGOHMH4wK5tlTZ_GY)
-Also click on either the "ethical" or "unethical" tag above to see available wiki pages covering companies based off their ethics standards.
+**Plant-based capitalism** describes the sale and promotion of plant-based products within commercial markets, including by businesses that also profit from using animals. It raises questions about who owns a brand, how a product is made, what a purchase changes, and whether expanding a market advances the wider aim of [animal liberation](/veganism).
 
-Plant-based capitalism refers to the increasing trend of corporations and businesses entering the plant-based market, offering vegan and vegetarian alternatives to traditional animal-based products. While the growth of the plant-based industry may seem like a positive development for the vegan movement, some argue that it is actually detrimental.
+## Product demand and corporate revenue
 
-One major concern is that plant-based capitalism is driven primarily by profit rather than ethics. Companies that prioritize profits over ethics may engage in practices that are inconsistent with vegan values, such as exploiting workers or engaging in environmentally damaging practices.
+A purchase of a plant-derived product can affect inventory, investment, and future production for that product. At the same time, the retailer and producer receive revenue that can support their broader operations. Both effects can exist in a supermarket or fast-food chain that sells animal products. Buying beans and buying bacon convey different demand to a retailer. Ownership still matters to the people deciding where to spend when a viable alternative exists.
 
-Furthermore, plant-based capitalism may undermine the very principles of veganism by normalizing and promoting the idea that animals are commodities to be exploited for profit. This message is contrary to the core values of veganism, which seek to end animal exploitation and promote animal liberation.
+Independent vegan companies may make it easier to support businesses that avoid animal exploitation across their operations. Larger distributors can offer access, lower prices, or wider availability, while their market power can squeeze smaller producers or make choices more uniform. Store-brand products, homemade alternatives, and products from independent businesses can play different roles. Those options depend on what is available to the purchaser.
 
-In addition, plant-based capitalism may lead to the marginalization of smaller, independent vegan businesses that cannot compete with larger corporations. This can lead to a homogenization of the plant-based market and limit consumer choice, reducing the diversity of vegan options available.
+## Corporate claims and supply chains
 
-Another concern is that plant-based capitalism can lead to the co-opting of the vegan movement. Corporations may use veganism as a marketing tool, using vegan labeling to make products appear more ethical and environmentally friendly, even if they are not truly aligned with vegan values. This practice, known as "[vegan washing](/veganwashing)," can mislead consumers and dilute the message of the vegan movement.
+*Plant-based* can describe a product’s composition without establishing an ethical commitment by the parent company. [Veganwashing](/veganwashing) concerns marketing that creates a wider ethical impression than the evidence supports. A plant-based product can also have questions about animal testing, worker treatment, or environmental damage, each of which needs its own evidence. Product certification should be interpreted within its scope.
 
-Finally, some argue that the growth of plant-based capitalism may distract from the root causes of animal exploitation, such as the systemic and institutionalized nature of animal agriculture. By focusing on individual consumer choices and promoting plant-based alternatives rather than systemic change, the vegan movement may be neglecting the larger issues at play.
+Examples include [Tofurky](/tofurky) and Morinaga’s acquisition, [Field Roast](/field-roast) and Maple Leaf Foods, [Violife](/violife) and its parent-group investors, and [Beyond Meat](/beyond-meat) and sensory product development. [Impossible Foods’ rat studies](/impossible-foods-animal-testing) document a separate development and regulatory issue. One company’s practices do not establish another’s.
 
-In conclusion, while the growth of the plant-based industry may offer some benefits for the vegan movement, it is important to be aware of the potential pitfalls and remain vigilant in promoting truly ethical and sustainable practices. Consumers should be critical of plant-based products that are not truly aligned with vegan values and support independent vegan businesses that prioritize ethics over profits.
+## Markets and abolition
 
-References:
+More plant-based options can make it easier to displace some animal-derived purchases. A company can respond to that demand while still treating animals as commodities elsewhere in its business. Profit incentives and market growth can redirect attention from the practices, laws, and institutions that sustain exploitation. Vegan advocacy can work on those systems through education, investigation, and institutional change alongside everyday purchasing. See [animal liberation advocacy](/animal-liberation-advocacy).
 
-"The Problem With 'Vegan Capitalism'" by Matthew Ruby, published on Medium
-"The Unforeseen Consequences of the Plant-Based Revolution" by Alicia Kennedy, published on The New Republic
-"Is the Plant-Based Movement Helping or Hurting Veganism?" by Katherine Martinko, published on Treehugger
-"The Vegan Capitalist Problem: Why Animal Liberation Is Incompatible With Capitalism" by Dylan Powell, published on The Independent Left
-"Why Vegan Capitalism Is Not The Answer" by Andy Letcher, published on The Ecologist
+## Related resources
 
-## See also
+- [Plant-based brand guide](https://docs.google.com/spreadsheets/d/1aXXK8FwXE79xK2SgOb2AEc8w3UUGOHMH4wK5tlTZ_GY)
 - [Veganwashing](/veganwashing)
-- [Tofurky](/tofurky)
-- [Animal testing by Impossible Foods](/impossible-foods-animal-testing)
-- [Field Roast](/field-roast)
-- [Violife](/violife)
-- [Beyond Meat](/beyond-meat)
+- [Arguments against veganism](/arguments-against-veganism)
 - [PepsiCo](/pepsico)

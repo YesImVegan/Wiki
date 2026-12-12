@@ -142,7 +142,7 @@ An activity that helped a population survive under historical circumstances need
 
 Human ancestors ate varied diets, and modern humans can digest meat and plant foods. Claims that humans lack the enzymes to digest meat, or that total gut length can by itself establish what humans should eat, do not follow from comparative anatomy. Ability to eat a food is separate from needing to eat it, and both questions are separate from the ethics of obtaining it. [Smithsonian Human Origins Program, early human diets](https://humanorigins.si.edu/human-characteristics/tools-food) · [Pobiner, evidence of meat-eating by early humans](https://www.nature.com/scitable/knowledge/library/evidence-for-meat-eating-by-early-humans-103874273/)
 
-Canine teeth may be involved in feeding, defence, or display. Male horses, for example, can have canine teeth while eating a plant diet. In comparisons across animals, distinguish true canines from tusks derived from incisors and from canine-shaped teeth of another type. A list of species with pronounced teeth is useful only when the teeth and the species’ actual diet are described accurately. [US National Park Service, mammal teeth](https://home.nps.gov/articles/000/mammal-teeth.htm)
+Canine teeth may be involved in feeding, defence, or display. Male horses, for example, can have canine teeth while eating a plant diet. Western lowland gorillas have prominent canines and predominantly eat plant foods. Hippopotamuses have enlarged canines and primarily graze on plants. These examples do not imply that every member of a broad group has the same teeth or diet. The long front teeth of beavers and porcupines are incisors. Prominent elephant tusks are also incisors. [Smithsonian’s National Zoo, western lowland gorilla](https://nationalzoo.si.edu/animals/western-lowland-gorilla) · [San Diego Zoo Wildlife Alliance, hippo diet](https://ielc.libguides.com/sdzg/factsheets/hippopotamus/diet) In comparisons across animals, distinguish true canines from tusks derived from incisors and from canine-shaped teeth of another type. A list of species with pronounced teeth is useful only when the teeth and the species’ actual diet are described accurately. [US National Park Service, mammal teeth](https://home.nps.gov/articles/000/mammal-teeth.htm)
 
 The *circle of life* objection invokes predation and death in nature. Human agriculture, breeding systems, and supply chains are human choices. Where people can assess consequences and have viable alternatives, the existence of predation does not by itself justify participating in those systems. Natural events such as disease also illustrate the difference between what occurs and what people have reason to allow or reproduce.
 
@@ -773,6 +773,11 @@ A particularly concise advocacy response:
 
 > You want vegans to respect your choices. Veganism asks you to consider the individuals who weren't given a choice.
 
+### Effects beyond the purchaser
+
+An individual can have the legal freedom to choose a product while the choice still affects other animals. Purchases can support systems in which animals are confined, bred, and killed. Diets are also associated with environmental and health outcomes, but those are distinct from the animal-rights argument. Environmental impacts vary by production system and can include land conversion, water pollution, and greenhouse-gas emissions. Health comparisons should distinguish specific foods and outcomes and avoid treating group-level associations as a prediction for each person. [Poore and Nemecek, food production impacts](https://doi.org/10.1126/science.aaq0216) · [Dinu et al., review of observational health studies](https://doi.org/10.1080/10408398.2016.1138447)
+
+
 ## **20. The argument from existence**
 
 "If we didn't farm animals, they wouldn't exist."
@@ -883,10 +888,6 @@ Similarly, supporting insect biodiversity does not require treating bees as comm
 
 **Providing care is not a purchase of ownership rights over another individual's body.**
 
-### Effects beyond the purchaser
-
-An individual can have the legal freedom to choose a product while the choice still affects other animals. Purchases can support systems in which animals are confined, bred, and killed. Diets are also associated with environmental and health outcomes, but those are distinct from the animal-rights argument. Environmental impacts vary by production system and can include land conversion, water pollution, and greenhouse-gas emissions. Health comparisons should distinguish specific foods and outcomes and avoid treating group-level associations as a prediction for each person. [Poore and Nemecek, food production impacts](https://doi.org/10.1126/science.aaq0216) · [Dinu et al., review of observational health studies](https://doi.org/10.1080/10408398.2016.1138447)
-
 ## **Part X — Plant-based capitalism and corporate ethics**
 
 ## **24. The corporate arguments dictionary**
@@ -904,30 +905,9 @@ An individual can have the legal freedom to choose a product while the choice st
 | CAP-09 | Vegan products have unethical supply chains.                    | Investigate and oppose those problems without treating animal exploitation as justified.                                            |
 | CAP-10 | No ethical consumption exists under capitalism.                 | Systemic limitations do not eliminate meaningful distinctions between available choices.                                            |
 
-## **25. Product demand versus corporate support**
+## Product demand and corporate support
 
-
-Suppose a retailer sells both plant-derived and animal-derived products.
-
-A purchase can have two simultaneous economic effects:
-
-**Purchase of a plant-derived product**
-
-**Product-level demand**
-
-Sales information may influence restocking, product development and supply decisions.
-
-**Corporate-level revenue**
-
-The retailer receives money that may support its broader operations.
-
-Both effects can exist.
-
-It is inaccurate to pretend corporate ownership and financial flows never matter.
-
-It is equally inaccurate to pretend purchasing beans sends the same product-demand signal as purchasing bacon.
-
-Where practical alternatives exist, purchasing from vegan companies directs spending toward businesses that avoid animal products.
+A purchase can create demand for a particular plant-derived product and contribute revenue to the company that sold it. For how these effects interact, how to evaluate ownership, and where consumer choices leave institutional change open, see [plant-based capitalism](/plant_based_capitalism).
 
 ## **Part XI — Companion animals, rescue and feeding**
 
