@@ -13,7 +13,9 @@ citations_status: partially-verified
 
 Speciesist language includes expressions and terminology that demean animals, reduce them to their uses for humans, or obscure how they are treated. The meaning of a term can depend on its history, context, and audience.
 
-## Related core concepts
+[Jump to the alphabetical dictionary](#dictionary-of-speciesist-expressions).
+
+## Related concepts
 
 - [Speciesism](/speciesism)
 - [Institutional animal exploitation](/institutional-speciesism#institutional-practices)
@@ -113,10 +115,6 @@ An expression can fit more than one category. The evidence labels indicate how f
 
 ## Research on language and speciesism
 
-There is now peer-reviewed research examining speciesism in ordinary language, not merely activist arguments about particular expressions.
-
-One particularly important paper is:
-
 **Speciesism in Everyday Language** — Stefan Leach, Andrew Kitchin, Robbie Sutton and Kristof Dhont, published in the *British Journal of Social Psychology* in 2023.
 
 The researchers used machine-learning word embeddings to examine billions of English words drawn from conversation, television, film, books, social media, news reporting and websites.
@@ -130,7 +128,7 @@ The research found a particularly important distinction between animals humans t
 
 For example, dogs and cats received different linguistic associations from pigs, cows, chickens and animals considered unattractive or frightening.
 
-This is important because it establishes that speciesist patterns aren't confined to a handful of offensive expressions. They appear in the collective associations embedded in everyday language.
+The findings concern associations across ordinary English, including beyond individual offensive expressions.
 
 **The bigger implication:** Language doesn't simply describe the moral hierarchy humans have constructed around other animals. It can help reproduce that hierarchy.
 
@@ -186,8 +184,8 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 - **Bee in your bonnet** — *Association* — Animal as mental nuisance.
 - **Beef** — [COM] A commodity term for cow flesh. Prefer *cow flesh* when explaining the source.
 - **Big fish** — *Association* — Animal as status.
-- **Bigger fish to fry** — *Association* — Fish as food.
-- **Birdbrain** — [INS, STE] Equates birds with stupidity. Alternative: *Foolish, unthinking*.
+- **Bigger fish to fry** — *Association* — Fish as food. *Alternative* — More important matters.
+- **Birdbrain** — [INS, STE] Equates birds with stupidity. Alternative: *Foolish, unthinking*. *Alternative* — Foolish or unthinking.
 - **Birds of a feather flock together** — *Association* — Group conformity.
 - **Bird's-eye view** — *Association* — Neutral animal reference.
 - **Bitch** — [GEN, INS] Female dog; historically developed into a misogynistic insult. See the dedicated entry below.
@@ -208,7 +206,7 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 
 - **Cage-free** — [SEL] A production label that can suggest ethical acceptability without ending the use of hens. Describe the actual system and the continued exploitation.
 - **Calf flesh / veal** — [COM] Veal is a commodity term for flesh from young cattle. Prefer *calf flesh*.
-- **Cash cow** — [COM] Uses a cow as a metaphor for an income-generating asset. *Association* — Animal as a revenue-producing asset.
+- **Cash cow** — [COM] Uses a cow as a metaphor for an income-generating asset. *Association* — Animal as a revenue-producing asset. *Alternative* — Reliable source of revenue.
 - **Catch** — [COM, DEI] Can describe the capture of free-living fish and other aquatic animals as an acquisition. Prefer *animals captured*.
 - **Catfight** — [GEN, INS] Trivializes interpersonal conflict, especially between women, through an animal metaphor.
 - **Catty** — [GEN, INS] Uses cats as shorthand for spitefulness, frequently directed at women. *Association* — Spitefulness.
@@ -221,6 +219,7 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 - **Cockroach** — *Association* — Disgust and disposability.
 - **Cold fish** — *Association* — Animal as emotionally undesirable.
 - **Cold-blooded** — *Association* — Animal physiology as a moral metaphor.
+- **Cowardly as a chicken** — *Alternative* — Cowardly.
 - **Crab mentality** — *Association* — Animal as a social stereotype.
 - **Crabby** — *Association* — Negative characterization.
 - **Creepy-crawly** — *Association* — Disgust and fear.
@@ -228,7 +227,7 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 - **Cruelty-free** — [SEL] Can suggest an absence of animal exploitation when the claim only concerns a limited aspect, such as testing. State exactly what was not tested or used.
 - **Cry wolf** — *Association* — Animal as dishonesty.
 - **Culling** — [EUP, DEI] Can conceal killing animals. Also has legitimate technical uses; specify whether individuals are killed, removed or relocated.
-- **Curiosity killed the cat** — *Association* — Animal death as a warning.
+- **Curiosity killed the cat** — *Association* — Animal death as a warning. *Alternative* — Curiosity has consequences.
 
 ### D
 
@@ -236,9 +235,9 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 - **Dark horse** — *Association* — Animal as a metaphor for an unexpected competitor.
 - **Dead horse** — [VIO] The animal's death becomes a casual metaphor for an exhausted subject.
 - **Depopulation** — [EUP, DEI] Administrative terminology for killing groups of animals.
-- **Dirty dog** — [INS, STE] Uses dogs as symbols of dishonesty or undesirable behavior. *Association* — Animal as dishonesty.
+- **Dirty dog** — [INS, STE] Uses dogs as symbols of dishonesty or undesirable behavior. *Association* — Animal as dishonesty. *Alternative* — Dishonest person.
 - **Dispatch** — [EUP] Can conceal killing through neutral-sounding language.
-- **Dog-eat-dog** — [VIO] Normalizes animal violence as a metaphor for competition. *Association* — Animal violence.
+- **Dog-eat-dog** — [VIO] Normalizes animal violence as a metaphor for competition. *Association* — Animal violence. *Alternative* — Ruthlessly competitive.
 - **Dog's life** — *Association* — Animal as misery.
 - **Don't count your chickens before they hatch** — *Association* — Reproductive and commodity imagery.
 - **Downer cow** — [COM, DEI] Industry terminology for a cow unable to stand without assistance. Prefer *a cow who has collapsed and cannot stand*.
@@ -295,7 +294,7 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 - **Head of cattle** — [DEI, COM] Counts individuals as units of inventory. Prefer *number of cows and bulls* or the actual species.
 - **Henpecked** — [GEN, INS] Uses a female chicken as a negative symbol of female influence over men. *Association* — Gendered animal metaphor.
 - **Hog** — [INS] Can mean a pig or become an insult for someone perceived as greedy or selfish.
-- **Hold your horses** — *Association* — Animal labor imagery.
+- **Hold your horses** — *Association* — Animal labor imagery. *Alternative* — Wait a moment.
 - **Horse around** — [STE] Uses horses as symbols of foolish or uncontrolled behavior. *Association* — Animal behavior as foolishness. *Alternatives* — Play around, act silly, fool around, goof off, mess around, joke around, clown around, or be playful.
 - **Humane farming** — [SEL] Frames exploitation as acceptable when conducted under particular welfare standards.
 - **Humane slaughter** — [SEL, EUP] Suggests killing can become ethically acceptable through selected treatment standards.
@@ -373,7 +372,7 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 ### P
 
 - **Pack rat** — *Association* — Animal as disorder.
-- **Packed like sardines** — *Association* — Confinement imagery.
+- **Packed like sardines** — *Association* — Confinement imagery. *Alternative* — Packed tightly.
 - **Parasite** — *Association* — Animal as a derogatory label.
 - **Parasite (as an insult)** — [ANI, INS] Uses biological dependence as a moral insult. In biology, the term is perfectly legitimate.
 - **Parroting** — *Association* — Animal communication associated with mindless imitation.
@@ -381,8 +380,8 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 - **Pest** — [ECO, SEL] A human-centered designation for an animal considered troublesome.
 - **Pet** — [PRO, CONTEXT] Can imply possession, though affectionate and everyday usage is not automatically speciesist. *Companion animal* is an alternative.
 - **Pet owner** — [PRO, CONTEXT] Legal and social ownership terminology. *Companion-animal guardian* is an alternative.
-- **Pig out** — [INS, STE] Uses pigs as a symbol of excessive consumption. *Association* — Gluttony.
-- **Pigheaded** — [INS, STE] Associates pigs with stupidity or unreasonable stubbornness. *Association* — Stupidity or stubbornness.
+- **Pig out** — [INS, STE] Uses pigs as a symbol of excessive consumption. *Association* — Gluttony. *Alternative* — Eat excessively.
+- **Pigheaded** — [INS, STE] Associates pigs with stupidity or unreasonable stubbornness. *Association* — Stupidity or stubbornness. *Alternative* — Unreasonably stubborn.
 - **Play cat and mouse** — *Association* — Predation as entertainment.
 - **Plenty more fish in the sea** — *Association* — Individuals as replaceable.
 - **Pony up** — *Association* — Animal-related expression for payment.
@@ -402,7 +401,7 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 
 ### R
 
-- **Rat out** — [INS, STE] Makes rats a symbol of betrayal or informing. *Association* — Betrayal.
+- **Rat out** — [INS, STE] Makes rats a symbol of betrayal or informing. *Association* — Betrayal. *Alternative* — Betray / inform on.
 - **Rat race** — [STE] Uses rats as a symbol of competitive, dehumanizing economic behavior. *Association* — Animal as economic metaphor.
 - **Rendering** — [EUP, COM] Industrial processing of animal bodies and remains into materials.
 - **Research subject** — [EXP, CONTEXT] Can recognize an individual as a subject, although the research relationship still needs to be made clear.
@@ -420,7 +419,7 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 - **Shark** — *Association* — Aggression or predatory behavior.
 - **Sheepish** — [INS, STE] Associates sheep with embarrassment or timidity.
 - **Sheeple** — [INS, STE] Uses sheep as symbols of supposedly mindless conformity.
-- **Shoot fish in a barrel** — [VIO] Uses shooting fish as an easy-target metaphor. *Association* — Violence toward animals.
+- **Shoot fish in a barrel** — [VIO] Uses shooting fish as an easy-target metaphor. *Association* — Violence toward animals. *Alternative* — An easy target.
 - **Shrimp** — *Association* — Smallness or insignificance.
 - **Sick as a dog** — *Association* — Animal as undesirable.
 - **Silly goose** — *Association* — Animal as a symbol of foolishness.
@@ -431,7 +430,7 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 - **Smell a rat** — [INS, STE] Associates rats with suspicious or dishonest behavior. *Association* — Dishonesty.
 - **Snail mail** — *Association* — Animal-based description of slow delivery.
 - **Snail's pace** — *Association* — Slowness.
-- **Snake in the grass** — [INS, STE] Associates snakes with dishonesty and betrayal. *Association* — Deception.
+- **Snake in the grass** — [INS, STE] Associates snakes with dishonesty and betrayal. *Association* — Deception. *Alternative* — Deceptive person.
 - **Snake oil** — *Association* — Dishonesty.
 - **Social butterfly** — *Association* — Animal as a social metaphor.
 - **Sow** — [GEN, INS] A female pig, used as a derogatory label for women.
@@ -448,7 +447,7 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 - **Test subject** — [EXP, OBJ] Can obscure the individual undergoing experimentation. Prefer *animal subjected to testing* when discussing the actual process.
 - **The early bird catches the worm** — *Alternatives* — Starting early gives you an advantage. *Playful alternative* — The early riser gets the prize.
 - **The straw that broke the camel's back** — [VIO, STE] Uses an animal's burden as a metaphor for human frustration. *Association* — Animal burden as a metaphor.
-- **The world is your oyster** — [COM] Uses an animal as a consumable object in a metaphor for opportunity. *Association* — Animal as a consumable object.
+- **The world is your oyster** — [COM] Uses an animal as a consumable object in a metaphor for opportunity. *Association* — Animal as a consumable object. *Alternative* — The world is full of possibilities.
 - **Trophy animal** — [COM, PRO] Defines a living individual through their value as a trophy.
 
 ### U
@@ -465,8 +464,9 @@ Entries are alphabetical. The examples include degrading usage, context-dependen
 
 ### W
 
+- **Walk on eggshells** — *Alternative* — Tread carefully.
 - **Weasel** — [INS, STE] Uses weasels as a symbol of dishonesty.
-- **Weasel out** — [INS, STE] Associates evasiveness with weasels. *Association* — Dishonesty.
+- **Weasel out** — [INS, STE] Associates evasiveness with weasels. *Association* — Dishonesty. *Alternative* — Evade responsibility.
 - **Whale (as a body insult)** — [INS, STE] Uses a large aquatic animal as a body-shaming insult. Also intersects with fatphobia.
 - **Whale of a time** — *Association* — Animal as a size metaphor.
 - **When pigs fly** — *Association* — Animals as absurdity.
@@ -845,7 +845,7 @@ Its etymology is complicated. The cat-related meaning is documented from the six
 
 The cowardly meaning is strongly gendered: weakness is associated with femininity, and femininity is used to demean men.
 
-We should be precise here: the word's meanings overlap, but we shouldn't confidently claim that every use of the cowardly insult directly originated from the cat comparison.
+The senses overlap. The origin of the insult about cowardice remains uncertain.
 
 Dictionary.com
 
@@ -1693,7 +1693,7 @@ A 2023 academic paper, *Shifting attitudes on animal ownership: Ethical implicat
 
 Sage Journals
 
-Our reference should explain the distinction rather than pretending a change of label automatically changes the underlying relationship.
+A change in wording can make the relationship clearer. It does not change the relationship itself.
 
 ## Ecological terminology
 
@@ -1764,7 +1764,7 @@ It describes the human perspective on the individual's presence or behavior.
 
 This is a more complicated issue because *invasive species* is also an established ecological classification.
 
-We shouldn't pretend ecological impacts are imaginary or that every introduced species is harmless.
+Some introduced populations have documented ecological impacts.
 
 But the language deserves examination.
 
@@ -2006,7 +2006,7 @@ Olena Fomenko's 2023 peer-reviewed analysis of PETA's animal-friendly idioms exa
 
 Acta Linguistica Lithuanica
 
-We should prioritize alternatives that are natural, memorable and effective.
+Clear alternatives work best when speakers can use them naturally in context.
 
 **4. Treating every technical term as a deliberate euphemism.**
 
@@ -2022,49 +2022,15 @@ Language reform is one component of a broader challenge to the cultural, economi
 
 Positive animal expressions exist, and some animal names have been reclaimed by people or communities.
 
-We should investigate historical meaning, current meaning, context and impact rather than inventing etymologies.
+Historical origins, present meanings, context, and effects each require evidence.
 
 ### Alternatives and their limits
-
-This is the practical section that should accompany the dictionary.
-
-| Conventional expression         | Recommended alternative              |
-| ------------------------------- | ------------------------------------ |
-| Kill two birds with one stone   | Accomplish two things at once        |
-| More than one way to skin a cat | More than one way to solve a problem |
-| Beat a dead horse               | Rehash an exhausted argument         |
-| Bigger fish to fry              | More important matters               |
-| Shoot fish in a barrel          | An easy target                       |
-| Chicken out                     | Lose your nerve                      |
-| Birdbrain                       | Foolish or unthinking                |
-| Dirty dog                       | Dishonest person                     |
-| Rat out                         | Betray / inform on                   |
-| Snake in the grass              | Deceptive person                     |
-| Weasel out                      | Evade responsibility                 |
-| Pig out                         | Eat excessively                      |
-| Pigheaded                       | Unreasonably stubborn                |
-| Cowardly as a chicken           | Cowardly                             |
-| Dog-eat-dog                     | Ruthlessly competitive               |
-| Curiosity killed the cat        | Curiosity has consequences           |
-| Bring home the bacon            | Earn a living                        |
-| Cash cow                        | Reliable source of revenue           |
-| Guinea pig                      | Test subject                         |
-| Packed like sardines            | Packed tightly                       |
-| Wild goose chase                | Fruitless search                     |
-| Let the cat out of the bag      | Reveal the secret                    |
-| Hold your horses                | Wait a moment                        |
-| Walk on eggshells               | Tread carefully                      |
-| Take the bull by the horns      | Face the problem head-on             |
-| Put all your eggs in one basket | Put all your resources in one place  |
-| The world is your oyster        | The world is full of possibilities   |
 
 PETA's idiom collection provides a useful starting point, but we should not automatically adopt every proposed alternative. Some are unnatural, some preserve the original problem, and some introduce unrelated issues such as ableism. Our alternatives should be natural enough that people will actually use them.
 
 Some suggested substitutions preserve the imagery a reader may be trying to avoid. “Milk that cow dry,” “take the reins,” “monkey around,” “horseplay,” “a snake in the grass,” and “a chameleon in disguise” still refer to animals or practices involving them. They may fit the intended meaning while carrying a similar association. The context matters for terms such as “pig-headed,” “chicken-hearted,” and “rat race,” too: “stubborn,” “timid,” and “relentless competition” state the intended idea more directly.
 
 ## Sources and further reading
-
-These should become the permanent foundational references for the encyclopedia.
 
 | Research                                                                              | Why it matters                                                       |
 | ------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
