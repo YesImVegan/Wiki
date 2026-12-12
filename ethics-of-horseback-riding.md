@@ -10,7 +10,7 @@ Horseback riding is frequently described as recreation, sport, companionship or 
 
 ## Physical and behavioral consequences
 
-A rider's weight, saddle fit, training and equipment can affect a horse's movement and comfort. Pain-related behaviours may be subtle or mistaken for disobedience. Research on the Ridden Horse Pain Ethogram examines behaviours that can help an observer identify musculoskeletal pain in a ridden horse. It is evidence about assessment and does not establish that every horse experiences the same pain. [Dyson, “The Ridden Horse Pain Ethogram”](https://fchorse.com/wp-content/uploads/2024/10/Equine-Veterinary-Education-2021-Dyson-The-Ridden-Horse-Pain-Ethogram1.pdf) Bits, spurs and whips can be used to apply pressure and control behavior; their use can cause distress or injury. The degree of harm varies, so the argument should not depend on asserting that every ridden horse experiences identical pain.
+A rider’s weight, saddle fit, training, duration of work, and equipment can affect a horse’s movement and comfort. Horses also need opportunities for social contact, movement, and forage, independent of whether people ride them. Pain-related behaviours may be subtle or mistaken for disobedience. Research on the Ridden Horse Pain Ethogram examines behaviours that can help an observer identify musculoskeletal pain in a ridden horse. It is evidence about assessment and does not establish that every horse experiences the same pain. [Dyson, “The Ridden Horse Pain Ethogram”](https://fchorse.com/wp-content/uploads/2024/10/Equine-Veterinary-Education-2021-Dyson-The-Ridden-Horse-Pain-Ethogram1.pdf) Bits, spurs and whips can be used to apply pressure and control behavior; their use can cause distress or injury. The degree of harm varies, so the argument should not depend on asserting that every ridden horse experiences identical pain.
 
 ## Agency and ownership
 
@@ -18,7 +18,7 @@ A horse may approach a familiar human or cooperate with a learned activity. Coop
 
 ## Industry and lifelong care
 
-Commercial riding creates demand for breeding, training and the sale of animals. Horses who are injured, aging or no longer suited to a desired activity may be rehomed, abandoned or sent to slaughter; outcomes vary. Ethical care should not depend on an animal's ability to perform. A [sanctuary or responsible rescue](/animal-rescue-and-sanctuaries) can provide lifelong care without requiring a horse to repay the caregiver through labor or entertainment.
+Commercial riding creates demand for breeding, training and the sale of animals. Breeding for traits such as speed or endurance can produce more horses than the industry wishes to retain. Horses who are injured, aging, or no longer suited to a desired activity may be rehomed, abandoned, or sent to slaughter. Outcomes vary, and industry-specific figures need evidence. Ethical care should not depend on an animal's ability to perform. A [sanctuary or responsible rescue](/animal-rescue-and-sanctuaries) can provide lifelong care without requiring a horse to repay the caregiver through labor or entertainment.
 
 ## Care and advocacy
 

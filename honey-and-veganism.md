@@ -10,11 +10,13 @@ Honey is produced by bees from nectar and stored as food for their colony. It is
 
 ## Exploitation of bees
 
-Commercial beekeeping manages colonies to obtain honey and other products. Depending on the operation, practices may include transporting hives, controlling queens and reproduction, harvesting stored honey and supplying alternative feed. Handling can injure or kill individual bees. [The Vegan Society, “The honey industry”](https://www.vegansociety.com/go-vegan/why-go-vegan/honey-industry) Practices vary, and not all beekeepers use the same methods. The ethical question remains even where a beekeeper avoids particularly harmful methods: are the bees being maintained for their own interests, or for human access to their labor and products?
+Commercial beekeeping manages colonies to obtain honey and other products. Transport to pollination sites and pesticide exposure are separate welfare and environmental considerations. Their significance depends on the operation and the wider growing system. Depending on the operation, practices may include transporting hives, controlling queens and reproduction, harvesting stored honey and replacing some of it with a sugar solution or other feed. Handling can injure or kill individual bees. [The Vegan Society, “The honey industry”](https://www.vegansociety.com/go-vegan/why-go-vegan/honey-industry) Practices vary, and not all beekeepers use the same methods. The ethical question remains even where a beekeeper avoids particularly harmful methods: are the bees being maintained for their own interests, or for human access to their labor and products?
 
 ## Pollination is not a justification for honey
 
 Pollination matters to ecosystems and agriculture, but buying honey is not the only way to support pollinators. Managed honeybees and wild bee populations occupy different roles. A review of managed bees found evidence of competition for resources and disease transmission in some settings. Effects vary with local conditions, and the review did not isolate managed bees from other pressures such as habitat loss. Planting native flowers, protecting nesting habitat, and reducing unnecessary pesticide use can support wild pollinators. [Mallinger, Gaines-Day and Gratton, systematic review](https://doi.org/10.1371/journal.pone.0189268)
+
+Avoiding honey, beeswax, and other commercial bee products reduces participation in the market for those products.
 
 ## Alternatives
 

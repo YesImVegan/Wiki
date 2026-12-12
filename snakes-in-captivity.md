@@ -10,11 +10,11 @@ Snakes are often kept as exotic companion animals because humans find them inter
 
 ## Captivity and welfare
 
-Snakes have species-specific requirements for temperature, humidity, hiding, movement, environmental complexity and nutrition. Restrictive enclosures can prevent normal behaviors. Scientific literature on the welfare of snakes throughout the commercial supply chain remains incomplete, and the available studies vary by species and setting. A literature review of ball pythons identified gaps in research on their welfare across the trade. [“Blind Trading,” literature review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7070511/)
+Snakes have species-specific requirements for temperature, humidity, suitable lighting, hiding, movement, environmental complexity, and nutrition. Restrictive enclosures can prevent normal behaviors. Scientific literature on the welfare of snakes throughout the commercial supply chain remains incomplete, and the available studies vary by species and setting. A literature review of ball pythons identified gaps in research on their welfare across the trade. [“Blind Trading,” literature review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7070511/)
 
 ## The exotic animal trade
 
-The trade includes captive breeding and, for some species and suppliers, wild capture. Capture, transportation, unsuitable housing and disease are welfare risks; poorly managed releases can also harm animals and ecosystems. Captive breeding may avoid wild capture but still creates animals to be sold and controlled for human purposes.
+The trade includes captive breeding and, for some species and suppliers, wild capture. Capture, long-distance transport, crowding, poor sanitation, and unsuitable housing can cause stress and disease or contribute to mortality. Captive-breeding operations can also produce surplus animals. Abandonment or release can harm both the released animals and local ecosystems. These risks vary by trade route and species. Captive breeding may avoid wild capture but still creates animals to be sold and controlled for human purposes.
 
 ## The problem of feeding captive predators
 
