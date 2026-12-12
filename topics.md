@@ -28,6 +28,7 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Examples of speciesist language](/examples-of-speciesist-language)
 - [Fairtrade certification](/fairtrade-certification)
 - [Feline lower urinary tract disease](/feline-lower-urinary-tract-disease)
+- [Field Roast](/field-roast)
 - [Four Ns of meat consumption](/four-ns-of-meat-consumption)
 - [History of animal exploitation and animal liberation](/history-of-animal-exploitation-and-animal-liberation)
 - [Home-prepared diets for cats](/home-prepared-diets-for-cats)
@@ -60,4 +61,5 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Veganism](/veganism)
 - [Veganwashing](/veganwashing)
 - [Vegetarianism and veganism](/vegetarianism-and-veganism)
+- [Violife](/violife)
 - [Vivisection](/vivisection)

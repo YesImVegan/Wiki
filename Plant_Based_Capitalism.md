@@ -38,3 +38,5 @@ References:
 - [Veganwashing](/veganwashing)
 - [Tofurky](/tofurky)
 - [Animal testing by Impossible Foods](/impossible-foods-animal-testing)
+- [Field Roast](/field-roast)
+- [Violife](/violife)
