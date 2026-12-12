@@ -12,9 +12,8 @@ citations_status: partially-verified
 
 ## Related core concepts
 
-- [Speciesism in vegan communities](/speciesism-in-vegan-communities)
 - [Species lottery](/species-lottery)
-- [Moral consideration across species](/animal-ethics#conflicts-between-animals-interests)
+- [Moral consideration across species](/animal-ethics#conflicts-of-interest-between-animals)
 - [Animal welfare reform](/animal-ethics#animal-welfare-reform)
 - [Animal sanctuaries](/animal-sanctuaries)
 
@@ -285,6 +284,12 @@ It can take several forms.
 These descriptive categories group recurring responses to advocacy.
 
 They describe patterns of justification rather than proving the private motives of the people presenting them.
+
+### Speciesism in vegan communities
+
+People can identify as vegan and retain attitudes about animals learned from their culture. Examples include privileging companions, charismatic wildlife, or economically useful species, excluding invertebrates or animals whose sentience is uncertain, and disregarding other animals in rescue and conservation. Some arguments treat better welfare, corporate ownership, or convenience as sufficient grounds to excuse exploitation. Speciesist language and changes to the definition of veganism can also obscure who is affected.
+
+Criticism can identify the claim or practice, explain the harm, and give people room to examine evidence and correct mistakes. These patterns describe arguments and behaviour. Disagreement alone gives no basis for assigning dishonest motives.
 
 ### **Ethical education within the movement**
 

@@ -16,7 +16,7 @@ citations_status: partially-verified
 - [Animal classification](/animal-sentience#classification-and-evidence)
 - [Moral status of animals](/animal-ethics#moral-agency-and-patienthood)
 - [Necessity in animal ethics](/animal-ethics#necessity-and-preference)
-- [Speciesism in vegan communities](/speciesism-in-vegan-communities)
+- [Speciesism in vegan communities](/animal-liberation-advocacy#speciesism-in-vegan-communities)
 
 BIOLOGY · NUTRITION · AGRICULTURE · ETHICS · TECHNOLOGY · ECONOMICS · RELIGION · ADVOCACY
 

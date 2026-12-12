@@ -13,9 +13,8 @@ citations_status: partially-verified
 ## Related core concepts
 
 - [Speciesism](/speciesism)
-- [Selective empathy](/selective-empathy)
 - [Institutional animal exploitation](/institutional-speciesism#institutional-practices)
-- [Speciesism in vegan communities](/speciesism-in-vegan-communities)
+- [Speciesism in vegan communities](/animal-liberation-advocacy#speciesism-in-vegan-communities)
 
 COGNITIVE DISSONANCE · MORAL DISENGAGEMENT · SELECTIVE EMPATHY · MOTIVATED REASONING · THE MEAT PARADOX
 
@@ -630,6 +629,10 @@ This should not be transformed into an assumption that everyone with a particula
 Speciesism crosses political boundaries.
 
 The more relevant psychological question is whether a person considers dominance over other beings inherently legitimate.
+
+### Selective empathy
+
+Selective empathy describes uneven concern for animals based on familiarity, appearance, charisma, usefulness, cultural role, or species. It can be seen when people cherish companion animals while accepting exploitation of other animals, protect a rescued fox while overlooking feeder animals, or favour charismatic wildlife over unfamiliar species. People may admire octopuses for their intelligence while treating other marine animals as seafood, or value insects that pollinate crops while dismissing others. These patterns describe differences in treatment and concern. An individual’s motives require separate evidence.
 
 ## **12. Selective empathy and the empathy gap**
 

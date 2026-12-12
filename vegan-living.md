@@ -15,8 +15,8 @@ citations_status: partially-verified
 - [Animal sanctuaries](/animal-sanctuaries)
 - [Animal sentience](/animal-sentience)
 - [Invertebrates in animal ethics](/animal-sentience#evidence-across-animal-groups)
-- [Moral consideration across species](/animal-ethics#conflicts-between-animals-interests)
-- [Selective empathy](/selective-empathy)
+- [Moral consideration across species](/animal-ethics#conflicts-of-interest-between-animals)
+- [Selective empathy](/psychology-of-speciesism#selective-empathy)
 - [Equal consideration of interests](/animal-ethics#equal-consideration-of-interests)
 - [Necessity in animal ethics](/animal-ethics#necessity-and-preference)
 

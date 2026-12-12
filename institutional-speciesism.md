@@ -10,23 +10,13 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-## Related core concepts
+**Institutional speciesism** occurs when laws, policies, and recurring practices assign other animals different treatment or protection based on their species or assigned role. Legal systems, schools, government bodies, research institutions, religious organisations, and commercial industries can each normalise animal exploitation through their ordinary operations. Their rules and incentives can reproduce those practices across generations.
+
+## Related concepts
 
 - [Human privilege](/human-privilege)
 - [Speciesism](/speciesism)
 - [Animal ethics in conservation](/animal-ethics#conservation-and-individual-animals)
-
-LAW · ECONOMICS · EDUCATION · SCIENCE · RELIGION · GOVERNMENT · INSTITUTIONS
-
-Research volume 4
-
-Volumes I–III examined the language, cultural attitudes and psychological hierarchies associated with speciesism.
-
-Now we're investigating something deeper:
-
-**How does speciesism become institutionalized?**
-
-It is one thing for an individual to believe that humans are entitled to exploit other animals. It is another when laws, economic systems, schools, research institutions, government agencies, religious organizations and commercial industries are structured around that assumption.
 
 Consider the difference:
 
@@ -42,10 +32,6 @@ Consider the difference:
 None of those steps requires every participant to consciously endorse speciesism.
 
 The system can reproduce the underlying assumptions through ordinary institutional procedures.
-
-Our central investigation:
-
-**How do human institutions transform the exploitation of other animals from an ethical choice into an apparently normal, legally recognized, economically incentivized and culturally inherited practice?**
 
 ## Animals as property
 

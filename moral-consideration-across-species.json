@@ -1,12 +1,12 @@
 {
-  "title": "Redirect to Conflicts between animals’ interests",
+  "title": "Redirect to Conflicts of interest between animals",
   "description": "",
   "published": true,
   "tags": [],
   "editor": "redirect",
   "content": {
     "kind": "page",
-    "target": "/animal-ethics#conflicts-between-animals-interests",
+    "target": "/animal-ethics#conflicts-of-interest-between-animals",
     "showInterstitial": false
   }
 }

@@ -10,35 +10,21 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-## Related core concepts
+**Animal ethics** examines how human conduct affects other animals, what moral consideration they are owed, and what might justify using them. It includes questions about rights, autonomy, welfare, and the consistency of the reasons given for treating animals differently. Legality, tradition, profitability, convenience, and enjoyment can explain an established practice. Its moral justification remains a separate question.
+
+Animal welfare, animal rights, and abolitionism offer different accounts of how humans should treat animals and whether humans may exploit them. People may oppose cruelty while accepting some forms of use. Plant-based eating can also be practised by people who hold different views about speciesism. Veganism treats non-exploitation as a principle governing human conduct.
+
+## Related concepts
 
 - [Species lottery](/species-lottery)
 - [Animal sentience](/animal-sentience)
 - [Speciesism](/speciesism)
 - [Human privilege](/human-privilege)
 - [Animal classification](/animal-sentience#classification-and-evidence)
-- [Selective empathy](/selective-empathy)
+- [Selective empathy](/psychology-of-speciesism#selective-empathy)
 - [Animals as property](/institutional-speciesism#animals-as-property)
 - [Animal sanctuaries](/animal-sanctuaries)
-- [Speciesism in vegan communities](/speciesism-in-vegan-communities)
-
-MORAL PHILOSOPHY · ANIMAL RIGHTS · ABOLITIONISM · HUMAN PRIVILEGE · AUTONOMY · ETHICAL CONSISTENCY
-
-The first five volumes examined how speciesism manifests through language, culture, psychology and institutions.
-
-This volume addresses the foundation beneath all of them:
-
-**What gives humans the right to exploit other animals in the first place?**
-
-Not whether we have the physical ability to exploit them. Not whether exploitation is legal, profitable, traditional, convenient or enjoyable.
-
-Whether we have the moral authority to do so.
-
-This requires distinguishing philosophical positions that are frequently conflated, including positions within the animal advocacy movement itself.
-
-An individual can oppose animal cruelty while supporting animal exploitation. An individual can support animal welfare without supporting animal rights. An individual can follow a plant-based diet without opposing speciesism.
-
-Understanding these distinctions is essential to protecting the meaning of veganism.
+- [Speciesism in vegan communities](/animal-liberation-advocacy#speciesism-in-vegan-communities)
 
 ## **1. The historical foundation of veganism and animal liberation**
 
@@ -442,7 +428,7 @@ One can agree with Francione's abolitionism while questioning sentience as the e
 
 One can agree with Nussbaum that animals should flourish while maintaining that humans should not breed animals into dependency.
 
-The encyclopedia should preserve these distinctions rather than treating every prominent animal advocate as a representative of the same philosophy.
+These disagreements distinguish philosophical approaches within animal advocacy.
 
 ## **6. Animal welfare versus animal liberation**
 
@@ -884,7 +870,7 @@ Ending commercial animal breeding does not mean abandoning animals who already e
 
 Survival, coercion, medical requirements, and unavoidable circumstances differ from taste, convenience, tradition, recreation, and profit. Genuine barriers matter to the individual decision. Exceptions for such circumstances cannot justify ordinary exploitation where workable alternatives exist. Medical, nutritional, and veterinary cases should be assessed with evidence relevant to the individual and the circumstances.
 
-## Conflicts between animals’ interests
+## Conflicts of interest between animals
 
 Non-exploitation applies across species. Benefits to humans or to other animals do not settle whether an arrangement is justified. Examples include prey animals used to feed rescued carnivores, harms caused in wildlife rescue or conservation, and species assigned a sacrificial role in research or agriculture. Assess the lives and interests of all animals affected and the feasible alternatives. In rescue, the nutritional and care needs of animals already dependent on humans remain part of that assessment.
 
