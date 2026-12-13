@@ -33,6 +33,10 @@ PETA says it accepts animals other facilities turn away and offers free end-of-l
 
 In 2014, two people working with PETA took Maya, a family's Chihuahua, from a mobile home park in Accomack County, Virginia. PETA killed her that day, violating the state's five-day holding requirement. Virginia fined PETA $500. In 2017 the organization apologized and settled the family's lawsuit, agreeing to pay the family $49,000 and donate $2,000 to a local SPCA. The family had alleged a broader policy of killing animals, including healthy ones, based on PETA's view of pet ownership. PETA disputed that allegation, and the settlement ended the case before trial. [Associated Press reporting on the settlement](https://www.ksl.com/article/45441852)
 
+## Cultured meat
+
+PETA supports [cultured meat](/cultured-meat) as a potential replacement for meat from slaughtered animals. It has supported a cell bank to reuse existing animal cell lines and advocates replacing live-animal safety tests with other methods. [PETA on cultivated meat](https://www.peta.org/lifestyle/food/would-you-eat-cultivated-meat/) · [PETA on animal testing and cell banking](https://www.peta.org/news/is-lab-grown-meat-tested-on-animals/)
+
 ## Animal ethics
 
 The controversy raises two distinct questions about animals who depend on human care. One is when ending an individual's life can relieve suffering that cannot otherwise be alleviated. The other is what a shelter owes an animal who could continue to live well given appropriate care. The latter question includes whether the shelter considered reunion, treatment, foster care, adoption, or transfer to an [animal sanctuary](/animal-sanctuaries) before deciding to kill. A commitment to ending the breeding and sale of animals as property is compatible with a duty to protect and care for those already alive. See [animal ethics](/animal-ethics) and [veganism](/veganism).

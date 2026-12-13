@@ -1,12 +1,16 @@
 ---
 title: Eat Just
-description: The company behind JUST Egg and the public record on animal-testing claims.
+description: The company behind JUST Egg and GOOD Meat, and the public record on animal testing.
 published: true
 editor: markdown
 tags: []
 ---
 
 **Eat Just**, formerly Hampton Creek, makes JUST Egg.
+
+## GOOD Meat
+
+Eat Just’s GOOD Meat division developed cultivated chicken using the commercially acquired DF-1 cell line. The line’s original researchers performed live-animal experiments before GOOD Meat obtained it. Those experiments concern the history of the cultivated chicken line. The JUST Egg safety record concerns a different product and submission. See [cultured meat](/cultured-meat#animal-testing-and-the-df-1-cell-line). [FDA scientific memorandum](https://www.fda.gov/media/166348/download) · [DF-1 patent](https://patents.google.com/patent/US5672485A/en)
 
 ## Animal-testing allegations
 
