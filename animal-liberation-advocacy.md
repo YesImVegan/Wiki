@@ -19,7 +19,6 @@ citations_status: partially-verified
 
 ## Research sources
 
-- [Green, Smith, and Mathur](https://pmc.ncbi.nlm.nih.gov/articles/PMC12376840/) pooled 35 papers, 41 studies and 112 intervention estimates. Their reported average standardized effect was 0.07 (95% CI 0.02–0.12). These are results for measured consumption outcomes.
 - [Zhang et al. (2024)](https://pubmed.ncbi.nlm.nih.gov/38908405/) reported a 43-percentage-point increase in meal selection at the events studied. The [authors’ corrigendum](https://pubmed.ncbi.nlm.nih.gov/42966671/) corrected a carbon unit error. The absolute projected reduction was about 104.4 kg, with the original 104,387 figure expressed in grams.
 
 Animal liberation advocacy seeks to end the exploitation of other animals. It includes education, public campaigning, institutional change, and support for animals who depend on human care. Evaluating advocacy requires distinguishing attention, knowledge, behaviour, and changes in how institutions treat animals. These measures answer different questions about the effects of a campaign.
@@ -124,35 +123,7 @@ Green, Smith and Mathur published a major meta-analysis in *Appetite*, first rel
 
 ## Research into reducing animal-product consumption
 
-### Papers
-
-**35**
-
-Research papers
-
-### Studies
-
-**41**
-
-Studies
-
-### Intervention estimates
-
-**112**
-
-Interventions
-
-**Approximately 87,000**
-
-Participants
-
-Overall standardized effect on consumption
-
-**0.07**
-
-95% confidence interval: 0.02–0.12
-
-A very small average effect across the interventions studied. [Green et al., meta-analysis of consumption interventions](https://pubmed.ncbi.nlm.nih.gov/40754144/)
+The meta-analysis pooled 35 papers, 41 studies, and 112 intervention estimates involving approximately 87,000 participants. The average standardised effect on consumption was 0.07, with a 95% confidence interval of 0.02–0.12. [Green et al., full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12376840/)
 
 The researchers examined persuasion, choice architecture, psychological interventions and combinations of those strategies.
 

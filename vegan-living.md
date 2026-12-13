@@ -401,23 +401,9 @@ Frozen vegetables, canned beans, dried grains and ordinary seasonings are partic
 
 Rather than memorizing hundreds of recipes, learn how to assemble meals from complementary components.
 
-## Build a plant-based meal
+### Example meal
 
-Energy-rich baseRice
-
-Protein-rich foodBlack beans
-
-VegetablesBroccoli
-
-Flavor profileGarlic and smoked paprika
-
-**Your meal combination**
-
-Rice with black beans, broccoli and garlic and smoked paprika.
-
- New combination Copy
-
-Meal inspiration, not a complete daily nutritional assessment.
+Rice provides an energy-rich base, black beans add protein, and broccoli adds a vegetable. Garlic and smoked paprika can season the dish. This is one meal example. Nutritional adequacy depends on the broader diet.
 
 ## Culinary substitutions
 
@@ -576,7 +562,7 @@ Chitosan can also be produced from crustacean shells or fungal sources.
 
 The fact that researchers or manufacturers have developed chitosan-based fruit coatings does not establish that every commercially sold banana has been treated with animal-derived chitosan.
 
-We should therefore distinguish:
+The evidence can establish different levels of use.
 
 - A commercially available technology.
 - A documented use by a particular producer.

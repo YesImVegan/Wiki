@@ -898,31 +898,7 @@ An ethical commitment and the measured effects of a communication strategy are s
 
 ## The limitations of dietary persuasion research
 
-A particularly important 2026 meta-analysis by Green, Smith and Mathur examined:
-
-### Papers
-
-**35**
-
-Research papers
-
-### Studies
-
-**41**
-
-Studies
-
-### Intervention estimates
-
-**112**
-
-Interventions
-
-## \~87,000
-
-Participants
-
-The pooled standardized effect on consumption of meat and animal products was only **0.07**, indicating a very small overall effect. [Green et al., meta-analysis of consumption interventions](https://pubmed.ncbi.nlm.nih.gov/40754144/)
+Green, Smith, and Mathur’s meta-analysis covered 35 papers, 41 studies, and 112 intervention estimates involving about 87,000 participants. The pooled standardised effect on animal-product consumption was 0.07. The same review is discussed in more detail under [research into reducing animal-product consumption](/animal-liberation-advocacy#research-into-reducing-animal-product-consumption). [Green et al., meta-analysis](https://pubmed.ncbi.nlm.nih.gov/40754144/)
 
 Claims of a reliably effective outreach technique require evidence across populations, settings, and measures of behaviour.
 
