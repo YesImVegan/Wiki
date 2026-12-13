@@ -70,8 +70,6 @@ The following examples are our application of Bandura's framework to speciesism.
 
 ## The eight mechanisms of moral disengagement
 
-## 01
-
 ### Moral justification
 
 Reframing harmful conduct as serving a worthy purpose.
@@ -79,8 +77,6 @@ Reframing harmful conduct as serving a worthy purpose.
 *"Animal experimentation is for the greater good."*
 
 Does a beneficial objective automatically justify the means?
-
-## 02
 
 ### Euphemistic labeling
 
@@ -90,8 +86,6 @@ Using sanitized terminology to reduce the perceived severity of an action.
 
 What actually happens to the individuals?
 
-## 03
-
 ### Advantageous comparison
 
 Comparing an action with something worse to make the original action seem acceptable.
@@ -99,8 +93,6 @@ Comparing an action with something worse to make the original action seem accept
 *"At least the animals on my local farm aren't factory-farmed."*
 
 Does something worse existing make this action ethical?
-
-## 04
 
 ### Displacement of responsibility
 
@@ -110,8 +102,6 @@ Assigning responsibility to another person, authority or institution.
 
 What role does your purchasing decision play?
 
-## 05
-
 ### Diffusion of responsibility
 
 Distributing responsibility across a group until individual responsibility feels insignificant.
@@ -119,8 +109,6 @@ Distributing responsibility across a group until individual responsibility feels
 *"Everyone eats meat. One person makes no difference."*
 
 Does collective participation eliminate individual responsibility?
-
-## 06
 
 ### Distortion of consequences
 
@@ -130,8 +118,6 @@ Ignoring, minimizing or denying the harm caused.
 
 What evidence establishes that the harm is insignificant?
 
-## 07
-
 ### Devaluation of the victim
 
 Withholding recognition of the victim's characteristics or moral significance. Adapted from Bandura's dehumanization mechanism.
@@ -139,8 +125,6 @@ Withholding recognition of the victim's characteristics or moral significance. A
 *"They're just animals."*
 
 Why does their species determine whether exploitation is acceptable?
-
-## 08
 
 ### Attribution of blame
 
@@ -310,41 +294,11 @@ In 2012, Bastian and colleagues published *Don't Mind Meat? The Denial of Mind t
 
 Their experiments investigated whether classifying animals as food influenced perceptions of their minds. [Bastian et al., “Don’t Mind Meat?”](https://doi.org/10.1177/0146167211424291)
 
-## The 2024 replication
+### Registered replication
 
-A registered replication involving 959 participants successfully reproduced the findings from the first two original studies.
+A registered replication involving 959 participants reproduced the findings from the first two original studies. Across the 32 animals compared, perceived mental capacity correlated with perceived edibility (−0.45), feeling bad about eating the animal (0.80), and moral concern (0.83).
 
-## Perceived mental capacities and moral judgments
-
-Correlations across the 32 animals examined in the replication study
-
-Perceived edibility
-
--0.45
-
-Feeling bad about eating the animal
-
-0.80
-
-Moral concern
-
-0.83
-
-−1.00+1.0
-
-### Experimental food categorization
-
-Animal described as food
-
-## 4.66
-
-Animal not described as food
-
-## 4.81
-
-Mean mental-capacity ratings. The experimental difference was statistically significant, with a standardized effect size of d = 0.30.
-
-PMC
+In the experimental comparison, the mean mental-capacity rating was 4.66 when the animal was described as food and 4.81 when it was described otherwise. The difference was statistically significant, with a standardised effect size of 0.30. [Jacobs et al., registered replication of mind denial](https://pmc.ncbi.nlm.nih.gov/articles/PMC12372778/)
 
 The particularly revealing finding is that simply informing participants that an animal would be used for food resulted in lower ratings of that animal's mental capacities.
 
@@ -422,15 +376,7 @@ In 2011, Julia Minson and Benoît Monin published research titled *Do-Gooder Der
 
 Their research investigated how people who consumed meat evaluated vegetarians.
 
-Participants spontaneously associating negative terms with vegetarians in Study 1
-
-## 47%
-
-In the second experiment, participants evaluated vegetarians less positively after being prompted to consider how vegetarians might morally judge their behavior.
-
-Minson & Monin, published online 2011, journal issue 2012.
-
-GSB Preserve
+In Study 1, 47% of participants spontaneously associated negative terms with vegetarians. In Study 2, participants evaluated vegetarians less positively after considering how vegetarians might judge their behaviour. The paper was published online in 2011 and appeared in its journal issue in 2012. [Minson and Monin, “Do-Gooder Derogation”](https://doi.org/10.1177/1948550611415695)
 
 The mechanism is particularly interesting because a person does not necessarily have to be explicitly criticized.
 
@@ -465,9 +411,7 @@ De Groeve and colleagues' 2022 research examined how vegans are perceived.
 
 Across two preregistered studies, participants could simultaneously recognize the moral commitment of ethically motivated vegans and attribute negative traits such as arrogance or excessive commitment to them.
 
-The results varied between the studies and according to whether the individual was described as actively advocating.
-
-PubMed
+The results varied between the studies and according to whether the individual was described as actively advocating. [De Groeve et al., moralistic stereotyping of vegans](https://pubmed.ncbi.nlm.nih.gov/35331788/)
 
 In other words, admiration and derogation can coexist.
 
@@ -813,7 +757,7 @@ Examples of online behavior worth documenting include:
 
 Online trolling is a recognized subject of psychological research.
 
-Buckels and colleagues have investigated associations between enjoyment of trolling, personality characteristics and everyday sadism. Their research suggests that some people find antagonistic online behavior rewarding.
+Buckels and colleagues have investigated associations between enjoyment of trolling, personality characteristics and everyday sadism. Their research suggests that some people find antagonistic online behavior rewarding. [Buckels, Trapnell and Paulhus, “Trolls just want to have fun”](https://doi.org/10.1016/j.paid.2014.01.016)
 
 However, these studies concern trolling generally. They do not establish that anti-vegan trolls as a population have a particular personality disorder, nor that every person posting a laughing emoji is motivated by sadism.
 
@@ -948,9 +892,7 @@ A 2021 study by Weiper and Vonk examined communication styles across two preregi
 
 People who communicated in a more process-oriented and less rigidly self-certain manner were perceived as less arrogant and less morally threatening.
 
-However, the study primarily measured interpersonal perceptions. It did not establish that this communication approach produces lasting vegan commitments.
-
-PubMed
+However, the study primarily measured interpersonal perceptions. It did not establish that this communication approach produces lasting vegan commitments. [Weiper and Vonk, communication and open-mindedness](https://pubmed.ncbi.nlm.nih.gov/34284066/)
 
 An ethical commitment and the measured effects of a communication strategy are separate questions.
 
@@ -980,11 +922,7 @@ Interventions
 
 Participants
 
-The pooled standardized effect on consumption of meat and animal products was only **0.07**, indicating a very small overall effect.
-
-PubMed
-
-This is extremely important.
+The pooled standardized effect on consumption of meat and animal products was only **0.07**, indicating a very small overall effect. [Green et al., meta-analysis of consumption interventions](https://pubmed.ncbi.nlm.nih.gov/40754144/)
 
 Claims of a reliably effective outreach technique require evidence across populations, settings, and measures of behaviour.
 
@@ -1015,11 +953,8 @@ The individual's ethical realization remains their own.
 
 Instead of responding to every comment as though it represents an entirely new argument, identify the type of response being presented.
 
-## argument reference
+### Appeal to nature
 
-Appeal to nature
-
-Common argument
 
 **"Lions eat meat."**
 
@@ -1031,7 +966,6 @@ Natural — one of the Four Ns.
 
 Does an action occurring in nature make that action ethically justified for humans?
 
- Copy response
 
 The objective is to return the conversation to the underlying ethical issue, not psychoanalyze the other participant.
 

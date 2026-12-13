@@ -134,29 +134,18 @@ Requirements can change with growth, illness, injury, metabolic disorders and ot
 
 These are rounded illustrative values. Actual protein content varies with preparation, water content, variety and manufacturer.
 
-### Adult protein reference calculator
+### Adult protein planning example
 
-## Daily protein planning
+At 72.6 kg (160 lb), a target of 0.8 g of protein per kilogram works out to about 58 g per day. The US adult reference allowance and higher illustrative planning targets can be compared by multiplying body weight in kilograms by the target.
 
-Body weight
+| Planning target | Protein per kilogram |
+| --- | --- |
+| General US adult reference allowance | 0.8 g |
+| Higher-intake example | 1.2 g |
+| Athletic planning example | 1.6 g |
+| Higher athletic planning example | 2.0 g |
 
-lbkg
-
-Planning target
-
-0.8 g/kg — general adult RDA
-
-1.2 g/kg — higher-intake example
-
-1.6 g/kg — athletic planning example
-
-2.0 g/kg — higher athletic planning example
-
-Estimated daily protein
-
-## 58 g
-
-Calculated from 72.6 kg body weight. These are educational planning targets, not personalized prescriptions. Medical conditions, age, activity and pregnancy can affect requirements.
+Age, activity, pregnancy, and medical conditions can affect requirements. [NIH Office of Dietary Supplements, nutrient recommendations](https://ods.od.nih.gov/HealthInformation/nutrientrecommendations/)
 
 The important distinction is that muscle growth, tissue maintenance and recovery require appropriate nutrients—not specifically animal flesh.
 
@@ -200,31 +189,11 @@ Fish oil is not the only possible source of these fatty acids.
 | E — Vitamin E                     | Nuts, seeds, vegetable oils                              | Adequate dietary fat supports absorption.                               |
 | K — Vitamin K                     | Leafy greens, natto                                      | K1 and K2 are different forms of vitamin K.                             |
 
-The NIH maintains detailed nutrient recommendations, including recommended dietary allowances, adequate intakes and upper limits.
-
-Nutrient Recommendations and Databases
-
-## Vitamin B12: the non-negotiable nutritional requirement
+The NIH maintains detailed nutrient recommendations, including recommended dietary allowances, adequate intakes and upper limits. [NIH Office of Dietary Supplements, nutrient recommendations](https://ods.od.nih.gov/HealthInformation/nutrientrecommendations/)
 
 ## Vitamin B12
 
-## 2.4 mcg/day
-
-US recommended dietary allowance for most adults. Supplement doses are often higher because absorption varies with dose and frequency.
-
-**The Vegan Society's general adult supplementation options**
-
-## 10 mcg
-
-At least this amount daily
-
-OR
-
-## 2,000 mcg
-
-At least this amount weekly
-
-A carefully planned fortified-food strategy is another option. [NIH Office of Dietary Supplements, vitamin B12](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/)
+The US recommended dietary allowance for most adults is 2.4 micrograms per day. Supplement doses can be higher because absorption varies with dose and frequency. The Vegan Society describes general adult options that include a daily supplement providing at least 10 micrograms, a weekly supplement providing at least 2,000 micrograms, or regularly eating enough fortified food. [NIH Office of Dietary Supplements, vitamin B12](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/) · [The Vegan Society, vitamin B12 guidance](https://www.vegansociety.com/resources/nutrition-and-health/nutrients/vitamin-b12/what-every-vegan-should-know-about-vitamin-b12)
 
 B12 is produced by certain microorganisms. Animals are not its original biological source.
 
@@ -320,9 +289,7 @@ The following are selected US dietary reference values for generally healthy adu
 
 Some values are adequate intakes rather than RDAs. Iron and zinc absorption can differ in plant-based dietary patterns, and these reference figures are not necessarily sufficient for every individual's circumstances.
 
-Source: US National Academies Dietary Reference Intakes, accessible through the NIH nutrient recommendation database.
-
-Nutrient Recommendations and Databases
+Source: US National Academies Dietary Reference Intakes, accessible through the NIH nutrient recommendation database. [NIH Office of Dietary Supplements, nutrient recommendations](https://ods.od.nih.gov/HealthInformation/nutrientrecommendations/)
 
 ## Choline, carbohydrates, fiber and water
 

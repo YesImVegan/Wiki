@@ -142,19 +142,17 @@ Studies
 
 Interventions
 
-## \~87,000
+**Approximately 87,000**
 
 Participants
 
 Overall standardized effect on consumption
 
-## 0.07
+**0.07**
 
 95% confidence interval: 0.02–0.12
 
-A very small average effect across the interventions studied.
-
-PubMed
+A very small average effect across the interventions studied. [Green et al., meta-analysis of consumption interventions](https://pubmed.ncbi.nlm.nih.gov/40754144/)
 
 The researchers examined persuasion, choice architecture, psychological interventions and combinations of those strategies.
 
@@ -180,7 +178,9 @@ Fourth, our movement needs better evidence about long-term changes across all fo
 | Dynamic social norms      | Some experiments found increased interest in plant-based choices.         | Results are not consistently reproduced across every context.       |
 | Plant-based defaults      | Randomized field trials show meaningful effects on meal selection.        | Changing a default does not necessarily change an ethical belief.   |
 | Disruptive protest        | Can increase issue awareness and alter perceptions of movement factions.  | Effects on broader support can be mixed.                            |
-| Social media advocacy     | Moral and emotional language can increase information diffusion.          | Engagement is not evidence of ethical agreement.                    | [Green et al., meta-analysis of consumption interventions](https://pubmed.ncbi.nlm.nih.gov/40754144/)
+| Social media advocacy     | Moral and emotional language can increase information diffusion.          | Engagement is not evidence of ethical agreement.                    |
+
+[Green et al., meta-analysis of consumption interventions](https://pubmed.ncbi.nlm.nih.gov/40754144/)
 
 The important conclusion is not that advocacy is ineffective.
 
@@ -245,7 +245,7 @@ That does not mean activists must describe their remaining participation as ethi
 
 Likewise, a law ending one specific form of exploitation can be a meaningful abolitionist development even when other industries remain intact.
 
-We should distinguish incremental abolition—the actual termination of particular exploitative practices—from permanent regulation of those practices.
+Incremental abolition ends particular exploitative practices. Permanent regulation governs their continuation.
 
 This avoids the mistaken assumption that every gradual institutional change is necessarily incompatible with abolitionist objectives.
 
@@ -526,7 +526,9 @@ Several studies provide useful context:
 | Brady et al. (2017)  | Moral-emotional language was associated with greater information diffusion in political discussions.                    |
 | Rathje et al. (2021) | Language concerning opposing political groups was a particularly strong predictor of sharing and engagement.            |
 | Brady et al. (2021)  | Positive social feedback can reinforce future expressions of moral outrage.                                             |
-| Rathje et al. (2025) | A large preregistered replication supported the association between moral-emotional language and information diffusion. | [Rathje et al., replication and meta-analysis of moral contagion](https://academic.oup.com/pnasnexus/article/4/11/pgaf327/8285703)
+| Rathje et al. (2025) | A large preregistered replication supported the association between moral-emotional language and information diffusion. |
+
+[Rathje et al., replication and meta-analysis of moral contagion](https://academic.oup.com/pnasnexus/article/4/11/pgaf327/8285703)
 
 Most of these studies concern political and moral discussions. Applying the findings to vegan advocacy requires testing how those audiences respond.
 
@@ -910,7 +912,7 @@ A useful advocacy measurement system should include more than social media engag
 | Corrections             | Identified errors successfully corrected                        |
 | Advocate sustainability | Workload, retention and ability to continue contributing        |
 
-We should avoid claiming precise numbers of animals saved by individual graphics or social media interactions without a defensible causal model.
+Estimating animals spared by a graphic or social media interaction requires evidence connecting it to changes in conduct.
 
 ## Activist sustainability
 
