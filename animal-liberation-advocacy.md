@@ -16,6 +16,7 @@ citations_status: partially-verified
 - [Moral consideration across species](/animal-ethics#conflicts-of-interest-between-animals)
 - [Animal welfare reform](/animal-ethics#animal-welfare-reform)
 - [Animal sanctuaries](/animal-sanctuaries)
+- [Artificial intelligence in vegan education](/artificial-intelligence#use-in-vegan-education)
 
 ## Research sources
 

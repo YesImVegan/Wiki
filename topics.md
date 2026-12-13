@@ -17,6 +17,7 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Animal welfare labelling](/animal-welfare-labelling)
 - [Animal-derived ingredients](/animal-derived-ingredients)
 - [Arguments against veganism](/arguments-against-veganism)
+- [Artificial intelligence](/artificial-intelligence)
 - [Beyond Meat](/beyond-meat)
 - [Cat](/cat)
 - [Child labour in supply chains](/child-labour-in-supply-chains)

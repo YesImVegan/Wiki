@@ -817,7 +817,7 @@ But possible animal involvement should not be confused with verified animal invo
 | Indirect environmental harm                  | Evaluate actual impacts and mitigation options.                       |
 | Newly available non-exploitative alternative | Reassess existing purchasing decisions.                               |
 
-This framework applies to computers, smartphones, transportation, artificial intelligence, electronics and other technologies.
+This framework applies to computers, smartphones, transportation, artificial intelligence, electronics and other technologies. See [artificial intelligence](/artificial-intelligence) for resource use and applications in vegan education.
 
 Veganism does not require rejecting technology categorically.
 
