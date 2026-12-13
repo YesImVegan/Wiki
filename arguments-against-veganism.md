@@ -495,6 +495,12 @@ It would not.
 
 Land no longer required for animal agriculture could potentially support habitat restoration, ecological recovery, conservation and other land uses.
 
+### Claims about who helps animals
+
+Claims that vegans contribute little to animal charities or do not participate in conservation can be tested against donor surveys and documented projects. Total giving, individual giving, and practical work answer different questions. The ethical question of whether animals may be exploited remains even when a practice raises funds for conservation. See [donations, volunteering, and wildlife conservation](/animal-liberation-advocacy#donations-volunteering-and-wildlife-conservation).
+
+Claims that dairy is separate from slaughter overlook the sale of cows and calves into the beef and veal industries. Using cows’ reproductive capacities for commercial milk production is itself incompatible with veganism. See [slaughter and beef production](/dairy-farming#slaughter-and-beef-production).
+
 ## **11. Environmental impacts across actual dietary groups**
 
 Scarborough and colleagues' 2023 study in *Nature Food* examined dietary data from 55,504 people in the United Kingdom and linked those data with environmental assessments of food production.
