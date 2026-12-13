@@ -279,7 +279,7 @@ So the more defensible argument is:
 
 Government support structures influence agricultural production, including animal agriculture, through risk protection, crop support, insurance, research and other policy mechanisms.
 
-We should not pretend every farm receives the same subsidy or that every crop subsidy is exclusively intended to support animal agriculture.
+Payments vary by farm and programme. Crop support can benefit several markets, including crops used for feed.
 
 ### Externalized costs
 
@@ -557,7 +557,7 @@ One of the most important principles here is:
 
 **Research can be scientifically valid in a narrow sense while its institutional presentation or policy application serves a commercial interest.**
 
-We should evaluate the actual methodology, data, disclosures and claims rather than dismissing research solely because of its funding source.
+Funding disclosures help readers evaluate conflicts of interest alongside the methodology, data, and claims.
 
 ## Religion: institutions, dietary laws and moral authority
 
@@ -621,7 +621,7 @@ A practice can be permitted within a religious legal system without that permiss
 
 Likewise, religious traditions can provide powerful arguments for compassion and non-harming.
 
-We should investigate both.
+Both formal doctrine and institutional practice are relevant to the treatment of animals.
 
 ## Government procurement: institutional demand becomes ordinary consumption
 
@@ -686,13 +686,11 @@ The same investigation should be applied to:
 - Correctional institutions.
 - Publicly funded events.
 
-We should distinguish actual legal requirements from procurement habits and organizational preferences.
+Procurement can reflect legal requirements, routine purchasing decisions, or organisational preferences.
 
 A purchasing policy can normalize animal-derived food without explicitly requiring it.
 
 ## Institutional speciesist language dictionary
-
-This is the practical terminology expansion for Volume IV.
 
 NEW ENTRIES · ORGANIZATIONAL, LEGAL, ECONOMIC AND GOVERNMENT LANGUAGE
 
@@ -729,7 +727,7 @@ NEW ENTRIES · ORGANIZATIONAL, LEGAL, ECONOMIC AND GOVERNMENT LANGUAGE
 
 ## The architecture: how speciesism reproduces itself
 
-Here is the complete conceptual model emerging from our four research volumes.
+One model traces how categories, language, rules, and material incentives can reinforce one another.
 
 ## The institutional reproduction cycle
 

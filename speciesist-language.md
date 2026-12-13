@@ -702,7 +702,7 @@ Two deserve particular attention:
 - **Catty:** Used to describe spiteful or malicious behavior, frequently directed at women.
 - **Catfight:** A term that can trivialize conflict between women by framing their behavior as petty, animalistic entertainment.
 
-There is an interesting intersection here with gendered language, which brings us to the next section.
+Animal insults can also reinforce gender stereotypes.
 
 #### Rats, mice and rodents
 
@@ -892,11 +892,11 @@ The figurative sense attaches a gendered stereotype to a term for a female anima
 | Catty      | Cat                | Spiteful or malicious woman                         |
 | Catfight   | Cat                | Trivialized conflict between women                  |
 
-An important academic source here is Piers Beirne's *Animals, Women and Terms of Abuse*, which investigates the historical intersection of sexism and speciesism in terms including bitch, bunny, cow, fox and pussy. [Beirne, Animals, Women and Terms of Abuse](https://digitalcommons.usm.maine.edu/criminology/10/)
+Piers Beirne's *Animals, Women and Terms of Abuse* investigates the historical intersection of sexism and speciesism in terms including bitch, bunny, cow, fox and pussy. [Beirne, Animals, Women and Terms of Abuse](https://digitalcommons.usm.maine.edu/criminology/10/)
 
-**The larger observation:** Animal terminology is frequently used to judge women through standards involving obedience, sexual availability, attractiveness, body size and socially approved behavior. The equivalent male terminology often carries different connotations.
+Animal terminology is frequently used to judge women through standards involving obedience, sexual availability, attractiveness, body size and socially approved behavior. The equivalent male terminology often carries different connotations.
 
-This is not an argument that every animal-related nickname is misogynistic or speciesist. It is an argument that the history and structure of these expressions deserve examination.
+A nickname’s history, structure, and use determine whether it carries a derogatory association.
 
 ### The animal insult paradox
 

@@ -457,7 +457,7 @@ Reducing immediate suffering can benefit an animal while the institution causing
 
 ## Abolitionism, reductionism and welfarism
 
-These terms need permanent dictionary entries.
+These approaches differ in their goals and in what they consider progress.
 
 | Position              | Primary objective                                    | Example                                                                |
 | --------------------- | ---------------------------------------------------- | ---------------------------------------------------------------------- |
@@ -488,7 +488,7 @@ Oscar Horta's 2014 paper, *The Scope of the Argument from Species Overlap*, prov
 
 The argument challenges attempts to justify excluding other animals from moral consideration through characteristics that are not possessed equally by every human.
 
-Consider the following proposed criteria.
+Accounts of moral status have appealed to several criteria.
 
 | Proposed criterion           | Philosophical problem                                                |
 | ---------------------------- | -------------------------------------------------------------------- |
@@ -1084,7 +1084,7 @@ It is that a defense of animal exploitation requires actual moral reasoning rath
 
 ## The philosophical fallacies dictionary
 
-See Volume V for related concepts in psychology.
+See [Psychology of speciesism](/psychology-of-speciesism) for the related psychological mechanisms.
 
 | Term                         | Definition                                                                                                  |
 | ---------------------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -1140,9 +1140,7 @@ See Volume V for related concepts in psychology.
 | Virtue ethics                | Ethical approaches emphasizing character and moral virtues.                                                 |
 | Welfarism                    | In animal advocacy, an approach emphasizing improvements to animals' treatment and welfare.                 |
 
-## The ethical framework
-
-## The twelve principles of animal liberation
+## Principles of animal liberation
 
 ### Non-exploitation
 

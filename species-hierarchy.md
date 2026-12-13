@@ -533,7 +533,7 @@ It found that mosquitoes visit flowers and that pollination has been confirmed i
 
 **The correct argument:** An animal's potential to transmit disease does not establish that every individual of that species is disposable. Public-health interventions should be evaluated on their actual effectiveness, necessity and consequences.
 
-We should also distinguish targeted disease prevention from indiscriminate extermination.
+Targeted disease prevention and indiscriminate extermination have different aims and consequences.
 
 ### Bees and wasps
 
@@ -584,7 +584,7 @@ Expressions:
 
 The cultural treatment of these animals is often almost entirely negative.
 
-We should acknowledge legitimate public-health concerns without equating disgust with moral worth.
+Public-health concerns can justify examining specific risks. Disgust gives no measure of moral worth.
 
 A fly entering a home, a cockroach living in a building and an animal causing contamination are different practical situations. They should not automatically produce the same ethical conclusion or intervention.
 
@@ -654,7 +654,7 @@ The important linguistic issue is that animals who appear unfamiliar to humans c
 
 9
 
-We must not make sentience a prerequisite for veganism.
+The vegan principle of non-exploitation applies while evidence about subjective experience remains incomplete.
 
 Mussels, oysters, clams and scallops are bivalve molluscs.
 
@@ -754,7 +754,7 @@ But the following are not interchangeable:
 | Moral consideration | Whether an individual's interests deserve consideration |
 | Veganism            | Opposition to exploiting other animals                  |
 
-We should not pretend every species has identical cognitive abilities or identical experiences.
+Cognitive abilities and experiences may differ by species.
 
 But we should also reject the assumption that individuals must impress humans with their cognitive abilities before their exploitation becomes objectionable.
 
@@ -817,7 +817,7 @@ It deserves further research into:
 - Social conformity.
 - Food labeling.
 
-We shouldn't assume every child starts with precisely the same moral position. But we have substantial evidence that animal categories and moral judgments develop over time.
+Children can begin with different moral judgments. The research describes how their categories and judgments develop over time.
 
 ## The language that maintains the hierarchy
 
@@ -844,7 +844,7 @@ Some categories are legitimate technical descriptions. The issue is when a class
 
 ## A particularly important distinction: ecological terminology
 
-We should not automatically classify every scientific ecological term as speciesist.
+Scientific terms can have precise ecological meanings. Their implications depend on how they are used.
 
 For example:
 
@@ -882,7 +882,7 @@ The study also found that companion animals received greater moral concern than 
 
 This matters because we cannot explain speciesism solely by looking at the animals.
 
-We must also examine the person evaluating them and the social environment in which that evaluation occurs.
+The evaluator and their social environment also influence the judgment.
 
 ### The practical implication
 
@@ -904,7 +904,7 @@ The rat is the same.
 
 The moral judgment differs.
 
-This is why speciesism education must address the categories people use, not merely provide facts about individual species.
+Speciesism education can examine how people learn these categories and how the categories guide treatment.
 
 ## Social roles assigned to animals
 
