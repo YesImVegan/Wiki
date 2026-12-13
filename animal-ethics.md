@@ -26,96 +26,92 @@ Animal welfare, animal rights, and abolitionism offer different accounts of how 
 - [Animal sanctuaries](/animal-sanctuaries)
 - [Speciesism in vegan communities](/animal-liberation-advocacy#speciesism-in-vegan-communities)
 
-## **1. The historical foundation of veganism and animal liberation**
+## The historical foundation of veganism and animal liberation
 
 Veganism did not originate as an environmental initiative, a health movement or a contemporary dietary trend.
 
 Although people had abstained from animal-derived foods long before the term veganism existed, the organized vegan movement developed a distinct ethical identity during the twentieth century.
 
-## **A historical timeline**
+### A historical timeline
 
-### **1789**
+### 1789
 
 **Jeremy Bentham**\
 Challenges the exclusion of animals from moral consideration by emphasizing their capacity to suffer rather than their ability to reason or speak.
 
-### **1892**
+### 1892
 
 **Henry Stephens Salt**\
 Publishes Animals' Rights: Considered in Relation to Social Progress, arguing for the moral rights of other animals.
 
-### **1944**
+### 1944
 
 **The Vegan Society**\
 Established in Britain. Donald Watson and other founding members distinguish their movement from conventional vegetarianism.
 
-### **1949**
+### 1949
 
 **Leslie J. Cross**\
 Identifies the need for a formal ethical definition of veganism centered on emancipation from exploitation.
 
-### **1951**
+### 1951
 
 **Veganism Defined**\
 Cross explains veganism as a principle opposing exploitation rather than merely a dietary practice.
 
-### **1970**
+### 1970
 
 **Richard D. Ryder**\
 Introduces the term speciesism to challenge discrimination based on species membership.
 
-### **1975**
+### 1975
 
 **Peter Singer**\
 Publishes Animal Liberation, bringing utilitarian animal ethics and speciesism to wider public attention.
 
-### **1983**
+### 1983
 
 **Tom Regan**\
 Publishes The Case for Animal Rights, developing a rights-based alternative to utilitarian animal ethics.
 
-### **1990**
+### 1990
 
 **Carol J. Adams**\
 Publishes The Sexual Politics of Meat, examining objectification, language and the cultural politics of animal consumption.
 
-### **1995**
+### 1995
 
 **Gary L. Francione**\
 Publishes Animals, Property, and the Law, challenging the legal property status of animals.
 
-### **2001**
+### 2001
 
 **Joan Dunayer**\
 Publishes Animal Equality: Language and Liberation, directly examining speciesist language.
 
-### **2004**
+### 2004
 
 **Speciesism**\
 Dunayer challenges species hierarchies within and outside animal advocacy.
 
-### **2011**
+### 2011
 
 **Sue Donaldson and Will Kymlicka**\
 Publish Zoopolis, developing a political theory of human relationships with other animals.
 
-### **2018**
+### 2018
 
 **Christine Korsgaard**\
 Publishes Fellow Creatures, developing a Kantian account of our obligations to other animals.
 
-### **2023**
+### 2023
 
 **Martha Nussbaum**\
 Publishes Justice for Animals, applying the capabilities approach to animal justice.
 
-This is a selected intellectual history, not an exhaustive account of animal ethics across every civilization or philosophical tradition.
+This is a selected intellectual history, not an exhaustive account of animal ethics across every civilization or philosophical tradition. [The Vegan Society, history](https://www.vegansociety.com/about-us/history)
 
-
-The Vegan Society+5
-
-
-## **2. Leslie J. Cross: veganism as a principle, not a diet**
+## Leslie J. Cross and the definition of veganism
 
 THE PRINCIPLE OF NON-EXPLOITATION
 
@@ -125,11 +121,7 @@ The original constitutional wording reported by Cross was:
 
 > The word veganism shall mean the doctrine that man should live without exploiting animals.
 
-— Leslie J. Cross, 1951.
-
-
-International Vegetarian Union+1
-
+— Leslie J. Cross, 1951. [Leslie J. Cross, “Veganism Defined” (1951)](https://gentleworld.org/veganism-defined-written-by-leslie-cross-1951/)
 
 In modern language, Cross’s principle reads:
 
@@ -137,7 +129,7 @@ In modern language, Cross’s principle reads:
 
 There is an important historical clarification here: our modernized wording is a faithful paraphrase, but it is not a verbatim transcription of Cross's 1951 text. For academic publication, we should identify it as adapted from Cross.
 
-## **A. Principle versus practice**
+## Principle versus practice
 
 | Ethical principle                                  | Practical consequence                                              |
 | -------------------------------------------------- | ------------------------------------------------------------------ |
@@ -153,11 +145,7 @@ Cross regarded these different practices as consequences of the same principle.
 
 The dietary component was important, but it was not the entirety of veganism.
 
-His 1955 essay *The Vegan Story* also discusses the importance of inward conviction and developing alternatives to animal-derived products.
-
-
-Understand Veganism+1
-
+His 1955 essay *The Vegan Story* also discusses the importance of inward conviction and developing alternatives to animal-derived products. [Leslie J. Cross, “The Vegan Story” (1955)](https://veganism.help/learn/writings/the-vegan-story)
 
 This distinction has significant implications:
 
@@ -167,19 +155,15 @@ Conversely, veganism's ethical scope does not end when someone finishes eating.
 
 **A diet determines what you consume. Veganism concerns your relationship with other animals.**
 
-## **3. Richard Ryder: naming speciesism**
+## Richard Ryder: naming speciesism
 
 Richard Ryder introduced the term *speciesism* in 1970.
 
 Its purpose was to identify a form of prejudice that had largely escaped explicit moral scrutiny: favoring individuals based on species membership without sufficient moral justification.
 
-The term later became widely associated with Peter Singer's work.
+The term later became widely associated with Peter Singer's work. [Richard D. Ryder’s account and original leaflet](https://www.manifestoantispecista.org/web/wp-content/uploads/2013/02/Speciesism-Again-the-original-leaflet-Richard-Ryder.pdf)
 
-
-manifestoantispecista.org+1
-
-
-## **Speciesism versus species difference**
+## Speciesism versus species difference
 
 These must not be confused.
 
@@ -199,13 +183,13 @@ A fish does not need the right to vote in a human election. But their inability 
 
 **Equal moral consideration does not mean identical treatment.**
 
-## **4. The major philosophical schools of animal ethics**
+## The major philosophical schools of animal ethics
 
 One of the most important things to understand is that animal advocacy is not philosophically unified.
 
 Different thinkers disagree about why animals deserve moral consideration, which animals qualify, whether rights can be overridden, and whether exploitation should be regulated or abolished.
 
-## **A. Peter Singer — Utilitarian animal liberation**
+### Peter Singer — Utilitarian animal liberation
 
 **Foundational work:** Animal Liberation (1975).
 
@@ -217,17 +201,13 @@ An animal's suffering matters because the animal experiences that suffering, not
 
 However, Singer's utilitarian framework does not establish an absolute prohibition against using animals. Under certain circumstances, an action that harms one individual could theoretically be justified by its overall consequences.
 
-Singer also distinguishes the interest in avoiding suffering from the interest in continued existence, allowing certain cognitive characteristics to influence how death is evaluated.
-
-
-PETER SINGER+1
-
+Singer also distinguishes the interest in avoiding suffering from the interest in continued existence, allowing certain cognitive characteristics to influence how death is evaluated. [Peter Singer’s account of his philosophy](https://www.petersinger.info/about)
 
 **The central criticism from an abolitionist perspective:** An individual's interests can potentially be overridden by benefits to others.
 
 The question becomes whether the exploitation produces acceptable consequences rather than whether humans have the right to exploit the individual at all.
 
-## **B. Tom Regan — Animal rights**
+### Tom Regan — Animal rights
 
 **Foundational work:** The Case for Animal Rights (1983).
 
@@ -239,11 +219,7 @@ Relevant characteristics include perception, memory, desires, emotional experien
 
 Such individuals possess inherent value and should not be treated merely as resources.
 
-Unlike utilitarianism, Regan's framework does not permit individual rights to be routinely overridden simply because doing so would benefit a larger number of individuals.
-
-
-University of California Press+1
-
+Unlike utilitarianism, Regan's framework does not permit individual rights to be routinely overridden simply because doing so would benefit a larger number of individuals. [Regan, The Case for Animal Rights](https://www.ucpress.edu/book/9780520243866/the-case-for-animal-rights)
 
 **The central criticism:** The subject-of-a-life criterion raises questions about animals whose psychological capacities differ considerably from those of mammals.
 
@@ -251,7 +227,7 @@ Where do insects, bivalves and other less-studied animals fit?
 
 Regan's theory is therefore more protective against certain forms of exploitation than straightforward utilitarianism, but its inclusion criteria remain a subject of philosophical debate.
 
-## **C. Gary Francione — Abolitionist animal rights**
+### Gary Francione — Abolitionist animal rights
 
 **Foundational works:** *Animals, Property, and the Law* (1995), *Rain Without Thunder* (1996) and *Animals as Persons* (2008).
 
@@ -266,10 +242,7 @@ The six principles of his abolitionist framework include:
 - Recognizing veganism as a moral baseline.
 - Using sentience rather than higher cognitive abilities as the criterion for inclusion.
 - Rejecting discrimination.
-- Promoting nonviolent vegan education.
-
-
-Animal Rights The Abolitionist Approach+1
+- Promoting nonviolent vegan education. [Francione, Animals as Persons](https://cup.columbia.edu/book/animals-as-persons/9780231139502/)
 
 Francione's property argument is particularly important.
 
@@ -279,7 +252,7 @@ His position is that welfare regulations cannot resolve this fundamental conflic
 
 Francione uses sentience as his criterion for moral consideration. Applying the principle of non-exploitation to other animals also covers cases where their sentience remains uncertain.
 
-## **D. Joan Dunayer — Species equality and linguistic liberation**
+### Joan Dunayer — Species equality and linguistic liberation
 
 **Foundational works:** Animal Equality: Language and Liberation (2001) and Speciesism (2004).
 
@@ -295,16 +268,13 @@ Her framework distinguishes three general positions:
 | ---------------- | --------------------------------------------------------------------------------------------------- |
 | Old speciesism   | Rights are reserved for humans.                                                                     |
 | New speciesism   | Some other animals receive rights, often according to cognitive capacities or similarity to humans. |
-| Species equality | Rejects species-based discrimination in moral consideration.                                        |
-
-
-books.google.com+1
+| Species equality | Rejects species-based discrimination in moral consideration.                                        | [Dunayer, Animal Equality](https://books.google.com/books/about/Animal_Equality.html?id=v_DtAAAAMAAJ)
 
 This is especially relevant to our earlier investigation of the exclusion of insects, molluscs and other unfamiliar animals.
 
 Dunayer's work should be considered foundational reading for Volumes I–III.
 
-## **E. Carol J. Adams — The absent referent**
+### Carol J. Adams — The absent referent
 
 **Foundational work:** The Sexual Politics of Meat (1990).
 
@@ -328,13 +298,9 @@ Pork, beef, bacon, leather, meat.
 
 The commodity remains visible while the individual disappears from consideration.
 
-Adams's theory provides a philosophical and cultural counterpart to the experimental psychological research on meat dissociation examined in Volume V.
+Adams's theory provides a philosophical and cultural counterpart to the experimental research on [meat dissociation](/psychology-of-speciesism). [Adams, “The Absent Referent”](https://caroljadams.com/the-absent-referent)
 
-
-Carol J. Adams+1
-
-
-## **F. Christine Korsgaard — Kantian animal ethics**
+### Christine Korsgaard — Kantian animal ethics
 
 **Foundational work:** Fellow Creatures: Our Obligations to the Other Animals (2018).
 
@@ -344,15 +310,11 @@ Animals have lives in which things can be good or bad for them.
 
 Their interests do not exist merely because humans decide to value them.
 
-Her work challenges the traditional restriction of being an end in oneself to rational human beings.
-
-
-academic.oup.com+1
-
+Her work challenges the traditional restriction of being an end in oneself to rational human beings. [Korsgaard, Fellow Creatures](https://academic.oup.com/book/4616)
 
 The important implication is that other animals have their own good, independent of the purposes humans impose upon them.
 
-## **G. Martha Nussbaum — The capabilities approach**
+### Martha Nussbaum — The capabilities approach
 
 **Foundational work:** Justice for Animals: Our Collective Responsibility (2023).
 
@@ -368,10 +330,7 @@ Her framework examines opportunities involving:
 - Social relationships.
 - Play.
 - Movement.
-- Control over one's environment.
-
-
-University of Chicago Law School+1
+- Control over one's environment. [Nussbaum on Justice for Animals](https://www.law.uchicago.edu/news/justice-animals-practical-progress-through-philosophical-theory)
 
 This is particularly useful because it moves beyond the simplistic question of whether an animal experiences physical pain.
 
@@ -379,7 +338,7 @@ An animal can be physically healthy while being deprived of movement, social rel
 
 **The absence of suffering is not necessarily the presence of freedom.**
 
-## **H. Sue Donaldson and Will Kymlicka — Animal citizenship**
+### Sue Donaldson and Will Kymlicka — Animal citizenship
 
 **Foundational work:** Zoopolis: A Political Theory of Animal Rights (2011).
 
@@ -397,13 +356,9 @@ The last category is particularly interesting.
 
 It includes animals such as raccoons, pigeons and other individuals who coexist with human communities without being domesticated or deliberately invited into those environments.
 
-Rather than treating them automatically as intruders, the framework asks what rights and responsibilities arise from shared space.
+Rather than treating them automatically as intruders, the framework asks what rights and responsibilities arise from shared space. [Donaldson and Kymlicka, Zoopolis](https://willkymlicka.ca/publications/books/zoopolis)
 
-
-Will Kymlicka+1
-
-
-## **5. Comparing the philosophical frameworks**
+### Comparing the philosophical frameworks
 
 | Thinker                | Ethical foundation              | Central emphasis                            |
 | ---------------------- | ------------------------------- | ------------------------------------------- |
@@ -430,14 +385,13 @@ One can agree with Nussbaum that animals should flourish while maintaining that 
 
 These disagreements distinguish philosophical approaches within animal advocacy.
 
-## **6. Animal welfare versus animal liberation**
-
+## Animal welfare versus animal liberation
 
 ## Animal welfare reform
 
 Welfare reforms can reduce suffering or improve conditions for individuals. To assess their effects, distinguish changes in treatment, regulation of animal use, reductions in demand, the end of a specific practice, and the abolition of an institution. Improvements in treatment can coexist with ownership, confinement, breeding, commodification, and killing.
 
-## **Animal welfare**
+## Animal welfare
 
 How should animals be treated while humans use them?
 
@@ -453,7 +407,7 @@ Regulation of slaughter.
 
 Standards for experimentation.
 
-## **Animal liberation**
+## Animal liberation
 
 Why are humans entitled to use animals at all?
 
@@ -484,18 +438,15 @@ The distinction can be illustrated across industries.
 | Fur industry       | Improved housing              | End breeding and killing animals for fur                 |
 | Fishing            | Reduced capture injuries      | End the exploitation of aquatic animals                  |
 
-## **The actual philosophical debate**
+## The actual philosophical debate
 
 In their 2010 book *The Animal Rights Debate: Abolition or Regulation?*, Francione and Robert Garner directly examine disagreement over welfare reform.
 
 Francione argues that welfare reforms can reinforce the legitimacy of exploitation.
 
-Garner argues that welfare reforms may provide meaningful protection and strategically contribute to animal-rights objectives.
+Garner argues that welfare reforms may provide meaningful protection and strategically contribute to animal-rights objectives. [Francione and Garner, The Animal Rights Debate](https://cup.columbia.edu/book/the-animal-rights-debate/9780231149549/)
 
-
-Columbia University Press+1
-
-We need to separate two claims:
+The two claims differ in scope.
 
 1. Welfare reform does not itself abolish exploitation.
 2. Welfare reform necessarily delays or prevents abolition.
@@ -504,7 +455,7 @@ The first follows from the definitions. The second is a contested empirical and 
 
 Reducing immediate suffering can benefit an animal while the institution causing that suffering continues to exploit animals.
 
-## **7. Abolitionism, reductionism and welfarism**
+## Abolitionism, reductionism and welfarism
 
 These terms need permanent dictionary entries.
 
@@ -529,15 +480,11 @@ Similarly, someone who stops exploiting animals for food but continues exploitin
 
 **Reducing participation in exploitation and rejecting exploitation as a principle are different things.**
 
-## **8. The argument from species overlap**
+## The argument from species overlap
 
 Historically, this has also been called the *argument from marginal cases*. The terminology *species overlap* avoids characterizing humans with particular disabilities as marginal individuals.
 
-Oscar Horta's 2014 paper, *The Scope of the Argument from Species Overlap*, provides a dedicated philosophical analysis.
-
-
-onlinelibrary.wiley.com+1
-
+Oscar Horta's 2014 paper, *The Scope of the Argument from Species Overlap*, provides a dedicated philosophical analysis. [Horta, “The Scope of the Argument from Species Overlap”](https://doi.org/10.1111/japp.12051)
 
 The argument challenges attempts to justify excluding other animals from moral consideration through characteristics that are not possessed equally by every human.
 
@@ -566,8 +513,7 @@ This does not argue that vulnerable humans deserve fewer rights.
 
 It challenges the assumption that intelligence or ability must determine whether an individual may be exploited.
 
-## **The character-creation thought experiment**
-
+## The character-creation thought experiment
 
 Imagine that before entering existence, you cannot choose:
 
@@ -591,7 +537,7 @@ The essential message is:
 
 **The species you were born into was not an achievement, a choice or a moral qualification.**
 
-## **9. Moral agents versus moral patients**
+## Moral agents versus moral patients
 
 This distinction addresses many recurring anti-vegan arguments.
 
@@ -599,19 +545,15 @@ A moral agent is someone capable of bearing moral responsibilities, at least to 
 
 A moral patient is someone whose interests can generate responsibilities for others.
 
-An individual does not necessarily need to be a moral agent to qualify as a moral patient.
+An individual does not necessarily need to be a moral agent to qualify as a moral patient. [Stanford Encyclopedia of Philosophy, “The Grounds of Moral Status”](https://plato.stanford.edu/entries/grounds-moral-status/)
 
-
-academic.oup.com+1
-
-
-## **Moral agent**
+## Moral agent
 
 Someone who can bear ethical responsibilities.
 
 Can evaluate actions, consequences and obligations to varying degrees.
 
-## **Moral patient**
+## Moral patient
 
 Someone to whom ethical responsibilities may be owed.
 
@@ -634,11 +576,11 @@ The ability to bear ethical responsibility does not establish permission to expl
 
 If anything, greater capacity for ethical reasoning can create greater responsibilities.
 
-## **10. Sentience versus animality**
+## Sentience versus animality
 
 The scope of non-exploitation and the role of sentience are separate questions.
 
-## **Sentience-based ethics**
+## Sentience-based ethics
 
 Sentience refers to the capacity for subjective experience.
 
@@ -646,7 +588,7 @@ Under a sentience-based framework, an individual's capacity to experience positi
 
 This approach is associated with thinkers including Singer and Francione, although their ethical theories differ substantially.
 
-## **Animality-based non-exploitation**
+## Animality-based non-exploitation
 
 Veganism is the principle that humans should live without exploiting other animals. Applying that principle does not require proof of sentience for each species.
 
@@ -661,15 +603,11 @@ That means animals do not need to pass a human-administered test of their cognit
 | Are bivalves automatically excluded?             | Philosophically contested               | No                                                   |
 | Is scientific research important?                | Yes                                     | Yes, especially for understanding harm and needs     |
 
-### **What the science actually says**
+### What the science actually says
 
 The 2024 New York Declaration on Animal Consciousness identifies strong scientific support for conscious experience in other mammals and birds, and a realistic possibility of conscious experience throughout vertebrates and in numerous invertebrate groups.
 
-The latter include insects, decapod crustaceans and cephalopod molluscs.
-
-
-sites.google.com+1
-
+The latter include insects, decapod crustaceans and cephalopod molluscs. [New York Declaration on Animal Consciousness](https://sites.google.com/nyu.edu/nydeclaration/declaration)
 
 It does not establish that every animal species is conscious.
 
@@ -681,9 +619,9 @@ Therefore, we should distinguish three propositions:
 
 The first is biological. The second is empirical. The third is ethical.
 
-Our philosophical decision need not depend entirely on the second proposition.
+The ethical judgment can draw on considerations beyond the second proposition.
 
-## **The strongest philosophical objection**
+## The strongest philosophical objection
 
 If animality is sufficient for protection, why should membership in Animalia matter rather than membership in another biological kingdom?
 
@@ -707,7 +645,7 @@ Moral agency is the capacity to understand and act on moral responsibilities. Mo
 
 The principle of equal consideration gives comparable interests comparable weight across species. Different needs, capacities, environments, and relationships of dependency can justify different care, duties, or rights. Philosophers disagree about which interests and beings a theory covers.
 
-## **11. Equal consideration versus identical treatment**
+## Equal consideration versus identical treatment
 
 Species equality does not mean that every individual should receive exactly the same treatment.
 
@@ -727,7 +665,7 @@ The governing principle is that differences in treatment require morally relevan
 
 **Equality does not require biological sameness.**
 
-## **12. Intrinsic value versus instrumental value**
+## Intrinsic value versus instrumental value
 
 Instrumental value describes something's usefulness in achieving another objective.
 
@@ -763,7 +701,7 @@ But they do not necessarily challenge the assumption that human utility determin
 
 **An animal does not need to earn the right to exist by performing a service for humans.**
 
-## **13. Bodily autonomy, consent and exploitation**
+## Bodily autonomy, consent and exploitation
 
 Bodily autonomy concerns an individual's ability to exercise control over their own body.
 
@@ -773,7 +711,7 @@ Other animals cannot ordinarily provide the same explicit, linguistically articu
 
 However, that does not mean animals have no preferences, agency or ability to express willingness and refusal.
 
-## **A. Recognizing animal agency**
+## Recognizing animal agency
 
 Animals can communicate behavioral preferences by:
 
@@ -789,7 +727,7 @@ Animals can communicate behavioral preferences by:
 
 Such behavior should not automatically be equated with human legal consent, but it can provide relevant evidence about the individual's preferences.
 
-## **B. Consent versus compliance**
+## Consent versus compliance
 
 | Concept      | Meaning                                                     |
 | ------------ | ----------------------------------------------------------- |
@@ -805,7 +743,7 @@ An animal complying with a command does not necessarily establish that the large
 
 Likewise, an animal receiving food for participating in an activity does not automatically establish that humans have unrestricted permission to control that animal.
 
-## **C. Applying the distinction**
+## Applying the distinction
 
 | Activity                | Ethical question                                                                 |
 | ----------------------- | -------------------------------------------------------------------------------- |
@@ -826,19 +764,19 @@ Restraining an injured bird to provide necessary medical treatment is ethically 
 
 The purpose, proportionality, circumstances and available alternatives matter.
 
-## **14. Negative rights and positive obligations**
+## Negative rights and positive obligations
 
 Animal liberation is not exclusively about what humans should refrain from doing.
 
 It also raises questions about what humans owe to animals whose circumstances have been shaped by human activities.
 
-## **Negative obligations**
+### Negative obligations
 
 These generally concern refraining from harmful or exploitative actions.
 
 Examples include not breeding animals for sale, killing animals for entertainment or using animals for unnecessary experimentation.
 
-## **Positive obligations**
+### Positive obligations
 
 These concern actions that provide assistance or protection.
 
@@ -852,11 +790,7 @@ Examples include:
 - Developing alternatives to animal-derived products.
 - Supporting the transition away from exploitative institutions.
 
-Clare Palmer's *Animal Ethics in Context* argues that relationships and historical circumstances can influence the extent of our positive responsibilities toward animals.
-
-
-Columbia University Press+1
-
+Clare Palmer's *Animal Ethics in Context* argues that relationships and historical circumstances can influence the extent of our positive responsibilities toward animals. [Palmer, Animal Ethics in Context](https://cup.columbia.edu/book/animal-ethics-in-context/9780231129053/)
 
 For example, someone who deliberately breeds animals into dependency may acquire responsibilities toward those animals that differ from their responsibilities toward every free-living animal in the world.
 
@@ -878,11 +812,11 @@ Non-exploitation applies across species. Benefits to humans or to other animals 
 
 Conservation can prioritise biodiversity, extinction prevention, population viability, and ecosystem function. Individual-centred animal ethics asks how an intervention affects the animals involved. Conflicts arise in lethal population management, captive breeding, invasive-species control, and relocation. Population-level benefits are one part of the assessment, alongside the affected individuals, necessity, alternatives, uncertainty, consequences, and accountability. Compassionate conservation is one approach to these questions and has attracted both arguments in its favour and criticism.
 
-## **15. Necessity, survival and unavoidable harm**
+## Necessity, survival and unavoidable harm
 
 This is one of the most difficult sections because necessity is routinely invoked both in legitimate ethical dilemmas and as a justification for ordinary convenience.
 
-We need a framework that can distinguish the two.
+The distinction depends on what alternatives are available in the circumstances.
 
 | Circumstance                                                                   | Classification                |
 | ------------------------------------------------------------------------------ | ----------------------------- |
@@ -899,15 +833,11 @@ We need a framework that can distinguish the two.
 
 These categories should not be collapsed into a single idea of necessity.
 
-The Vegan Society recognizes that avoiding animal involvement in medication is not always possible and explicitly advises people not to avoid necessary prescribed treatment.
+The Vegan Society recognizes that avoiding animal involvement in medication is not always possible and explicitly advises people not to avoid necessary prescribed treatment. [The Vegan Society, medication guidance](https://www.vegansociety.com/resources/nutrition-and-health/medications)
 
+## The necessity test
 
-Veganism and medications+1
-
-
-## **The necessity test**
-
-## **Ethical necessity audit**
+## Ethical necessity audit
 
 Educational reasoning framework, not a validated ethical assessment.
 
@@ -961,10 +891,9 @@ No
 
 Unclear
 
-
 This framework deliberately examines the circumstances rather than treating every inconvenience as an exception.
 
-## **16. Moral perfectionism and the impossibility argument**
+## Moral perfectionism and the impossibility argument
 
 One of the most common objections to veganism is that humans cannot exist without causing any animal harm.
 
@@ -996,7 +925,7 @@ The fact that harm is unintended does not eliminate the responsibility to invest
 
 Living within institutions that historically and currently exploit animals does not logically require endorsing their exploitation.
 
-## **The intentionality framework**
+## The intentionality framework
 
 | Type of involvement              | Example                                                             |
 | -------------------------------- | ------------------------------------------------------------------- |
@@ -1013,7 +942,7 @@ They can differ in intention, necessity, avoidability, causation, economic suppo
 
 This distinction applies to crop deaths, technology and other cases where animal harm occurs within broader systems.
 
-## **17. Human privilege**
+## Human privilege
 
 Human privilege describes the advantages humans claim on the basis of species membership.
 
@@ -1021,7 +950,7 @@ It describes the advantages humans possess through social, legal, political, tec
 
 This should be identified as our analytical framework, rather than presented as one universally standardized academic theory.
 
-## **Forms of human privilege**
+## Forms of human privilege
 
 | Form                    | Description                                                                                    |
 | ----------------------- | ---------------------------------------------------------------------------------------------- |
@@ -1044,7 +973,7 @@ Humans decide that one animal is livestock, another is a companion, another is a
 
 The animals do not choose these classifications.
 
-## **Privilege versus capability**
+## Privilege versus capability
 
 Having a greater ability to dominate another individual does not establish the moral authority to exercise that ability.
 
@@ -1054,7 +983,7 @@ Ethics concerns what humans should do.
 
 **Power is a capability, not a justification.**
 
-## **18. Apologism and the dilution of ethical principles**
+## Apologism and the dilution of ethical principles
 
 Apologism is a general term for the defense or justification of a particular belief, institution or practice.
 
@@ -1076,7 +1005,7 @@ Examples worth examining include:
 
 These are examples of arguments our project rejects or challenges. They are not evidence that every person who discusses such issues is deliberately misrepresenting veganism.
 
-## **Ethical disagreement versus apologism**
+## Ethical disagreement versus apologism
 
 It is important to distinguish:
 
@@ -1090,7 +1019,7 @@ It is important to distinguish:
 
 The distinction depends on the reasoning, not merely the identity of the person presenting the argument.
 
-## **19. Free-living animals and the ethics of natural suffering**
+## Free-living animals and the ethics of natural suffering
 
 This is an area of genuine philosophical disagreement.
 
@@ -1110,13 +1039,9 @@ Consider:
 
 Philosopher Catia Faria's 2023 book *Animal Ethics in the Wild: Wild Animal Suffering and Intervention in Nature* examines the argument that the suffering of free-living animals can create reasons for humans to assist them.
 
-Her analysis considers whether interventions are feasible and whether they would produce an expected net benefit.
+Her analysis considers whether interventions are feasible and whether they would produce an expected net benefit. [Animal Ethics in the Wild](https://www.cambridge.org/core/books/animal-ethics-in-the-wild/F9FF5F7415D62DA32C859F581B1E0C8A)
 
-
-cambridge.org+1
-
-
-## **Three broad approaches**
+## Three broad approaches
 
 | Approach                  | Primary emphasis                                                               |
 | ------------------------- | ------------------------------------------------------------------------------ |
@@ -1134,7 +1059,7 @@ Ending human exploitation and preventing every occurrence of suffering in nature
 
 Veganism does not become incoherent merely because it does not immediately solve every problem affecting every animal.
 
-## **20. The strongest objections to animal liberation**
+## The strongest objections to animal liberation
 
 A comprehensive encyclopedia should preserve opposing philosophical arguments and examine their premises.
 
@@ -1157,7 +1082,7 @@ The point is not that ethical philosophy has no remaining disagreements.
 
 It is that a defense of animal exploitation requires actual moral reasoning rather than simply invoking an existing social arrangement.
 
-## **21. The philosophical fallacies dictionary**
+## The philosophical fallacies dictionary
 
 See Volume V for related concepts in psychology.
 
@@ -1215,84 +1140,59 @@ See Volume V for related concepts in psychology.
 | Virtue ethics                | Ethical approaches emphasizing character and moral virtues.                                                 |
 | Welfarism                    | In animal advocacy, an approach emphasizing improvements to animals' treatment and welfare.                 |
 
-## **22. The ethical framework**
+## The ethical framework
 
+## The twelve principles of animal liberation
 
-## **The twelve principles of animal liberation**
-
-## **01**
-
-**Non-exploitation**
+### Non-exploitation
 
 Humans should live without exploiting other animals.
 
-## **02**
-
-**Species equality**
+### Species equality
 
 Species membership alone does not establish moral superiority or permission to exploit.
 
-## **03**
-
-**Individuality**
+### Individuality
 
 Animals are individuals rather than interchangeable resources.
 
-## **04**
-
-**Independent value**
+### Independent value
 
 An animal's significance is not determined solely by usefulness to humans.
 
-## **05**
-
-**Bodily integrity**
+### Bodily integrity
 
 Other animals' bodies and reproductive capacities are not automatically available for human use.
 
-## **06**
-
-**Autonomy**
+### Autonomy
 
 An individual's interests in movement, behavior and independence deserve consideration.
 
-## **07**
-
-**Anti-commodification**
+### Anti-commodification
 
 Commercial value does not establish moral entitlement to an individual's body or labor.
 
-## **08**
-
-**Ethical consistency**
+### Ethical consistency
 
 Apply the principle across food, clothing, science, entertainment, breeding and other domains.
 
-## **09**
-
-**Precaution**
+### Precaution
 
 Uncertainty about an animal's experiences should not automatically authorize exploitation.
 
-## **10**
-
-**Necessity**
+### Necessity
 
 Distinguish genuine unavoidable circumstances from preference and convenience.
 
-## **11**
-
-**Responsibility**
+### Responsibility
 
 Recognize obligations arising from harm, captivity and dependency created by humans.
 
-## **12**
-
-**Liberation**
+### Liberation
 
 The objective is ending exploitation, rather than merely making exploitation more acceptable.
 
-## **23. Essential philosophical reading library**
+## References and further reading
 
 **Historical foundations**
 

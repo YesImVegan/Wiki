@@ -18,6 +18,10 @@ Speciesism can be expressed through everyday choices, language, and institutiona
 
 Caviola, Everett, and Faber developed and tested a Speciesism Scale to measure individual differences in speciesist attitudes. This is an empirical way to investigate how people evaluate animals. Whether a particular difference in treatment is justified is an ethical question. [Caviola, Everett, and Faber, *Journal of Personality and Social Psychology* 116(6), 1011–1029 (2019)](https://doi.org/10.1037/pspp0000182)
 
+## Species hierarchy
+
+Speciesism can operate through roles that humans assign to animals. A species can receive different treatment depending on whether an individual is regarded as a companion, food, a research subject, or a pest. [Species hierarchy](/species-hierarchy) examines these classifications and how they change across settings. [Psychology of speciesism](/psychology-of-speciesism) covers the beliefs and processes that sustain them.
+
 ## Related concepts
 
 - [The Species Lottery](/species-lottery)

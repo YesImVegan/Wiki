@@ -132,7 +132,7 @@ The findings concern associations across ordinary English, including beyond indi
 
 **The bigger implication:** Language doesn't simply describe the moral hierarchy humans have constructed around other animals. It can help reproduce that hierarchy.
 
-### **A foundational linguistic study**
+### A foundational linguistic study
 
 Another important source is Arran Stibbe's 2001 academic paper, *Language, Power and the Social Construction of Animals*, published in *Society & Animals*.
 
@@ -790,9 +790,7 @@ It is that animals associated with particular stereotypes are used to construct 
 
 Research has documented this intersection directly.
 
-A 2003 *Journal of Pragmatics* study by Almudena Fernández Fontecha and Rosa María Jiménez Catalán examined animal metaphors involving fox/vixen and bull/cow in English and Spanish. The researchers found that female animal terms generally carried more negative metaphorical connotations than their male counterparts.
-
-ScienceDirect
+A 2003 *Journal of Pragmatics* study by Almudena Fernández Fontecha and Rosa María Jiménez Catalán examined animal metaphors involving fox/vixen and bull/cow in English and Spanish. The researchers found that female animal terms generally carried more negative metaphorical connotations than their male counterparts. [Fernández Fontecha and Jiménez Catalán, comparative study](https://www.sciencedirect.com/science/article/pii/S0378216602001273)
 
 A 2023 study examining misogynistic language in the Spanish manosphere also documented the use of animal comparisons to degrade women, including bitch, vixen, bunny, seal, whale, lizard and viper.
 
@@ -802,15 +800,13 @@ A 2023 study examining misogynistic language in the Spanish manosphere also docu
 
 **Human-directed uses:** A derogatory term for a woman, an unpleasant person, or a difficult situation. It also appears in numerous expressions.
 
-This is one of the most important words to investigate.
-
-The word has existed for over a thousand years. Its Old English form, *bicce*, referred to a female dog.
+The Old English form *bicce*, recorded around 1000 CE, referred to a female dog.
 
 Its derogatory use toward women is documented around the year 1400.
 
 Over time, the word became associated with prostitution, promiscuity, socially disapproved women and men considered insufficiently masculine.
 
-Cambridge University Press published Karen Stollznow's 2024 book *Bitch: The Journey of a Word*, which explores this history, including its later reclamation and positive slang uses.
+Cambridge University Press published Karen Stollznow's 2024 book *Bitch: The Journey of a Word*, which traces its associations with sexual stigma and gender expectations, and documents its reclamation and positive slang uses. [Stollznow, Bitch: The Journey of a Word](https://www.cambridge.org/core/books/abs/bitch/female-dog/22CEF2AE6F571265DC67BDA84A289488)
 
 Consider the different applications:
 
@@ -831,7 +827,7 @@ The female dog isn't actually doing anything wrong by being female, expressing s
 
 **The important distinction:** Using the word accurately to identify a female dog is not the same as using it to demean a woman. The problem is the degrading human-directed usage and the cultural associations that made it possible.
 
-The word has also been reclaimed by some women and communities. That history matters, and we shouldn't pretend every modern use carries exactly the same meaning.
+Some women and communities have reclaimed the word. Its effect varies with speaker, audience, and context.
 
 #### Pussy
 
@@ -845,9 +841,7 @@ Its etymology is complicated. The cat-related meaning is documented from the six
 
 The cowardly meaning is strongly gendered: weakness is associated with femininity, and femininity is used to demean men.
 
-The senses overlap. The origin of the insult about cowardice remains uncertain.
-
-Dictionary.com
+The senses overlap. The origin of the insult about cowardice remains uncertain. [Dictionary.com, word senses and origins](https://www.dictionary.com/browse/pussy)
 
 #### Cow and heifer
 
@@ -875,13 +869,11 @@ The bull/cow comparison is specifically among the pairs examined in the 2003 sem
 
 The word originates from Old English *fyxen*, the feminine form of fox.
 
-Its figurative meaning referring to an ill-tempered woman is documented from the 1570s.
+Its figurative meaning referring to an ill-tempered woman is documented from the 1570s. [Online Etymology Dictionary, “vixen”](https://www.etymonline.com/word/vixen)
 
-Etymology, Origin & Meaning+1
+The figurative sense attaches a gendered stereotype to a term for a female animal.
 
-Again, the animal becomes the source of a gendered human stereotype.
-
-#### Other gendered animal terms worth documenting
+#### Other gendered animal terms
 
 | Expression | Animal association | Human-directed implication                          |
 | ---------- | ------------------ | --------------------------------------------------- |
@@ -900,53 +892,13 @@ Again, the animal becomes the source of a gendered human stereotype.
 | Catty      | Cat                | Spiteful or malicious woman                         |
 | Catfight   | Cat                | Trivialized conflict between women                  |
 
-An important academic source here is Piers Beirne's *Animals, Women and Terms of Abuse*, which investigates the historical intersection of sexism and speciesism in terms including bitch, bunny, cow, fox and pussy.
-
-digitalcommons.usm.maine.edu
+An important academic source here is Piers Beirne's *Animals, Women and Terms of Abuse*, which investigates the historical intersection of sexism and speciesism in terms including bitch, bunny, cow, fox and pussy. [Beirne, Animals, Women and Terms of Abuse](https://digitalcommons.usm.maine.edu/criminology/10/)
 
 **The larger observation:** Animal terminology is frequently used to judge women through standards involving obedience, sexual availability, attractiveness, body size and socially approved behavior. The equivalent male terminology often carries different connotations.
 
 This is not an argument that every animal-related nickname is misogynistic or speciesist. It is an argument that the history and structure of these expressions deserve examination.
 
-#### Bitch
-
-Established historical and linguistic evidence
-
-**Literal meaning:** Female dog.
-
-**Human-directed meanings:** Derogatory term for a woman, a difficult person or an unpleasant situation.
-
-The word comes from Old English *bicce*, documented around 1000 CE.
-
-Its derogatory use for women is documented around 1400.
-
-Karen Stollznow's 2024 Cambridge University Press book, *Bitch: The Journey of a Word*, traces the development of the term and its associations with sexual stigma, social expectations and misogyny. The book also documents its later reclamation.
-
-**Why it belongs in the encyclopedia:**
-
-- A female animal's biological identity becomes a derogatory label for women.
-- Female sexuality becomes a source of stigma.
-- Assertiveness and refusal can be treated as undesirable female behavior.
-- The term becomes a generalized insult that can also be directed at men.
-- Its reclaimed uses complicate any simplistic attempt to prohibit every occurrence.
-
-**Editorial position:** The literal term for a female dog is not inherently derogatory. Human-directed misogynistic uses deserve scrutiny, and reclaimed usage must be recognized.
-
-#### Cow and bull
-
-**Cow:** Frequently used as an insult directed at women, especially concerning appearance, intelligence or weight.
-
-**Bull:** Frequently associated with strength, aggression, power and masculinity.
-
-The 2003 Fernández Fontecha and Jiménez Catalán study specifically examined the contrast between bull/cow and fox/vixen. Its analysis found more negative metaphorical connotations associated with female animal terms than their male counterparts in the examples examined.
-
-ScienceDirect
-
-This is a strong example of speciesism intersecting with gendered semantic derogation.
-
 ### The animal insult paradox
-
-There is something worth emphasizing here.
 
 Humans simultaneously:
 
@@ -992,7 +944,7 @@ We don't normally describe a meal as a plate of dead animal flesh. We describe a
 
 Arran Stibbe discusses this phenomenon in *Language, Power and the Social Construction of Animals*. He examines how words like beef and pork separate the meat from the animal, and how words such as hide can obscure the fact that leather comes from an animal's skin.
 
-#### **A historical detail worth getting right**
+#### A historical detail worth getting right
 
 You've probably heard the story that:
 
@@ -1293,7 +1245,7 @@ Stibbe's research identifies several linguistic mechanisms used in industrial di
 4. Resource metaphors: framing animals as inanimate materials.
 5. Euphemism: replacing direct descriptions with sanitized terminology.
 
-#### **Examples of the difference**
+#### Examples of the difference
 
 **Example 1: Mass killing**
 
@@ -1339,7 +1291,7 @@ These examples are drawn from the Vegan Australia language guide.
 
 Vegan Australia
 
-#### **The particularly important problem: removing the perpetrator**
+#### The particularly important problem: removing the perpetrator
 
 Consider:
 
@@ -1367,7 +1319,7 @@ Stibbe specifically analyzes how nominalizations and passive constructions can r
 
 eprints.glos.ac.uk
 
-#### **The welfare-language problem**
+#### The welfare-language problem
 
 Other terms deserve scrutiny:
 
@@ -1589,7 +1541,7 @@ A cruel person is cruel.
 
 There is no reason to use another animal as a negative moral comparison.
 
-#### **The historical intersection with human discrimination**
+#### The historical intersection with human discrimination
 
 Animalization has also been used to dehumanize marginalized human populations.
 
@@ -1606,7 +1558,7 @@ These are related mechanisms, but they are not identical forms of oppression. We
 
 The important point is that the underlying hierarchy makes animality a convenient symbol of inferiority.
 
-#### **Expressions to examine**
+#### Expressions to examine
 
 | Expression                           | Underlying assumption                                           |
 | ------------------------------------ | --------------------------------------------------------------- |
@@ -1842,7 +1794,7 @@ There is a particularly important distinction between criticizing speciesist lan
 | Pest                  | Identify the actual conflict and management action                                             |
 | Wildlife management   | Specify whether the activity involves killing, relocation, sterilization or habitat management |
 
-#### **Ecological othering**
+#### Ecological othering
 
 A particularly useful research development is the 2024 paper by Lane-Clark, Gagnon and Bal, *Shifting the language of 'invasion' ecology: two-eyed seeing as a framework for discourse regarding introduced species*.
 
@@ -1896,7 +1848,7 @@ The answer isn't to eliminate every metaphor. It's to recognize when the metapho
 
 The following principles guide the analysis.
 
-### **Principle 1: Don't use animal suffering as casual entertainment**
+### Principle 1: Don't use animal suffering as casual entertainment
 
 Avoid expressions that use killing, mutilation, confinement or exploitation as humorous imagery when an equally effective alternative exists.
 
@@ -1908,7 +1860,7 @@ Examples:
 - Shoot fish in a barrel → An easy target.
 - Bigger fish to fry → More important matters.
 
-### **Principle 2: Don't use animal names as synonyms for human inferiority**
+### Principle 2: Don't use animal names as synonyms for human inferiority
 
 Describe the actual behavior.
 
@@ -1929,7 +1881,7 @@ Describe the actual behavior.
 
 The replacement should be more precise than the original, not merely a different insult.
 
-### **Principle 3: Identify individuals rather than commodities**
+### Principle 3: Identify individuals rather than commodities
 
 Prefer:
 
@@ -1941,7 +1893,7 @@ Prefer:
 - Animals used for entertainment rather than circus animals.
 - Animals farmed for food rather than farm animals, where the relationship of exploitation matters.
 
-### **Principle 4: Describe actions honestly**
+### Principle 4: Describe actions honestly
 
 Prefer:
 
@@ -1952,7 +1904,7 @@ Prefer:
 - Captured instead of harvested, where applicable.
 - Killed instead of depopulated, when that is what happened.
 
-### **Principle 5: Recognize animals as individuals**
+### Principle 5: Recognize animals as individuals
 
 Use:
 
@@ -1968,7 +1920,7 @@ Use:
 
 Don't reduce individuals to numbers, inventory, commodities or objects when describing their lives.
 
-### **Principle 6: Don't confuse veganism with dietary language**
+### Principle 6: Don't confuse veganism with dietary language
 
 This is another important adjacent issue.
 

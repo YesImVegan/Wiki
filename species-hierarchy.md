@@ -35,9 +35,7 @@ Lucius Caviola, Jim Everett and Nadira Faber developed and tested a Speciesism S
 
 Across five studies, the researchers found that speciesist attitudes were measurable, relatively stable over time, associated with other forms of prejudice, and predictive of real-world decision-making and behavior.
 
-
-### **Particularly important research: 2026**
-
+### Particularly important research: 2026
 
 **Speciesism and the Psychology of Animal Exploitation (2026)**
 
@@ -62,15 +60,11 @@ This review synthesizes research on:
 
 Its central contribution is recognizing that human dominance over animals coexists with emotional attachment to selected species.
 
-It describes a system in which the roles humans assign to animals influence how those animals are valued and treated.
-
-
-nature.com
-
+It describes a system in which the roles humans assign to animals influence how those animals are valued and treated. [Dhont and Hodson, psychology of animal exploitation](https://www.nature.com/articles/s44159-026-00585-8)
 
 ## Social categories and animal status
 
-## **High-status animals**
+## High-status animals
 
 Generally receive greater affection, recognition or moral consideration in the populations studied.
 
@@ -84,7 +78,7 @@ Elephants, dolphins, chimpanzees, lions and bears.
 
 Socially assigned status is not biological worth
 
-## **Lower-status animals**
+## Lower-status animals
 
 More readily categorized according to human utility, inconvenience or perceived undesirability.
 
@@ -115,21 +109,17 @@ They compared moral concern for:
 
 Participants expressed significantly greater moral concern for companion animals and appealing wildlife than for food animals and less appealing wildlife.
 
-Importantly, people with stronger human-supremacy beliefs showed a larger gap between high-status and low-status animals. The association remained after accounting for factors including age, gender, diet and social dominance orientation.
-
-
-tandfonline.com+1
-
+Importantly, people with stronger human-supremacy beliefs showed a larger gap between high-status and low-status animals. The association remained after accounting for factors including age, gender, diet and social dominance orientation. [The moral divide between high- and low-status animals](https://www.tandfonline.com/doi/full/10.1080/08927936.2021.1926712)
 
 **This is a major finding: human supremacy beliefs can help legitimize not only human superiority over other animals, but also the hierarchy humans construct among other animals.**
 
-## **3. The five social mechanisms that manufacture the hierarchy**
+## The five social mechanisms that manufacture the hierarchy
 
 The research suggests that people don't evaluate other animals using one consistent moral standard.
 
 Instead, several psychological mechanisms operate together.
 
-### **A. Familiarity and attachment**
+### Familiarity and attachment
 
 People are more likely to recognize individuals as someone when they have a relationship with them.
 
@@ -145,7 +135,7 @@ The relationship changes the language people use.
 
 This can create an extraordinary contradiction: people recognize that their companion animal has preferences, fears, relationships and individual needs while dismissing those same kinds of interests in animals they consume or otherwise exploit.
 
-### **B. Perceived intelligence and similarity to humans**
+### Perceived intelligence and similarity to humans
 
 Humans often assign more value to animals who demonstrate abilities they recognize in themselves.
 
@@ -168,14 +158,9 @@ Intelligence is not a prerequisite for deserving consideration.
 
 A person with limited cognitive abilities does not become disposable. The same reasoning should not be applied to other animals.
 
-Research into the moral standing of animals has identified intelligence and perceived similarity to humans as factors influencing moral judgments.
+Research into the moral standing of animals has identified intelligence and perceived similarity to humans as factors influencing moral judgments. [Study of animal and respondent characteristics](https://onlinelibrary.wiley.com/doi/full/10.1111/cogs.13362)
 
-
-Wiley Online Library+1
-
-
-### **C. Cuteness, attractiveness and charisma**
-
+### Cuteness, attractiveness and charisma
 
 5
 
@@ -193,25 +178,17 @@ Consider the different reactions people might have:
 
 None of these reactions establishes the individual's moral worth.
 
-A particularly useful 2017 study by Colléony and colleagues, *Human Preferences for Species Conservation: Animal Charisma Trumps Endangered Status*, found that participants favored charismatic animals in conservation choices rather than consistently prioritizing the species most in need of protection.
-
-
-sciencedirect.com
-
+A particularly useful 2017 study by Colléony and colleagues, *Human Preferences for Species Conservation: Animal Charisma Trumps Endangered Status*, found that participants favored charismatic animals in conservation choices rather than consistently prioritizing the species most in need of protection. [Colléony and colleagues, charisma and conservation preferences](https://www.sciencedirect.com/science/article/pii/S0006320716309302)
 
 An even newer December 2026 study, *Popularity Does Matter: Misalignment between Public Priorities and Conservation Need in Mammal Conservation*, surveyed 1,011 adults in Poland.
 
-It found that recognition and charisma were strongly associated with conservation preferences, while some critically endangered but less familiar mammals received little public support.
-
-
-sciencedirect.com
-
+It found that recognition and charisma were strongly associated with conservation preferences, while some critically endangered but less familiar mammals received little public support. [Study of public priorities in mammal conservation](https://www.sciencedirect.com/science/article/pii/S1617138126001974)
 
 The important distinction:
 
 **An animal's ability to attract human attention is not a measure of their right to exist.**
 
-### **D. Disgust and perceived contamination**
+### Disgust and perceived contamination
 
 This is a particularly important mechanism in the treatment of animals categorized as pests.
 
@@ -237,11 +214,7 @@ A 2022 study examining attitudes toward the use of different animal species foun
 - Pigeons were liked more than rats and other pest-associated animals.
 - Rats were liked more than spiders and wasps.
 
-The researchers also found that participants generally liked pet species, had more neutral attitudes toward profit species, and disliked pest species.
-
-
-nature.com+1
-
+The researchers also found that participants generally liked pet species, had more neutral attitudes toward profit species, and disliked pest species. [Study of attitudes to the use of named species](https://www.nature.com/articles/s41599-022-01159-8)
 
 This is particularly revealing because disgust can become a justification for harming individuals.
 
@@ -253,7 +226,7 @@ This is particularly revealing because disgust can become a justification for ha
 
 The animal's identity disappears behind a human emotional reaction.
 
-### **E. Perceived usefulness**
+### Perceived usefulness
 
 This may be the most revealing mechanism of all.
 
@@ -278,14 +251,9 @@ The animal becomes valuable according to the human-defined role.
 
 This is instrumentalization: evaluating an individual primarily through their usefulness to someone else.
 
-The 2026 Dhont and Hodson review identifies these human-assigned roles as a central feature of speciesism and animal exploitation.
+The 2026 Dhont and Hodson review identifies these human-assigned roles as a central feature of speciesism and animal exploitation. [Dhont and Hodson, psychology of animal exploitation](https://www.nature.com/articles/s44159-026-00585-8)
 
-
-nature.com
-
-
-## **4. The three-category experiment: pets, profit and pests**
-
+## The three-category experiment: pets, profit and pests
 
 **Research:** *Attitudes to Animal Use of Named Species for Different Purposes: Effects of Speciesism, Individualising Morality, Likeability and Demographic Factors* (2022).
 
@@ -293,8 +261,7 @@ The researchers surveyed 320 participants and investigated attitudes toward the 
 
 The study used three broad social categories:
 
-## **PET**
-
+## PET
 
 [naturalpetfoods.ca](https://naturalpetfoods.ca/collections/all-products/nature-pet)
 
@@ -302,8 +269,7 @@ The study used three broad social categories:
 
 Dogs, cats, horses and rabbits.
 
-## **PROFIT**
-
+## PROFIT
 
 [wakkerdier.nl](https://www.wakkerdier.nl/doe-mee/doneren/)
 
@@ -311,8 +277,7 @@ Dogs, cats, horses and rabbits.
 
 Cows, chickens, pigs, shrimp and other species used for economic purposes.
 
-## **PEST**
-
+## PEST
 
 [bpca.org.uk](https://bpca.org.uk/training-programme/detail?id=182572&type=qualifications)
 
@@ -336,11 +301,7 @@ Their findings included:
 - Participants' liking of animals and individualizing moral values were associated with greater opposition to animal use.
 - Participants differentiated between species and between the purposes for which animals were used.
 
-One especially interesting finding was that people were more accepting of using pest-associated animals for medical research than using companion-animal species.
-
-
-nature.com+1
-
+One especially interesting finding was that people were more accepting of using pest-associated animals for medical research than using companion-animal species. [Study of attitudes to the use of named species](https://www.nature.com/articles/s41599-022-01159-8)
 
 Think about what this means.
 
@@ -356,12 +317,11 @@ The classification changes according to human objectives.
 
 That is precisely the kind of contradiction this encyclopedia should expose.
 
-## **5. The same animal, different human-defined identities**
+## Animals assigned different roles
 
 Let's investigate individual species rather than leaving this at the level of abstract categories.
 
-### **A. Pigs: companions versus commodities**
-
+### Pigs: companions versus commodities
 
 6
 
@@ -387,16 +347,11 @@ Pigs are an especially powerful example because they can occupy radically differ
 
 The animal's interests don't suddenly change when their assigned commercial category changes.
 
-A 2025 ethnographic study, *Love in Reshaping Human-Pig Relationships: From Livestock to Companion*, examines how pigs kept as companions can challenge the conventional distinction between animals considered food and animals considered family.
-
-
-tandfonline.com
-
+A 2025 ethnographic study, *Love in Reshaping Human-Pig Relationships: From Livestock to Companion*, examines how pigs kept as companions can challenge the conventional distinction between animals considered food and animals considered family. [Ethnography of pigs kept as companions](https://doi.org/10.1080/14649365.2025.2498948)
 
 **The question:** If an individual pig deserves protection when someone loves them as a companion, what morally relevant characteristic suddenly disappears when someone else wants to eat them?
 
-### **B. Rats: companion, experiment, pest**
-
+### Rats: companion, experiment, pest
 
 6
 
@@ -420,8 +375,7 @@ The word *rat* itself can even become an insult for someone who betrays another 
 
 This is a particularly strong example of how a single species can be simultaneously loved, exploited, feared and despised.
 
-### **C. Rabbits: companion, meat, fur and experimentation**
-
+### Rabbits: companion, meat, fur and experimentation
 
 5
 
@@ -444,8 +398,7 @@ Consider the linguistic contrast:
 
 Different phrases establish different expectations about how the individual should be treated.
 
-### **D. Horses: the socially conditional animal**
-
+### Horses: the socially conditional animal
 
 7
 
@@ -467,8 +420,7 @@ Terms such as *retired racehorse*, *breeding mare*, *stud*, *broken horse* and *
 
 The question isn't whether every horse-related relationship is identical. It's whether the individual's interests are subordinated to human purposes.
 
-### **E. Fish: companion versus seafood**
-
+### Fish: companion versus seafood
 
 4
 
@@ -483,14 +435,9 @@ A fish can be:
 
 The same individual characteristics that make someone appreciate a fish in an aquarium can be ignored when fish are categorized as food.
 
-The 2021 research into children's and adults' moral judgments also found that the categorization of animals as food can influence how people think about their moral standing.
+The 2021 research into children's and adults' moral judgments also found that the categorization of animals as food can influence how people think about their moral standing. [Study of the development of speciesism](https://journals.sagepub.com/doi/full/10.1177/19485506221086182)
 
-
-journals.sagepub.com+1
-
-
-### **F. Dogs: the cultural boundary is not universal**
-
+### Dogs: the cultural boundary is not universal
 
 7
 
@@ -500,18 +447,17 @@ But the cultural classification of dogs is not universal.
 
 Some societies and communities have histories of dog-meat consumption, while others treat dogs almost exclusively as companions or working animals.
 
-We should not generalize entire countries, religions or continents from the practices of particular communities.
+Practices in one community may differ from those elsewhere in the same country, religion, or region.
 
 The important point is that species-based moral categories are culturally constructed and can change across time and place.
 
 The same animal can be a family member in one social context and food in another.
 
-## **6. The animals at the bottom of the hierarchy: overlooked species and invertebrates**
+## Overlooked animals and invertebrates
 
 Familiarity and popularity influence which animals receive attention. Spiders, insects, and other invertebrates are often overlooked in discussions of animal liberation.
 
-### **A. Spiders**
-
+### Spiders
 
 6
 
@@ -534,8 +480,7 @@ Spiders are predators who perform important ecological functions, including cons
 
 **Speciesist mechanism:** Disgust and fear become justifications for killing animals who are simply existing in human environments.
 
-### **B. Rats and mice**
-
+### Rats and mice
 
 6
 
@@ -563,8 +508,7 @@ The language should distinguish:
 
 "Rat infestation" can be an appropriate description of a public-health or building-management problem. It should not become a blanket justification for treating every rat as worthless.
 
-### **C. Mosquitoes**
-
+### Mosquitoes
 
 Common expressions:
 
@@ -585,18 +529,13 @@ Some species transmit diseases, and female mosquitoes of those species obtain bl
 
 A 2024 scientific review by Woodbridge A. Foster examined mosquito pollination.
 
-It found that mosquitoes visit flowers and that pollination has been confirmed in some plant relationships. However, most plants visited by mosquitoes appear to have multiple potential pollination mechanisms, so we should not claim that all mosquitoes are major or indispensable pollinators.
-
-
-doi.org+1
-
+It found that mosquitoes visit flowers and that pollination has been confirmed in some plant relationships. However, most plants visited by mosquitoes appear to have multiple potential pollination mechanisms, so we should not claim that all mosquitoes are major or indispensable pollinators. [Review of mosquito pollination](https://doi.org/10.1007/s11248-024-00394-w)
 
 **The correct argument:** An animal's potential to transmit disease does not establish that every individual of that species is disposable. Public-health interventions should be evaluated on their actual effectiveness, necessity and consequences.
 
 We should also distinguish targeted disease prevention from indiscriminate extermination.
 
-### **D. Bees and wasps**
-
+### Bees and wasps
 
 7
 
@@ -628,8 +567,7 @@ An animal who causes inconvenience receives less.
 
 The word *beneficial* itself deserves scrutiny: beneficial to whom?
 
-### **E. Cockroaches and flies**
-
+### Cockroaches and flies
 
 6
 
@@ -650,8 +588,7 @@ We should acknowledge legitimate public-health concerns without equating disgust
 
 A fly entering a home, a cockroach living in a building and an animal causing contamination are different practical situations. They should not automatically produce the same ethical conclusion or intervention.
 
-### **F. Lobsters, crabs and shrimp**
-
+### Lobsters, crabs and shrimp
 
 9
 
@@ -679,15 +616,11 @@ The researchers found:
 - Strong evidence of sentience in true crabs.
 - Substantial evidence in anomuran crabs.
 - Substantial evidence in lobsters and crayfish.
-- Weaker evidence for some other groups, including penaeid shrimp, with important research gaps.
-
-
-eprints.soton.ac.uk+1
+- Weaker evidence for some other groups, including penaeid shrimp, with important research gaps. [Review of evidence of sentience in decapod crustaceans](https://eprints.soton.ac.uk/490240/)
 
 This means we should not casually treat all crustaceans as biologically identical, but neither should we dismiss their interests because they look different from mammals.
 
-### **G. Octopuses, squid and cuttlefish**
-
+### Octopuses, squid and cuttlefish
 
 9
 
@@ -713,19 +646,13 @@ The findings included:
 | Squid      | Substantial evidence |
 | Nautiluses | Major research gaps  |
 
-The authors emphasized that a lack of evidence in nautiluses should not be confused with evidence that sentience is absent.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
+The authors emphasized that a lack of evidence in nautiluses should not be confused with evidence that sentience is absent. [Updated assessment of cephalopod sentience](https://pubmed.ncbi.nlm.nih.gov/41558838/)
 
 The important linguistic issue is that animals who appear unfamiliar to humans can be categorized as strange objects rather than individuals.
 
-### **H. Mussels, oysters, clams and scallops**
-
+### Mussels, oysters, clams and scallops
 
 9
-
 
 We must not make sentience a prerequisite for veganism.
 
@@ -735,11 +662,7 @@ Their nervous systems differ substantially from those of vertebrates. They lack 
 
 The available evidence for sentience in bivalves is considerably more limited than the evidence for octopuses, crabs or lobsters.
 
-The November 2024 Aquaculture Advisory Council report on molluscan welfare explicitly identifies this research gap and discusses the nervous systems and behavioral responses of bivalves.
-
-
-aac-europe.org
-
+The November 2024 Aquaculture Advisory Council report on molluscan welfare explicitly identifies this research gap and discusses the nervous systems and behavioral responses of bivalves. [Aquaculture Advisory Council, Recommendation on Molluscan Welfare](https://aac-europe.org/wp-content/uploads/2024/11/1-AAC-Recommendation-on-Molluscan-Welfare.pdf)
 
 A particularly important distinction:
 
@@ -750,8 +673,7 @@ A particularly important distinction:
 
 Leslie J. Cross defined veganism in terms of non-exploitation. In modern language, veganism is the principle that humans should live without exploiting other animals. That principle applies where the evidence of consciousness remains uncertain.
 
-### **I. Insects: the enormous blind spot**
-
+### Insects: the enormous blind spot
 
 12
 
@@ -776,17 +698,9 @@ The authors found:
 - Substantial evidence in several other insect groups.
 - Important gaps in research, especially in less-studied orders and developmental stages.
 
-A subsequent 2023 *PLOS Biology* article argued that insect researchers should consider the welfare implications of their experiments in light of the growing evidence.
+A subsequent 2023 *PLOS Biology* article argued that insect researchers should consider the welfare implications of their experiments in light of the growing evidence. [Review of evidence relevant to pain in insects](https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S0065280622000170)
 
-
-sciencedirect.com+2
-
-
-A 2025 review of insect consciousness also emphasizes that there is increasing evidence consistent with subjective experience, although there is no formal certainty or scientific consensus on the full nature of insect consciousness.
-
-
-pubmed.ncbi.nlm.nih.gov
-
+A 2025 review of insect consciousness also emphasizes that there is increasing evidence consistent with subjective experience, although there is no formal certainty or scientific consensus on the full nature of insect consciousness. [2025 review of insect consciousness](https://pubmed.ncbi.nlm.nih.gov/41229297/)
 
 This should prompt us to investigate expressions such as:
 
@@ -805,7 +719,7 @@ This should prompt us to investigate expressions such as:
 
 The term *bug* is not automatically speciesist. But when an animal is reduced to a disposable bug, the linguistic mechanism is worth examining.
 
-## **7. A critical correction: sentience is not the species hierarchy**
+## Sentience and social ranking
 
 This deserves its own distinction because it is easy for advocacy to accidentally reproduce the same hierarchy it is criticizing.
 
@@ -848,7 +762,7 @@ But we should also reject the assumption that individuals must impress humans wi
 
 The central question is why humans believe their own preferences entitle them to exploit other animals.
 
-## **8. How the hierarchy is learned: childhood, culture and social conditioning**
+## How the hierarchy is learned: childhood, culture and social conditioning
 
 This is one of the most consequential parts of the research.
 
@@ -856,7 +770,7 @@ Are people born believing pigs are food, dogs are family and rats are disposable
 
 The evidence suggests that these judgments develop through social and cultural learning.
 
-### **A. The development of speciesism**
+### The development of speciesism
 
 McGuire, Palmer and Faber's 2022 study, *The Development of Speciesism: Age-Related Differences in the Moral View of Animals*, investigated 479 participants:
 
@@ -868,13 +782,9 @@ The researchers found that children demonstrated less speciesism than young adul
 
 Children were also less likely to categorize farmed animals as food instead of companions, believed farmed animals deserved better treatment, and considered eating animals less morally acceptable.
 
-The study suggests that speciesist attitudes develop through socialization rather than being an inevitable feature of childhood.
+The study suggests that speciesist attitudes develop through socialization rather than being an inevitable feature of childhood. [Study of the development of speciesism](https://journals.sagepub.com/doi/full/10.1177/19485506221086182)
 
-
-journals.sagepub.com
-
-
-### **B. The 2026 developmental review**
+### The 2026 developmental review
 
 McGuire and colleagues published *The Development of Humans' Moral Views of Other Animals* in January 2026.
 
@@ -887,10 +797,6 @@ Their review synthesizes research showing that:
 - Adults can develop sophisticated rationalizations for practices that conflict with their concern for animals.
 
 The authors emphasize that much of the research comes from Western, educated, industrialized, rich and democratic populations, so these findings shouldn't automatically be generalized to every culture.
-
-
-oup.silverchair-cdn.com
-
 
 [wonderbly.com](https://www.wonderbly.com/personalized-products/when-you-were-born-book)
 
@@ -913,7 +819,7 @@ It deserves further research into:
 
 We shouldn't assume every child starts with precisely the same moral position. But we have substantial evidence that animal categories and moral judgments develop over time.
 
-## **9. The language that maintains the hierarchy**
+## The language that maintains the hierarchy
 
 Now let's connect the psychological research back to our original encyclopedia.
 
@@ -936,7 +842,7 @@ The hierarchy is maintained through categories that make certain treatments seem
 
 Some categories are legitimate technical descriptions. The issue is when a classification becomes the justification for an individual's treatment.
 
-## **A particularly important distinction: ecological terminology**
+## A particularly important distinction: ecological terminology
 
 We should not automatically classify every scientific ecological term as speciesist.
 
@@ -960,8 +866,7 @@ A keystone species is not more morally worthy than an animal who doesn't play th
 
 A species doesn't need to be endangered, ecologically indispensable or commercially useful to matter.
 
-## **10. The moral circle: who gets included?**
-
+## The moral circle: who gets included?
 
 [vethelpdirect.com](https://vethelpdirect.com/vetblog/2026/01/09/new-animal-rights-reforms-whats-included-and-will-it-help/)
 
@@ -973,17 +878,13 @@ The researchers found that three things substantially influenced moral concern:
 2. Characteristics of the person making the judgment.
 3. The interaction between the two.
 
-The study also found that companion animals received greater moral concern than food animals, while animals commonly considered pests received the least concern in the comparisons reported.
-
-
-Wiley Online Library+1
-
+The study also found that companion animals received greater moral concern than food animals, while animals commonly considered pests received the least concern in the comparisons reported. [Study of animal and respondent characteristics](https://onlinelibrary.wiley.com/doi/full/10.1111/cogs.13362)
 
 This matters because we cannot explain speciesism solely by looking at the animals.
 
 We must also examine the person evaluating them and the social environment in which that evaluation occurs.
 
-### **The practical implication**
+### The practical implication
 
 Consider two people looking at the same rat.
 
@@ -1005,109 +906,83 @@ The moral judgment differs.
 
 This is why speciesism education must address the categories people use, not merely provide facts about individual species.
 
-## **11. The comprehensive species-hierarchy inventory**
+## Social roles assigned to animals
 
-Here is the expanded classification system I propose for the encyclopedia.
+The following classifications describe roles humans assign to animals. Individuals can move between them across contexts.
 
-## **01**
-
-**Companion animals**
+### Companion animals
 
 Dogs, cats, rabbits, rats, birds, horses
 
 Selective affection and property relationships
 
-## **02**
-
-**Food animals**
+### Food animals
 
 Pigs, cows, chickens, sheep, turkeys, ducks, fish, molluscs
 
 Commodification and culinary dissociation
 
-## **03**
-
-**Pest-associated animals**
+### Pest-associated animals
 
 Rats, mice, spiders, wasps, flies, cockroaches, pigeons
 
 Disgust, nuisance classifications and extermination
 
-## **04**
-
-**Charismatic wildlife**
+### Charismatic wildlife
 
 Elephants, dolphins, great apes, lions, pandas, bears
 
 Popularity and attractiveness determine attention
 
-## **05**
-
-**Dangerous wildlife**
+### Dangerous wildlife
 
 Snakes, sharks, crocodiles, wolves, large predators
 
 Fear and perceived threats justify harm
 
-## **06**
-
-**Working animals**
+### Working animals
 
 Horses, donkeys, oxen, elephants, camels
 
 Labor and productivity determine value
 
-## **07**
-
-**Entertainment animals**
+### Entertainment animals
 
 Dolphins, orcas, horses, elephants, big cats, birds
 
 Performance and exhibition justify captivity
 
-## **08**
-
-**Research animals**
+### Research animals
 
 Mice, rats, rabbits, dogs, pigs, primates, fish, insects
 
 Scientific usefulness and experimental availability
 
-## **09**
-
-**Fashion and material animals**
+### Fashion and material animals
 
 Sheep, goats, rabbits, silkworms, minks, foxes, birds
 
 Bodies and secretions become commodities
 
-## **10**
-
-**Breeding animals**
+### Breeding animals
 
 All species selectively bred for human purposes
 
 Reproduction and genetics become commercial assets
 
-## **11**
-
-**Free-living and overlooked animals**
+### Free-living and overlooked animals
 
 Insects, worms, molluscs, amphibians, reptiles and others
 
 Low familiarity and limited cultural recognition
 
-## **12**
-
-**Religiously classified animals**
+### Religiously classified animals
 
 Species categorized as sacred, prohibited, pure, impure or sacrificial
 
 Moral status assigned through cultural and religious systems
 
-## **13**
-
-**Ecologically classified animals**
+### Ecologically classified animals
 
 Native, introduced, invasive, predator, prey, pollinator
 
@@ -1134,7 +1009,7 @@ The point is not that all animals have identical needs, cognitive capacities or 
 
 The point is that none of those differences gives humans an automatic entitlement to exploit other animals.
 
-### **Five questions to challenge the hierarchy**
+### Five questions to challenge the hierarchy
 
 1. Would you accept this treatment if the individual belonged to a species you loved?
 2. Is your judgment based on the animal's interests or on what humans want from them?
@@ -1142,8 +1017,7 @@ The point is that none of those differences gives humans an automatic entitlemen
 4. Are you using intelligence, beauty, usefulness or familiarity as a substitute for moral consideration?
 5. Are you defending the individual, or defending the human-defined category that makes their exploitation socially acceptable?
 
-## **13. What this means for vegan advocacy**
-
+## What this means for vegan advocacy
 
 Instead of asking people to memorize every animal insult or every industry euphemism, we teach them to recognize the underlying mechanism.
 

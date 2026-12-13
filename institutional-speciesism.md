@@ -49,9 +49,7 @@ One way to compare institutions is to examine five practices that can sustain ex
 
 This is a framework for comparing institutional practices. The sequence and outcomes vary by industry and individual. [Psychology of speciesism](/psychology-of-speciesism) examines how people come to accept and defend those practices.
 
-## **1. Law: animals as property, commodities and legal subjects**
-
-Foundational institutional mechanism
+## Law: animals as property, commodities and legal subjects
 
 Law is one of the most important places to investigate speciesism because it determines what humans are legally permitted to do to other animals.
 
@@ -64,7 +62,7 @@ Historically, animals have predominantly occupied the second category in Western
 
 But the legal picture is more complicated than simply saying all animals are property.
 
-### **A. The commodity regime**
+### The commodity regime
 
 Legal scholar Visa A. J. Kurki's 2024 paper, *A Bird's-Eye View of Animals in the Law*, provides an excellent framework.
 
@@ -98,13 +96,9 @@ Kurki's important observation is that these regimes coexist and sometimes contra
 
 An individual can be protected as a sentient being while simultaneously remaining property.
 
-A companion animal can be recognized as irreplaceable by a family while a commercially farmed individual of the same species is treated as replaceable inventory.
+A companion animal can be recognized as irreplaceable by a family while a commercially farmed individual of the same species is treated as replaceable inventory. [Kurki, “Animals in the Law”](https://onlinelibrary.wiley.com/doi/10.1111/1468-2230.12886)
 
-
-Wiley Online Library+1
-
-
-### **B. The United States Animal Welfare Act**
+### The United States Animal Welfare Act
 
 One of the clearest examples of institutional categorization is the US Animal Welfare Act (AWA).
 
@@ -118,7 +112,6 @@ Among the exclusions are:
 - Certain livestock and poultry used for research into nutrition, breeding, management or production efficiency.
 - Falconry.
 
-
 National Agricultural Library
 
 **What this demonstrates**
@@ -131,7 +124,7 @@ This does not mean excluded animals have no legal protections whatsoever. Other 
 
 But it demonstrates how institutional categories can determine which individuals receive the protections of a particular legal framework.
 
-### **C. Humane Methods of Slaughter Act**
+### Humane Methods of Slaughter Act
 
 Another important example is the US Humane Methods of Slaughter Act.
 
@@ -139,9 +132,7 @@ The USDA confirms that the Act protects livestock except poultry.
 
 The Poultry Products Inspection Act and its regulations provide a separate framework for poultry handling, including the requirement for good commercial practices. This should not be confused with poultry having the same statutory coverage under the Humane Methods of Slaughter Act.
 
-
 National Agricultural Library
-
 
 Consider the terminology:
 
@@ -161,7 +152,7 @@ It can describe a legally defined handling standard. But it does not establish t
 
 **Welfare compliance and freedom from exploitation are different ethical questions.**
 
-### **D. Legal terminology inventory**
+### Legal terminology inventory
 
 | Expression          | Institutional mechanism                                     |
 | ------------------- | ----------------------------------------------------------- |
@@ -180,17 +171,13 @@ It can describe a legally defined handling standard. But it does not establish t
 | Surplus animals     | Individuals considered unnecessary by an institution        |
 | Productive animal   | Animal evaluated through economic output                    |
 
-### **E. Conservation law: protecting the species versus the individual**
+### Conservation law: protecting the species versus the individual
 
 The US Endangered Species Act is an interesting counterexample to the commodity regime.
 
 It protects threatened and endangered species and the ecosystems upon which they depend.
 
-Its legal framework includes prohibitions against certain forms of taking listed animals.
-
-
-U.S. Fish & Wildlife Service+1
-
+Its legal framework includes prohibitions against certain forms of taking listed animals. [US Fish and Wildlife Service, endangered species permits](https://www.fws.gov/page/endangered-species-permits-frequently-asked-questions)
 
 However, conservation protection and individual animal rights are not interchangeable.
 
@@ -202,9 +189,7 @@ This raises a question worth exploring:
 
 That is not an argument against conservation. It is a distinction between species-level protection and individual-level protection.
 
-## **2. Economics: turning living individuals into production inputs**
-
-Foundational institutional mechanism
+## Economics: turning living individuals into production inputs
 
 Economics gives us another important way to understand institutionalized speciesism.
 
@@ -231,7 +216,7 @@ These are not necessarily inaccurate technical terms.
 
 The problem is the perspective they establish: the animal is evaluated through the economic objectives of the organization using them.
 
-### **A. Animals as capital and inventory**
+### Animals as capital and inventory
 
 Consider a pig in an industrial production system.
 
@@ -253,21 +238,13 @@ This is not merely a linguistic observation.
 
 Kurki's analysis of legal ownership describes animals as economically fungible under the commodity regime: one animal can be replaced by another of equivalent market value.
 
-The paper identifies the ability to derive income from an animal's body and the ability to use or dispose of that animal as important elements of traditional ownership.
-
-
-Wiley Online Library
-
+The paper identifies the ability to derive income from an animal's body and the ability to use or dispose of that animal as important elements of traditional ownership. [Kurki, “Animals in the Law”](https://onlinelibrary.wiley.com/doi/10.1111/1468-2230.12886)
 
 **Critical distinction:** A market price is not a measurement of an individual's moral worth.
 
-### **B. Government financial support: getting the facts right**
+### Government financial support
 
-This is an area where vegan advocacy needs to be particularly precise.
-
-It is common to hear that governments directly subsidize all meat production.
-
-That oversimplifies the US system.
+US agricultural support varies by programme and commodity.
 
 The federal agricultural safety net includes:
 
@@ -278,11 +255,7 @@ The federal agricultural safety net includes:
 - Livestock-specific insurance products.
 - Other risk-management programs.
 
-The November 2026 Congressional Research Service report describes these programs as mechanisms for providing farmers with income support and protection against market, weather and production risks.
-
-
-everycrsreport.com
-
+The November 2026 Congressional Research Service report describes these programs as mechanisms for providing farmers with income support and protection against market, weather and production risks. [Congressional Research Service, farm safety net](https://www.everycrsreport.com/files/2026-11-02_IF12218_2381e6a80511610f1660e3c483330dc9e2859655.pdf#page=1)
 
 There are two particularly important distinctions.
 
@@ -290,11 +263,7 @@ There are two particularly important distinctions.
 
 Traditional commodity price and revenue support has historically been concentrated in designated crops rather than livestock.
 
-A Congressional Research Service analysis explains that livestock producers generally received little or no direct price or revenue support through traditional commodity programs, although they could benefit from crop insurance, disaster assistance and broader agricultural programs.
-
-
-EveryCRSReport.com
-
+A Congressional Research Service analysis explains that livestock producers generally received little or no direct price or revenue support through traditional commodity programs, although they could benefit from crop insurance, disaster assistance and broader agricultural programs. [Congressional Research Service, farm bill titles and commodity coverage](https://www.everycrsreport.com/files/2026-09-24_IF12047_f699a37e329990027e1e448d58dc74e09a88b1ba.html)
 
 **2. Livestock-specific insurance**
 
@@ -304,9 +273,7 @@ These include Dairy Revenue Protection, Livestock Gross Margin and Livestock Ris
 
 The 2025 reconciliation legislation also increased crop insurance subsidy rates beginning in crop year 2026.
 
-
 Economic Research Service
-
 
 So the more defensible argument is:
 
@@ -314,7 +281,7 @@ Government support structures influence agricultural production, including anima
 
 We should not pretend every farm receives the same subsidy or that every crop subsidy is exclusively intended to support animal agriculture.
 
-### **C. Externalized costs**
+### Externalized costs
 
 An externality is a cost imposed on others that is not fully reflected in the market transaction.
 
@@ -336,42 +303,25 @@ A 2020 economic review examined antimicrobial use in livestock production and it
 
 The authors modeled the societal costs of resistance attributable to agricultural antimicrobial use and estimated an external cost of approximately $1,500 per kilogram of fluoroquinolones administered in US broiler production in a historical 1999 case study.
 
-This is a specific historical model, not a current universal cost estimate.
+This is a specific historical model, not a current universal cost estimate. [Economic review of livestock antimicrobial resistance](https://pmc.ncbi.nlm.nih.gov/articles/PMC7199423/)
 
-
-pmc.ncbi.nlm.nih.gov
-
-
-A 2024 scoping review of concentrated animal feeding operations in the United States also examined potential public-health impacts associated with waste emissions, including exposure risks for workers and nearby communities.
-
-
-pmc.ncbi.nlm.nih.gov
-
+A 2024 scoping review of concentrated animal feeding operations in the United States also examined potential public-health impacts associated with waste emissions, including exposure risks for workers and nearby communities. [2024 review of CAFO waste emissions and health](https://pubmed.ncbi.nlm.nih.gov/39063493/)
 
 The language of economic efficiency rarely captures all these costs, let alone the interests of the animals themselves.
 
-### **D. Political influence and agricultural lobbying**
-
+### Political influence and agricultural lobbying
 
 [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File%3AUnited_States_Capitol_-_west_front_edit.jpg)
 
 Agricultural policy is influenced by organized interest groups.
 
-The 2024 book *Farmed Out: Agricultural Lobbying in a Polarized Congress* examines how interest groups influence agricultural legislation and how political polarization changes their ability to shape policy.
-
-
-academic.oup.com
-
+The 2024 book *Farmed Out: Agricultural Lobbying in a Polarized Congress* examines how interest groups influence agricultural legislation and how political polarization changes their ability to shape policy. [Farmed Out: Agricultural Lobbying in a Polarized Congress](https://academic.oup.com/book/55139)
 
 A 2018 paper by Levi A. Russell, *Ideology, Electoral Incentives, PAC Contributions, and the Agricultural Act of 2014*, examined political action committee contributions and congressional voting.
 
 It found positive associations between agricultural and environmental PAC contributions and the probability of voting in favor of the Farm Bill.
 
-That finding is an association, not proof that individual contributions caused particular votes.
-
-
-ageconsearch.umn.edu
-
+That finding is an association, not proof that individual contributions caused particular votes. [Russell, study of PAC contributions and the Agricultural Act of 2014](https://www.mercatus.org/research/working-papers/ideology-electoral-incentives-pac-contributions-and-agricultural-act-2014)
 
 The institutional question is:
 
@@ -381,7 +331,7 @@ Animal agriculture has organized commercial stakeholders. Individual animals do 
 
 That is a significant structural asymmetry.
 
-## **3. Education: teaching exploitation as ordinary life**
+## Education: teaching exploitation as ordinary life
 
 Particularly important for long-term cultural normalization
 
@@ -391,7 +341,7 @@ They also teach children how to categorize the world.
 
 This includes how they understand other animals.
 
-### **A. Primary school textbooks**
+### Primary school textbooks
 
 One of our strongest sources is Rui Pedro Fonseca's 2022 paper:
 
@@ -409,11 +359,7 @@ The findings were particularly revealing:
 - Companion animals were much more frequently described as affectionate, playful and worthy of protection.
 - Slaughter and animal suffering were generally absent from the depictions examined.
 
-The study recorded 352 mentions of animals as consumables, resources or economic goods in its food-related analysis.
-
-
-Journal of Agricultural and Environmental Ethics+1
-
+The study recorded 352 mentions of animals as consumables, resources or economic goods in its food-related analysis. [Fonseca, study of school textbooks](https://doi.org/10.1007/s10806-022-09887-2)
 
 9
 
@@ -421,7 +367,7 @@ The study is limited to its sample of Portuguese textbooks published between 201
 
 But it provides a concrete example of how educational material can normalize an animal hierarchy.
 
-### **B. Children and the origin of meat**
+### Children and the origin of meat
 
 A 2021 study in the *Journal of Environmental Psychology*, *Children Are Unsuspecting Meat Eaters*, examined children aged four to seven in the United States.
 
@@ -429,16 +375,13 @@ It found:
 
 - Children frequently struggled to identify the animal origins of foods.
 - 41% of children said bacon came from a plant.
-- Most six- and seven-year-olds classified chickens, cows and pigs as animals that were not okay to eat.
-
-
-sciencedirect.com
+- Most six- and seven-year-olds classified chickens, cows and pigs as animals that were not okay to eat. [“Children Are Unsuspecting Meat Eaters”](https://www.sciencedirect.com/science/article/pii/S0272494421001584)
 
 This is especially interesting because it demonstrates a disconnect between recognition of living animals and recognition of animal-derived food.
 
 Children can recognize a pig as an animal without necessarily understanding that pork comes from that individual.
 
-### **C. Educational terminology audit**
+### Educational terminology audit
 
 | Educational expression | What it can normalize                                                  |
 | ---------------------- | ---------------------------------------------------------------------- |
@@ -459,7 +402,7 @@ A schoolbook does not need to become a vegan activist publication to avoid these
 
 It can teach accurate biological information, describe the origins of food, acknowledge the interests of animals and present plant-based alternatives without treating exploitation as an unquestioned necessity.
 
-### **D. The hidden curriculum**
+### The hidden curriculum
 
 The hidden curriculum is the set of assumptions, norms and expectations communicated through educational environments beyond the explicit lesson objectives.
 
@@ -477,7 +420,7 @@ The important research question is not whether every teacher consciously promote
 
 It is whether the educational environment repeatedly communicates the same hierarchy.
 
-## **4. Science and medicine: institutionalizing the use of animals**
+## Science and medicine: institutionalizing the use of animals
 
 Major institutional category
 
@@ -489,7 +432,7 @@ Some of these terms are technically accurate.
 
 But the ethical question remains: what gives an institution the authority to use an individual animal for human research objectives?
 
-### **A. The Three Rs**
+### The Three Rs
 
 The widely recognized framework for animal experimentation is:
 
@@ -501,11 +444,7 @@ The framework originated with Russell and Burch's 1959 *The Principles of Humane
 
 A 2024 article in the *AMA Journal of Ethics*, by Rebecca Critser and Paul Locke, examines the continuing relevance and limitations of the Three Rs.
 
-It notes that the framework has become central to scientific research and many regulatory systems, while debate continues over whether the original formulation is sufficient.
-
-
-American Medical Association+1
-
+It notes that the framework has become central to scientific research and many regulatory systems, while debate continues over whether the original formulation is sufficient. [AMA Journal of Ethics, “How Should the 3 Rs Be Revised and Why?”](https://journalofethics.ama-assn.org/article/how-should-3-rs-be-revised-and-why/2024-09)
 
 **The important ethical distinction**
 
@@ -517,7 +456,7 @@ Replacement is particularly significant because it asks whether animal use can b
 
 From an animal-liberation perspective, reducing the number of individuals exploited is not the same as ending exploitation.
 
-### **B. The research vocabulary**
+### The research vocabulary
 
 | Scientific expression | What to investigate                                                                |
 | --------------------- | ---------------------------------------------------------------------------------- |
@@ -536,7 +475,7 @@ From an animal-liberation perspective, reducing the number of individuals exploi
 | Reduction             | Using fewer animals                                                                |
 | Refinement            | Modifying procedures to reduce suffering                                           |
 
-### **C. Research ethics and legal exemptions**
+### Research ethics and legal exemptions
 
 The US Animal Welfare Act's exclusions for research-bred mice and rats and certain birds are particularly important here.
 
@@ -546,11 +485,9 @@ This does not mean that no oversight exists. Other federal policies and institut
 
 But it demonstrates why the exact statutory definition matters.
 
-
 National Agricultural Library
 
-
-### **D. What science should be investigating**
+### What science should be investigating
 
 There is also an important positive direction.
 
@@ -566,7 +503,7 @@ Scientific progress can reduce or eliminate animal experimentation through:
 
 The ethical question should include whether a scientifically valid alternative exists, rather than automatically assuming animal experimentation is the default.
 
-## **5. Universities: the relationship between research, funding and industry**
+## Universities: the relationship between research, funding and industry
 
 This is one of the more politically sensitive sections, but it deserves examination.
 
@@ -576,7 +513,7 @@ They also receive funding from governments, private companies, foundations and c
 
 When an industry funds research into its own practices, potential conflicts of interest deserve scrutiny.
 
-### **A. A documented case study**
+### A documented case study
 
 In 2024, Viveca Morris and Jennifer Jacquet published:
 
@@ -591,21 +528,17 @@ The authors examined funding relationships, research, public relations, academic
 
 They argued that these relationships helped animal agriculture industry interests influence public discussion and climate policy.
 
-
 Springer Nature Link
-
 
 The paper includes detailed documentation of industry funding and professional relationships involving particular researchers and organizations.
 
-
 Springer Nature Link
-
 
 This is a specific investigative study, not evidence that all agricultural research is compromised or that every industry-funded scientist is dishonest.
 
 That distinction is essential.
 
-### **B. Institutional terminology**
+### Institutional terminology
 
 | Expression                | Question to ask                                               |
 | ------------------------- | ------------------------------------------------------------- |
@@ -626,7 +559,7 @@ One of the most important principles here is:
 
 We should evaluate the actual methodology, data, disclosures and claims rather than dismissing research solely because of its funding source.
 
-## **6. Religion: institutions, dietary laws and moral authority**
+## Religion: institutions, dietary laws and moral authority
 
 Religion deserves its own institutional analysis.
 
@@ -645,17 +578,13 @@ Religious organizations influence how people understand:
 
 But religious traditions are internally diverse, and we must not pretend they all share one position.
 
-### **A. Religious dietary classification**
+### Religious dietary classification
 
 David M. Freidenreich's chapter *Dietary Law*, in the *Oxford Handbook of the Abrahamic Religions*, examines Jewish, Christian and Islamic dietary rules.
 
 It discusses how religious systems classify animal species, blood, meat, dairy and other food categories.
 
-An important conclusion is that the traditions have diverse rules and histories, and should not simply be treated as one unified dietary system.
-
-
-academic.oup.com
-
+An important conclusion is that the traditions have diverse rules and histories, and should not simply be treated as one unified dietary system. [Kemmerer, Animals and World Religions](https://academic.oup.com/book/5852)
 
 | Religious tradition   | Institutional questions to examine                                                          |
 | --------------------- | ------------------------------------------------------------------------------------------- |
@@ -667,13 +596,9 @@ academic.oup.com
 | Buddhism              | Compassion, non-harming and differences in dietary practice                                 |
 | Indigenous traditions | Diverse relationships involving kinship, reciprocity, hunting and ecological responsibility |
 
-Lisa Kemmerer's *Animals and World Religions* is a particularly useful reference because it examines animal-friendly teachings across Indigenous, Vedic, Hindu, Jain, Buddhist, Daoist, Confucian, Jewish, Christian and Islamic traditions.
+Lisa Kemmerer's *Animals and World Religions* is a particularly useful reference because it examines animal-friendly teachings across Indigenous, Vedic, Hindu, Jain, Buddhist, Daoist, Confucian, Jewish, Christian and Islamic traditions. [Kemmerer, Animals and World Religions](https://academic.oup.com/book/5852)
 
-
-academic.oup.com
-
-
-### **B. The language of religious permission**
+### The language of religious permission
 
 Expressions to investigate:
 
@@ -698,7 +623,7 @@ Likewise, religious traditions can provide powerful arguments for compassion and
 
 We should investigate both.
 
-## **7. Government procurement: institutional demand becomes ordinary consumption**
+## Government procurement: institutional demand becomes ordinary consumption
 
 This is one of the most overlooked parts of the architecture.
 
@@ -706,17 +631,13 @@ Governments do not merely regulate food production.
 
 They also purchase food and establish procurement systems.
 
-### **A. School meal programs in the United States**
+### School meal programs in the United States
 
 The November 2026 Congressional Research Service report on school meals documents how federal nutrition assistance operates.
 
 The National School Lunch Program and related programs receive support through cash reimbursements and USDA-purchased foods, known as USDA Foods.
 
-USDA purchases commodities and distributes them through state agencies to participating schools and institutions.
-
-
-everycrsreport.com+1
-
+USDA purchases commodities and distributes them through state agencies to participating schools and institutions. [Congressional Research Service, federal school meal programmes](https://www.everycrsreport.com/files/2026-11-20_R46234_17f007204f16d6cbcb26d825587a95a5d25738a1.pdf#page=32)
 
 The report also describes nutrition standards that include:
 
@@ -724,10 +645,7 @@ The report also describes nutrition standards that include:
 - Vegetables.
 - Grains.
 - Meats/meat alternates.
-- Fluid milk.
-
-
-everycrsreport.com
+- Fluid milk. [Congressional Research Service, federal school meal programmes](https://www.everycrsreport.com/files/2026-11-20_R46234_17f007204f16d6cbcb26d825587a95a5d25738a1.pdf#page=32)
 
 This is an example of how public institutions establish recurring food demand.
 
@@ -735,7 +653,7 @@ It is important not to misrepresent the program: the category *meats/meat altern
 
 Nevertheless, the institutional structure deserves examination.
 
-### **B. Institutional terminology**
+### Institutional terminology
 
 | Term                    | Why it matters                                     |
 | ----------------------- | -------------------------------------------------- |
@@ -754,7 +672,7 @@ The ethical question is:
 
 Why should animal-derived foods be the default institutional assumption, and how much flexibility exists to make plant-based foods the normal option?
 
-### **C. The broader procurement system**
+### The broader procurement system
 
 The same investigation should be applied to:
 
@@ -772,7 +690,7 @@ We should distinguish actual legal requirements from procurement habits and orga
 
 A purchasing policy can normalize animal-derived food without explicitly requiring it.
 
-## **8. Institutional speciesist language dictionary**
+## Institutional speciesist language dictionary
 
 This is the practical terminology expansion for Volume IV.
 
@@ -809,11 +727,11 @@ NEW ENTRIES · ORGANIZATIONAL, LEGAL, ECONOMIC AND GOVERNMENT LANGUAGE
 | Ethical sourcing         | SEL          | May leave exploitation unexamined                                   |
 | Responsible production   | SEL          | Defines responsibility within a production system                   |
 
-## **9. The architecture: how speciesism reproduces itself**
+## The architecture: how speciesism reproduces itself
 
 Here is the complete conceptual model emerging from our four research volumes.
 
-## **The institutional reproduction cycle**
+## The institutional reproduction cycle
 
 **1. Human supremacy beliefs**
 
@@ -855,7 +773,7 @@ Institutional structures reproduce the assumptions that made the practices seem 
 
 And the cycle continues.
 
-## **10. What an institutional speciesism audit should ask**
+## Assessing institutional practices
 
 These questions can guide research into any organization.
 
@@ -897,7 +815,7 @@ These questions can guide research into any organization.
 24\. Which individuals bear the consequences?\
 25\. What would the institution look like if animals' interests were considered independently of human profit?
 
-## **11. Research bibliography — Volume IV**
+## References and further reading
 
 These are the principal references worth retaining.
 
