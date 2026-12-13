@@ -10,7 +10,7 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-## Related core concepts
+## Related concepts
 
 - [Animal sanctuaries](/animal-sanctuaries)
 - [Animal sentience](/animal-sentience)
@@ -20,24 +20,11 @@ citations_status: partially-verified
 - [Equal consideration of interests](/animal-ethics#equal-consideration-of-interests)
 - [Necessity in animal ethics](/animal-ethics#necessity-and-preference)
 
-NUTRITION · FOOD · INGREDIENTS · CLOTHING · COSMETICS · MEDICINE · TECHNOLOGY · RESCUE · ETHICAL CONSUMPTION
+Vegan living applies the principle of non-exploitation to everyday decisions. It includes food and clothing, the use of animals in testing and entertainment, care for animals who depend on humans, and choices about products and services. Practical decisions depend on what a practice involves and what alternatives are available.
 
-The previous ten volumes examined the history, philosophy, psychology, science, language and institutions surrounding animal exploitation.
+## Establishing the practical foundation
 
-This volume addresses how we apply the principle of non-exploitation in everyday life.
-
-It is intended to serve two audiences:
-
-- People who have recently committed to veganism and are learning its practical implications.
-- Experienced vegans who want to investigate overlooked forms of animal exploitation and improve their ethical consistency.
-
-The foundational distinction remains:
-
-**Veganism is not a collection of foods, a shopping list, a health program or a particular aesthetic. It is an ethical principle from which practical decisions follow.**
-
-## **Part I — Establishing the practical foundation**
-
-## **1. What veganism encompasses**
+## What veganism encompasses
 
 | Domain             | Practical application                                                                     |
 | ------------------ | ----------------------------------------------------------------------------------------- |
@@ -59,59 +46,49 @@ These applications are not independent ethical philosophies.
 
 They follow from the same central question: **Are other animals being exploited for human purposes?**
 
-## **2. The practical decision hierarchy**
+## The practical decision hierarchy
 
-## **1.**
+### Identify the involvement
 
-**Identify the involvement**\
 Determine whether animals are used in the product, process or activity.
 
-## **2.**
+### Establish the facts
 
-**Establish the facts**\
 Distinguish verified animal involvement from assumptions about ingredients or manufacturers.
 
-## **3.**
+### Examine necessity
 
-**Examine necessity**\
 Determine whether the involvement is essential or merely convenient, familiar or enjoyable.
 
-## **4.**
+### Investigate alternatives
 
-**Investigate alternatives**\
 Identify suitable non-exploitative options.
 
-## **5.**
+### Make the ethical decision
 
-**Make the ethical decision**\
 Reject avoidable exploitation and address unavoidable involvement responsibly.
 
-## **6.**
+### Reevaluate over time
 
-**Reevaluate over time**\
 Circumstances, products, technologies and available alternatives can change.
 
 The objective is informed ethical consistency, not an obsessive search for imaginary contamination or unsupported claims about every product.
 
-## **Part II — Comprehensive human nutrition**
+## Comprehensive human nutrition
 
-## **3. The scientific foundation**
+## The scientific foundation
 
 The nutritional evidence supports this formulation:
 
 **An appropriately planned vegan diet can meet adult human nutritional requirements without consuming animal-derived foods.**
 
-The Academy of Nutrition and Dietetics' 2025 position paper supports the nutritional adequacy and potential health benefits of appropriately planned vegetarian and vegan dietary patterns in nonpregnant, nonlactating adults.
-
-
-sciencedirect.com+1
-
+The Academy of Nutrition and Dietetics' 2025 position paper supports the nutritional adequacy and potential health benefits of appropriately planned vegetarian and vegan dietary patterns in nonpregnant, nonlactating adults. [Academy of Nutrition and Dietetics, 2025 position paper](https://www.sciencedirect.com/science/article/pii/S2212267225000425)
 
 This is more scientifically precise than claiming that every essential nutrient occurs naturally in plants.
 
 Non-animal nutritional sources also include microorganisms, algae, fungi, fortified foods, minerals and supplements.
 
-## **4. Protein and the nine essential amino acids**
+## Protein and the nine essential amino acids
 
 Protein is composed of amino acids. The human body requires dietary sources of nine essential amino acids because it cannot synthesize sufficient amounts of them.
 
@@ -133,13 +110,13 @@ The term *incomplete protein* is frequently misunderstood. A food having a relat
 
 A varied diet containing sufficient energy and protein can provide complementary amino-acid profiles across the day.
 
-### **Conditionally essential amino acids**
+### Conditionally essential amino acids
 
 These include arginine, cysteine, glutamine, glycine, proline and tyrosine under particular physiological circumstances.
 
 Requirements can change with growth, illness, injury, metabolic disorders and other conditions.
 
-### **Practical protein sources**
+### Practical protein sources
 
 | Food                          | Approximate protein |
 | ----------------------------- | ------------------- |
@@ -157,9 +134,9 @@ Requirements can change with growth, illness, injury, metabolic disorders and ot
 
 These are rounded illustrative values. Actual protein content varies with preparation, water content, variety and manufacturer.
 
-### **Adult protein reference calculator**
+### Adult protein reference calculator
 
-## **Daily protein planning**
+## Daily protein planning
 
 Body weight
 
@@ -177,13 +154,13 @@ Planning target
 
 Estimated daily protein
 
-## **58 g**
+## 58 g
 
 Calculated from 72.6 kg body weight. These are educational planning targets, not personalized prescriptions. Medical conditions, age, activity and pregnancy can affect requirements.
 
 The important distinction is that muscle growth, tissue maintenance and recovery require appropriate nutrients—not specifically animal flesh.
 
-## **5. Essential fatty acids**
+## Essential fatty acids
 
 There are two conventionally recognized essential fatty acids in human nutrition.
 
@@ -199,13 +176,13 @@ Humans can convert ALA into EPA and DHA, but conversion is limited and varies be
 
 Algae-derived supplements provide a direct non-animal source of DHA and, in some formulations, EPA.
 
-### **Practical implementation**
+### Practical implementation
 
 Regularly consume appropriate sources of ALA, and consider algae-derived DHA/EPA according to individual requirements, particularly during pregnancy and breastfeeding.
 
 Fish oil is not the only possible source of these fatty acids.
 
-## **6. All thirteen vitamins**
+## All thirteen vitamins
 
 | Vitamin                           | Non-animal sources                                       | Important considerations                                                |
 | --------------------------------- | -------------------------------------------------------- | ----------------------------------------------------------------------- |
@@ -225,34 +202,29 @@ Fish oil is not the only possible source of these fatty acids.
 
 The NIH maintains detailed nutrient recommendations, including recommended dietary allowances, adequate intakes and upper limits.
 
-
 Nutrient Recommendations and Databases
 
+## Vitamin B12: the non-negotiable nutritional requirement
 
-## **7. Vitamin B12: the non-negotiable nutritional requirement**
+## Vitamin B12
 
-## **Vitamin B12**
-
-## **2.4 mcg/day**
+## 2.4 mcg/day
 
 US recommended dietary allowance for most adults. Supplement doses are often higher because absorption varies with dose and frequency.
 
 **The Vegan Society's general adult supplementation options**
 
-## **10 mcg**
+## 10 mcg
 
 At least this amount daily
 
 OR
 
-## **2,000 mcg**
+## 2,000 mcg
 
 At least this amount weekly
 
-A carefully planned fortified-food strategy is another option.
-
-
-Vitamin B12+2
+A carefully planned fortified-food strategy is another option. [NIH Office of Dietary Supplements, vitamin B12](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/)
 
 B12 is produced by certain microorganisms. Animals are not its original biological source.
 
@@ -273,7 +245,7 @@ Anyone with suspected deficiency, absorption disorders or prolonged inadequate i
 
 **Vitamin B12 supplementation is not a compromise of veganism. It is responsible nutritional planning.**
 
-## **8. Essential minerals**
+## Essential minerals
 
 | Mineral    | Important non-animal sources                                           |
 | ---------- | ---------------------------------------------------------------------- |
@@ -291,14 +263,14 @@ Anyone with suspected deficiency, absorption disorders or prolonged inadequate i
 | Selenium   | Grains, legumes, nuts and other foods, depending on growing conditions |
 | Molybdenum | Legumes, grains, nuts                                                  |
 
-### **Additional clarifications**
+### Additional clarifications
 
 - Sulfur is supplied through sulfur-containing amino acids.
 - Cobalt is a component of vitamin B12, rather than a separately established human dietary requirement.
 - Chromium's essentiality in human nutrition remains disputed.
 - Fluoride can have dental-health benefits but is not generally classified as essential for normal human growth and development.
 
-### **Iron**
+### Iron
 
 Plant-derived iron is nonheme iron, whose absorption is influenced by the composition of a meal.
 
@@ -306,11 +278,9 @@ Vitamin C can improve its absorption. Tea and coffee consumed with meals can red
 
 Legumes, tofu, seeds and fortified foods can contribute meaningful amounts of iron. People with diagnosed anemia or unusually high iron requirements should receive individualized advice.
 
-
 The Vegan Society
 
-
-### **Iodine**
+### Iodine
 
 Iodine deserves particular attention because many plant-based milks are not iodine-fortified.
 
@@ -318,11 +288,9 @@ Iodized salt can provide a reliable source, but ordinary sea salt, Himalayan sal
 
 Seaweed iodine concentrations can vary substantially, and some kelp products provide excessive amounts.
 
-
 The Vegan Society
 
-
-### **Calcium**
+### Calcium
 
 Fortified plant milk and calcium-set tofu can provide substantial calcium.
 
@@ -330,7 +298,7 @@ However, calcium absorption differs among foods. Spinach, for example, contains 
 
 A variety of calcium sources is preferable to relying on a single vegetable.
 
-## **9. Adult nutrient reference values**
+## Adult nutrient reference values
 
 The following are selected US dietary reference values for generally healthy adults aged 19–50.
 
@@ -354,11 +322,9 @@ Some values are adequate intakes rather than RDAs. Iron and zinc absorption can 
 
 Source: US National Academies Dietary Reference Intakes, accessible through the NIH nutrient recommendation database.
 
-
 Nutrient Recommendations and Databases
 
-
-## **10. Choline, carbohydrates, fiber and water**
+## Choline, carbohydrates, fiber and water
 
 Choline is an essential nutrient distinct from vitamins and minerals in the conventional classification.
 
@@ -383,7 +349,7 @@ The eight fiber categories identified in our earlier *Becoming Vegan* reference 
 
 Water is also essential. Fluid requirements vary with activity, temperature, dietary composition, illness and physiological circumstances.
 
-## **11. Beyond established essential nutrients**
+## Beyond established essential nutrients
 
 A recurring anti-vegan argument involves compounds that are abundant in animal-derived foods but are not universally required dietary constituents for healthy adults.
 
@@ -401,7 +367,7 @@ The existence of a potential benefit from a supplement does not automatically ma
 
 Likewise, a compound being present in animal flesh does not establish that animal flesh is its only possible source.
 
-## **12. Life-stage nutrition**
+## Life-stage nutrition
 
 The requirements of a healthy adult cannot simply be applied to every infant, child, pregnant person or older adult.
 
@@ -416,23 +382,15 @@ The requirements of a healthy adult cannot simply be applied to every infant, ch
 | Athletic training          | Energy availability, protein, carbohydrates, iron and recovery                                     |
 | Medical conditions         | Individualized nutritional and medical requirements                                                |
 
-The 2025 ESPGHAN position paper on vegan diets in children emphasizes nutritional supervision and the limitations of the available pediatric evidence. NIH guidance likewise identifies nutrients requiring special attention during vegan pregnancy.
+The 2025 ESPGHAN position paper on vegan diets in children emphasizes nutritional supervision and the limitations of the available pediatric evidence. NIH guidance likewise identifies nutrients requiring special attention during vegan pregnancy. [ESPGHAN position paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12580465/) · [NIH Office of Dietary Supplements, pregnancy guidance](https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/)
 
-
-pmc.ncbi.nlm.nih.gov+1
-
-
-**Never substitute ordinary plant milk or homemade formula for appropriate infant formula.** CDC guidance identifies human milk or infant formula as the primary nutritional source through the first year of life.
-
-
-CDC+1
-
+**Never substitute ordinary plant milk or homemade formula for appropriate infant formula.** CDC guidance identifies human milk or infant formula as the primary nutritional source through the first year of life. [CDC, choosing an infant formula](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/choosing-a-formula.html)
 
 These are practical responsibilities, not arguments for abandoning veganism.
 
-## **Part III — Food purchasing, preparation and ingredients**
+## Food purchasing, preparation and ingredients
 
-## **13. Building an ordinary plant-based kitchen**
+## Building an ordinary plant-based kitchen
 
 Veganism does not require expensive imitation meats, premium organic products or specialty grocery stores.
 
@@ -472,11 +430,11 @@ Appropriate plant milks, fortified cereals and other verified products
 
 Frozen vegetables, canned beans, dried grains and ordinary seasonings are particularly useful when affordability, convenience or shelf life matters.
 
-## **14. A practical meal-building system**
+## A practical meal-building system
 
 Rather than memorizing hundreds of recipes, learn how to assemble meals from complementary components.
 
-## **Build a plant-based meal**
+## Build a plant-based meal
 
 Energy-rich baseRice
 
@@ -494,7 +452,7 @@ Rice with black beans, broccoli and garlic and smoked paprika.
 
 Meal inspiration, not a complete daily nutritional assessment.
 
-## **15. Culinary substitutions**
+## Culinary substitutions
 
 Animal-derived ingredients often serve particular culinary functions rather than being indispensable ingredients.
 
@@ -517,7 +475,7 @@ The alternative should be chosen according to the function required by the recip
 
 For example, agar does not behave identically to gelatin, and flaxseed is not a suitable substitute for every function performed by eggs.
 
-## **16. Food labeling and ingredient awareness**
+## Food labeling and ingredient awareness
 
 Three levels of investigation are useful.
 
@@ -527,7 +485,7 @@ Three levels of investigation are useful.
 | Processing           | Were animal-derived clarifiers, filters, enzymes or manufacturing aids used?              |
 | Testing and sourcing | Does the product involve animal experimentation or other exploitative production methods? |
 
-### **Definitely animal-derived in their conventional forms**
+### Definitely animal-derived in their conventional forms
 
 | Ingredient                   | Origin                   |
 | ---------------------------- | ------------------------ |
@@ -546,7 +504,7 @@ Three levels of investigation are useful.
 | Bone phosphate, E542         | Animal bones             |
 | Animal rennet                | Animal-derived enzymes   |
 
-### **Ingredients requiring source verification**
+### Ingredients requiring source verification
 
 | Ingredient                       | Why verification matters                                            |
 | -------------------------------- | ------------------------------------------------------------------- |
@@ -569,7 +527,7 @@ Three levels of investigation are useful.
 
 The source, manufacturing process and formulation determine the answer.
 
-## **17. Cross-contact versus intentional ingredients**
+## Cross-contact versus intentional ingredients
 
 Many products contain advisory statements such as:
 
@@ -580,11 +538,7 @@ Many products contain advisory statements such as:
 
 These are ordinarily warnings about potential unintended allergen cross-contact, not declarations that milk or eggs were intentionally added.
 
-The FDA distinguishes mandatory major-allergen ingredient labeling from voluntary advisory statements concerning possible cross-contact.
-
-
-FDA+1
-
+The FDA distinguishes mandatory major-allergen ingredient labeling from voluntary advisory statements concerning possible cross-contact. [FDA, food allergen labelling](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies)
 
 | Label statement                        | Interpretation                                              |
 | -------------------------------------- | ----------------------------------------------------------- |
@@ -601,9 +555,9 @@ Shared-equipment concerns can be relevant to purchasing decisions, but possible 
 
 For anyone with a food allergy, vegan labeling is not a substitute for allergy-specific safety information.
 
-## **Part IV — Hidden processing methods**
+## Hidden processing methods
 
-## **18. Sugar and bone char**
+## Sugar and bone char
 
 Refined cane sugar can sometimes be processed using bone char, a filtration material produced from animal bones.
 
@@ -622,13 +576,9 @@ Beet sugar, unrefined sugars and verified bone-char-free cane sugar provide alte
 | Molasses                        | Verify source and processing if uncertain.                                                             |
 | Conventional refined cane sugar | May require manufacturer verification.                                                                 |
 
-Vegan Action's certification standard specifically addresses bone-char filtration and requires relevant manufacturer documentation.
+Vegan Action's certification standard specifically addresses bone-char filtration and requires relevant manufacturer documentation. [Vegan Action certification standards](https://vegan.org/certification)
 
-
-Vegan Action+1
-
-
-## **19. Alcoholic beverages and clarifying agents**
+## Alcoholic beverages and clarifying agents
 
 Wine, beer and other beverages can be processed with substances used to remove suspended particles or modify clarity.
 
@@ -647,11 +597,7 @@ An alcoholic beverage may contain no recognizable animal ingredient on its final
 
 [**Barnivore**](https://www.barnivore.com/) is a searchable resource for investigating beer, wine and liquor producers. Information can change, so direct manufacturer confirmation is preferable where an entry is outdated.
 
-
-barnivore.com
-
-
-## **20. Fruit coatings, bananas and overlooked processing**
+## Fruit coatings, bananas and overlooked processing
 
 Produce can be treated with waxes or coatings to influence appearance, moisture retention and shelf life.
 
@@ -659,7 +605,7 @@ Potential materials include beeswax, shellac, carnauba wax and other non-animal 
 
 Chitosan can also be produced from crustacean shells or fungal sources.
 
-### **The banana controversy**
+### The banana controversy
 
 The fact that researchers or manufacturers have developed chitosan-based fruit coatings does not establish that every commercially sold banana has been treated with animal-derived chitosan.
 
@@ -674,7 +620,7 @@ The same evidentiary standard should apply to toilet paper, adhesives, plastics,
 
 **Investigate actual involvement rather than treating theoretical possibilities as verified facts.**
 
-## **21. Palm oil**
+## Palm oil
 
 Palm oil is plant-derived.
 
@@ -692,9 +638,9 @@ These concerns can be substantial, but they do not make palm oil an animal-deriv
 
 Environmental responsibility and animal non-exploitation can reinforce one another without being identical principles.
 
-## **Part V — Clothing, footwear and accessories**
+## Clothing, footwear and accessories
 
-## **22. The textile reference**
+## The textile reference
 
 | Material         | Conventional classification                            | Alternatives                                    |
 | ---------------- | ------------------------------------------------------ | ----------------------------------------------- |
@@ -713,7 +659,7 @@ Environmental responsibility and animal non-exploitation can reinforce one anoth
 | Horn buttons     | Animal horn                                            | Wood, metal, plant-derived or synthetic buttons |
 | Bone accessories | Animal bone                                            | Wood, ceramic, metal                            |
 
-### **Check the complete product**
+### Check the complete product
 
 A cotton jacket can still contain leather patches, horn buttons or down insulation.
 
@@ -723,7 +669,7 @@ A non-leather handbag can contain animal-derived decorative elements.
 
 The appropriate question concerns the entire product rather than merely its primary material.
 
-### **Textile terminology myths**
+### Textile terminology myths
 
 | Term          | What it actually describes                                   |
 | ------------- | ------------------------------------------------------------ |
@@ -736,33 +682,29 @@ The appropriate question concerns the entire product rather than merely its prim
 
 A non-animal material is not automatically environmentally perfect. That is another important research question, but environmental shortcomings do not automatically make animal skin ethically preferable.
 
-## **Part VI — Cosmetics, hygiene and household products**
+## Cosmetics, hygiene and household products
 
-## **23. Vegan versus cruelty-free**
+## Vegan versus cruelty-free
 
 This is one of the most important practical distinctions.
 
-## **Animal-free ingredients**
+## Animal-free ingredients
 
 No animal-derived substances in the formulation.
 
 Does not independently establish absence of animal testing.
 
-## **Cruelty-free claim**
+## Cruelty-free claim
 
 Usually concerns a particular animal-testing policy.
 
 Does not independently establish animal-free ingredients.
 
-US cosmetics law does not give the terms *cruelty-free* and *not tested on animals* specific federal legal definitions. Manufacturers can use these claims differently.
-
-
-FDA+1
-
+US cosmetics law does not give the terms *cruelty-free* and *not tested on animals* specific federal legal definitions. Manufacturers can use these claims differently. [FDA, cruelty-free cosmetics claims](https://www.fda.gov/cosmetics/cosmetics-labeling-claims/cruelty-freenot-tested-animals)
 
 Investigate both the formulation and animal-testing history.
 
-## **24. Everyday personal-care inventory**
+## Everyday personal-care inventory
 
 | Product         | What to investigate                            |
 | --------------- | ---------------------------------------------- |
@@ -785,7 +727,7 @@ Investigate both the formulation and animal-testing history.
 
 The absence of an ingredient from this table does not establish that a particular product is suitable.
 
-## **25. Household goods**
+## Household goods
 
 | Product               | Potential involvement                                         |
 | --------------------- | ------------------------------------------------------------- |
@@ -806,9 +748,9 @@ A practical approach is to verify the products you routinely purchase, then main
 
 There is no need to discard every object in a household merely because its complete manufacturing history is uncertain.
 
-## **Part VII — Certifications and product verification**
+## Certifications and product verification
 
-## **26. Understanding certification standards**
+## Understanding certification standards
 
 Certification can make purchasing decisions easier, but different organizations evaluate different criteria.
 
@@ -825,15 +767,11 @@ Certification can make purchasing decisions easier, but different organizations 
 | Kosher                            | Jewish dietary requirements, not veganism                                  |
 | Environmental certification       | Specified environmental standards, not necessarily animal non-exploitation |
 
-The Vegan Society's trademark standards and Vegan Action's certification requirements address both ingredients and specified testing activities. Leaping Bunny uses a fixed animal-testing cut-off date and supplier monitoring requirements.
-
-
-The Vegan Society+2
-
+The Vegan Society's trademark standards and Vegan Action's certification requirements address both ingredients and specified testing activities. Leaping Bunny uses a fixed animal-testing cut-off date and supplier monitoring requirements. [Vegan Society trademark standards](https://www.vegansociety.com/trademark/vegan-trademark-standards) · [Vegan Action standards](https://vegan.org/certification) · [Leaping Bunny standard](https://www.leapingbunny.org/Web/content/standard.aspx)
 
 An important distinction: a certification applying to a particular product does not necessarily establish that every product made by the company, or every activity of its parent corporation, is consistent with veganism.
 
-## **27. Contacting manufacturers**
+## Contacting manufacturers
 
 When product information is insufficient, direct questions are preferable to vague inquiries about whether a product is ethical.
 
@@ -857,15 +795,15 @@ Keep a record of the manufacturer's response and the date it was received.
 
 A formula or supplier can change, so an answer from several years ago should not automatically be treated as permanent verification.
 
-## **Part VIII — Medicine, supplements and technology**
+## Medicine, supplements and technology
 
-## **28. Necessary medications**
+## Necessary medications
 
 The ethical objective of ending animal experimentation should never be used to pressure someone into foregoing medically necessary treatment.
 
 Possible animal involvement in medication includes gelatin capsules, lactose excipients, lanolin-derived vitamin D3, animal-derived biological substances and historical or contemporary animal testing.
 
-### **Practical medication assessment**
+### Practical medication assessment
 
 | Step           | Action                                                                          |
 | -------------- | ------------------------------------------------------------------------------- |
@@ -878,17 +816,13 @@ Possible animal involvement in medication includes gelatin capsules, lactose exc
 
 [DailyMed](https://dailymed.nlm.nih.gov/dailymed/) provides US drug-labeling information, including inactive ingredients for many products.
 
-The Vegan Society also provides guidance on requesting suitable medication alternatives.
-
-
-FDA+1
-
+The Vegan Society also provides guidance on requesting suitable medication alternatives. [FDA, Drug Facts label](https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-drug-facts-label) · [The Vegan Society, medication guidance](https://www.vegansociety.com/resources/nutrition-and-health/medications)
 
 Different formulations of the same medication can contain different inactive ingredients.
 
 However, changing formulations is not always medically appropriate, particularly where absorption, dosage, allergies or delivery mechanisms matter.
 
-## **29. Supplements and capsule materials**
+## Supplements and capsule materials
 
 | Supplement or ingredient | What to verify                                                       |
 | ------------------------ | -------------------------------------------------------------------- |
@@ -910,7 +844,7 @@ A supplement's capsule being vegan does not establish that the contents are vega
 
 Conversely, a nutrient commonly associated with animals does not mean every supplement containing that nutrient was derived from animals.
 
-## **30. Technology and infrastructure**
+## Technology and infrastructure
 
 Electronics, vehicles, construction materials and manufacturing systems can involve complex supply chains.
 
@@ -918,7 +852,7 @@ Animal-derived substances may occur in certain lubricants, adhesives, industrial
 
 But possible animal involvement should not be confused with verified animal involvement in every product.
 
-### **The technology framework**
+### The technology framework
 
 | Type of involvement                          | Practical response                                                    |
 | -------------------------------------------- | --------------------------------------------------------------------- |
@@ -938,15 +872,15 @@ Nor should technological necessity become a blanket excuse for known, avoidable 
 
 **Using infrastructure within an imperfect society is not an ethical endorsement of every practice used to build that society.**
 
-## **Part IX — Commercial purchasing and plant-based capitalism**
+## Commercial purchasing and plant-based capitalism
 
-## **31. The distinction between products and corporations**
+## The distinction between products and corporations
 
 A product can contain no animal-derived ingredients while being sold by a company that participates extensively in animal exploitation.
 
 The economic relationship requires examination at several levels.
 
-## **Five levels of purchasing assessment**
+## Five levels of purchasing assessment
 
 1\.
 
@@ -982,7 +916,7 @@ The five levels are not economically identical.
 
 Buying a plant-based product from a mixed retailer can increase demand for that particular product while simultaneously generating revenue for the retailer's wider business.
 
-## **32. The purchasing threshold**
+## The purchasing threshold
 
 A practical approach to purchasing:
 
@@ -1000,7 +934,7 @@ It recognizes that someone purchasing rice and beans at their existing grocery s
 
 Corporate ownership, testing history, convenience, alternatives and actual demand signals all deserve consideration.
 
-## **33. Grocery stores versus animal-exploitation-centered businesses**
+## Grocery stores versus animal-exploitation-centered businesses
 
 | Grocery and mixed retail                       | Animal-exploitation-centered restaurants                    |
 | ---------------------------------------------- | ----------------------------------------------------------- |
@@ -1014,9 +948,9 @@ The distinction should not be distorted into an assertion that money somehow sto
 
 Instead, it is an ethical purchasing judgment involving the available alternatives and the nature of the commercial relationship.
 
-## **Part X — Companion animals, rescue and coexistence**
+## Companion animals, rescue and coexistence
 
-## **34. Rescue versus breeding**
+## Rescue versus breeding
 
 Veganism does not require abandoning animals who already exist and depend on human care.
 
@@ -1034,21 +968,17 @@ A rescue animal's care may involve restrictions necessary to protect their healt
 
 These restrictions require ethical examination, but they are not automatically equivalent to maintaining captivity for entertainment or profit.
 
-## **35. Feeding dogs and cats**
+## Feeding dogs and cats
 
 This is a particularly sensitive area because the interests of animals being fed and the animals used to produce their food both matter.
 
-### **Dogs**
+### Dogs
 
 Dogs have nutritional requirements that can potentially be met through properly formulated non-animal diets.
 
 Controlled research and systematic reviews provide some encouraging evidence, although the quality, duration and scope of studies vary.
 
-A 2023 randomized trial, for example, examined healthy adult dogs consuming a formulated plant-based diet over three months. The findings supported comparable maintenance of the studied vitamin D and bone-mineralization outcomes over that period.
-
-
-pubmed.ncbi.nlm.nih.gov
-
+A 2023 randomized trial, for example, examined healthy adult dogs consuming a formulated plant-based diet over three months. The findings supported comparable maintenance of the studied vitamin D and bone-mineralization outcomes over that period. [Randomised trial of vitamin D and bone mineralisation in adult dogs](https://pubmed.ncbi.nlm.nih.gov/37671585/)
 
 That does not establish that every plant-based dog food is complete or appropriate for every dog.
 
@@ -1056,7 +986,7 @@ That does not establish that every plant-based dog food is complete or appropria
 
 Cats have species-specific requirements, including taurine, preformed vitamin A, arachidonic acid, and adequate digestible protein. Suitability depends on the complete formulation and the individual cat. See [plant-based diets for cats](/cat#plant-based-diets) for the research, commercial foods, home-prepared diets, and evidence limitations.
 
-### **The responsible ethical standard**
+### The responsible ethical standard
 
 | Requirement              | Practical implication                                                 |
 | ------------------------ | --------------------------------------------------------------------- |
@@ -1069,8 +999,7 @@ Cats have species-specific requirements, including taurine, preformed vitamin A,
 
 For commercial products, home formulation and veterinary monitoring, see [plant-based diets for cats](/cat#plant-based-diets). Care should protect the animals who depend on us while reducing avoidable exploitation of other animals.
 
-
-## **36. Wildlife encountered at home**
+## Wildlife encountered at home
 
 Animals frequently encountered within human spaces include spiders, moths, flies, beetles, mice, wasps and other individuals.
 
@@ -1091,9 +1020,9 @@ Self-protection and public-health concerns remain legitimate.
 
 The objective is to distinguish actual threats from discomfort, fear or mere inconvenience, and to prefer effective nonlethal methods where available and safe.
 
-## **Part XI — Gifts, secondhand goods and difficult ethical situations**
+## Gifts, secondhand goods and difficult ethical situations
 
-## **37. Gifts containing animal-derived products**
+## Gifts containing animal-derived products
 
 A gift being free does not alter its origin.
 
@@ -1108,7 +1037,7 @@ Practical responses include:
 
 Having someone else make the purchase does not change whether the purchase supports animal exploitation.
 
-## **38. Existing and secondhand animal-derived materials**
+## Existing and secondhand animal-derived materials
 
 This issue requires separating the origin of a product from the consequences of different disposal and acquisition decisions.
 
@@ -1127,7 +1056,7 @@ However, there is disagreement within animal ethics concerning already-existing 
 
 These distinctions should remain explicit rather than being presented as universally settled.
 
-## **39. Backyard eggs and rescued sheep**
+## Backyard eggs and rescued sheep
 
 Two recurring cases illustrate the difference between providing care and claiming entitlement.
 
@@ -1140,9 +1069,9 @@ Two recurring cases illustrate the difference between providing care and claimin
 
 The existence of an unavoidable biological process does not automatically establish a human entitlement to commercialize its outputs.
 
-## **Part XII — Restaurants, travel and accessibility**
+## Restaurants, travel and accessibility
 
-## **40. Eating outside the home**
+## Eating outside the home
 
 Restaurant menus can contain seemingly plant-derived meals prepared with animal-derived ingredients.
 
@@ -1164,7 +1093,7 @@ Common questions include:
 
 When possible, choosing establishments dedicated to vegan food can reduce uncertainty and support businesses built around non-animal products.
 
-## **41. Travel preparation**
+## Travel preparation
 
 A useful travel checklist includes checking food availability, requesting suitable meals in advance, packing appropriate supplements and shelf-stable foods, investigating local ingredient terminology and avoiding exploitative wildlife attractions.
 
@@ -1174,7 +1103,7 @@ However, access, language, illness, unexpected circumstances and transportation 
 
 A planned journey should account for those possibilities.
 
-## **42. Accessibility and genuine barriers**
+## Accessibility and genuine barriers
 
 People may encounter practical barriers involving:
 
@@ -1195,11 +1124,11 @@ An ethical principle can remain valid even when a person's circumstances prevent
 
 The appropriate response is to identify and address barriers rather than either dismissing those barriers or using them to redefine unnecessary exploitation as vegan.
 
-## **Part XIII — The daily-life audit**
+## The daily-life audit
 
 This checklist covers the major practical domains developed throughout this volume.
 
-## **Practical veganism checklist**
+## Practical veganism checklist
 
 0 / 23
 
@@ -1261,10 +1190,9 @@ I use accurate, individual-centered language about animals.
 
 I remain willing to correct misinformation and refine my understanding.
 
-
 This is an educational self-audit, not a test of moral worth or a certification of vegan identity. Circumstances and access require individual consideration.
 
-## **Part XIV — The practical veganism myth dictionary**
+## The practical veganism myth dictionary
 
 | ID     | Myth                                               | Correction                                                                              |
 | ------ | -------------------------------------------------- | --------------------------------------------------------------------------------------- |
@@ -1299,7 +1227,7 @@ This is an educational self-audit, not a test of moral worth or a certification 
 | PRA-29 | Gifts cannot involve exploitation.                 | Another person's purchase can still create demand.                                      |
 | PRA-30 | Buying from a mixed retailer invalidates veganism. | Product demand, corporate revenue and realistic alternatives require separate analysis. |
 
-## **Part XV — Practical research and resource library**
+## Practical research and resource library
 
 **Human nutrition**
 

@@ -10,7 +10,7 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-## Related core concepts
+## Related concepts
 
 - [Species lottery](/species-lottery)
 - [Moral consideration across species](/animal-ethics#conflicts-of-interest-between-animals)
@@ -22,26 +22,11 @@ citations_status: partially-verified
 - [Green, Smith, and Mathur](https://pmc.ncbi.nlm.nih.gov/articles/PMC12376840/) pooled 35 papers, 41 studies and 112 intervention estimates. Their reported average standardized effect was 0.07 (95% CI 0.02–0.12). These are results for measured consumption outcomes.
 - [Zhang et al. (2024)](https://pubmed.ncbi.nlm.nih.gov/38908405/) reported a 43-percentage-point increase in meal selection at the events studied. The [authors’ corrigendum](https://pubmed.ncbi.nlm.nih.gov/42966671/) corrected a carbon unit error. The absolute projected reduction was about 104.4 kg, with the original 104,387 figure expressed in grams.
 
-EDUCATION · ABOLITIONISM · ACTIVISM · MOVEMENT INTEGRITY · SOCIAL CHANGE · INSTITUTIONAL TRANSFORMATION
+Animal liberation advocacy seeks to end the exploitation of other animals. It includes education, public campaigning, institutional change, and support for animals who depend on human care. Evaluating advocacy requires distinguishing attention, knowledge, behaviour, and changes in how institutions treat animals. These measures answer different questions about the effects of a campaign.
 
-This is the final planned research volume of the encyclopedia.
+## Establishing the purpose of advocacy
 
-The previous eleven volumes established the historical, scientific, linguistic, psychological, philosophical and practical foundations of veganism and animal liberation.
-
-This volume addresses what we do with that knowledge.
-
-How do we challenge an injustice that has become culturally normalized? How do we educate people who actively resist education? How do we protect the meaning of veganism while participating in a society built around animal exploitation? How do we measure progress without confusing popularity, engagement or dietary changes with ethical realization?
-
-Most importantly, how do we ensure that the movement remains centered on the animals rather than becoming centered on the comfort, popularity or personal identities of its human participants?
-
-The guiding principle for this volume is:
-
-**The purpose of animal liberation advocacy is not to make exploitation more socially acceptable. It is to challenge and ultimately end the exploitation itself.**
-
-## **Part I — Establishing the purpose of advocacy**
-
-## **1. Education versus conversion**
-
+## Education versus conversion
 
 There is a difference between educating someone about an ethical principle and attempting to produce a particular response from them.
 
@@ -65,9 +50,9 @@ For example:
 - Promoting higher-welfare products may acknowledge suffering without rejecting the underlying exploitation.
 - Promising someone that veganism requires only changing their meals can actively misrepresent the scope of veganism.
 
-### **The division of responsibility**
+### The division of responsibility
 
-## **The educator**
+## The educator
 
 Provide accurate information.
 
@@ -79,7 +64,7 @@ Answer legitimate questions.
 
 Make exploitation visible.
 
-## **The individual**
+## The individual
 
 Examine their existing beliefs.
 
@@ -97,7 +82,7 @@ This does not absolve activists of responsibility for communication quality.
 
 It means activists cannot guarantee another person's ethical commitment and should not confuse that person's refusal to change with proof that the ethical principle was communicated incorrectly.
 
-## **2. The hierarchy of advocacy outcomes**
+## The hierarchy of advocacy outcomes
 
 A significant problem in animal advocacy is treating fundamentally different outcomes as though they measure the same thing.
 
@@ -123,9 +108,9 @@ A company introducing a plant-based burger demonstrates a commercial decision. I
 
 These outcomes can contribute to broader change, but they should be described accurately.
 
-## **Part II — What the scientific research says about advocacy**
+## What the scientific research says about advocacy
 
-## **3. The effectiveness problem**
+## The effectiveness problem
 
 One of the biggest challenges in animal advocacy is that activists frequently make extremely confident statements about what works.
 
@@ -133,36 +118,41 @@ Some insist that confrontation is necessary. Others insist that kindness is the 
 
 The scientific literature does not establish one universally successful strategy.
 
-### **The 2026 meta-analysis**
+### The 2026 meta-analysis
 
 Green, Smith and Mathur published a major meta-analysis in *Appetite*, first released online in August 2025 and appearing in the January 2026 journal issue.
 
-## **Research into reducing animal-product consumption**
+## Research into reducing animal-product consumption
 
-## **35**
+### Papers
+
+**35**
 
 Research papers
 
-## **41**
+### Studies
+
+**41**
 
 Studies
 
-## **112**
+### Intervention estimates
+
+**112**
 
 Interventions
 
-## **\~87,000**
+## \~87,000
 
 Participants
 
 Overall standardized effect on consumption
 
-## **0.07**
+## 0.07
 
 95% confidence interval: 0.02–0.12
 
 A very small average effect across the interventions studied.
-
 
 PubMed
 
@@ -180,7 +170,7 @@ Third, an ethical principle does not become less valid because people resist act
 
 Fourth, our movement needs better evidence about long-term changes across all forms of animal exploitation—not merely reductions in meat consumption.
 
-## **4. Comparing different advocacy interventions**
+## Comparing different advocacy interventions
 
 | Approach                  | What available research indicates                                         | Important limitation                                                |
 | ------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------- |
@@ -190,16 +180,13 @@ Fourth, our movement needs better evidence about long-term changes across all fo
 | Dynamic social norms      | Some experiments found increased interest in plant-based choices.         | Results are not consistently reproduced across every context.       |
 | Plant-based defaults      | Randomized field trials show meaningful effects on meal selection.        | Changing a default does not necessarily change an ethical belief.   |
 | Disruptive protest        | Can increase issue awareness and alter perceptions of movement factions.  | Effects on broader support can be mixed.                            |
-| Social media advocacy     | Moral and emotional language can increase information diffusion.          | Engagement is not evidence of ethical agreement.                    |
-
-
-pubmed.ncbi.nlm.nih.gov+6
+| Social media advocacy     | Moral and emotional language can increase information diffusion.          | Engagement is not evidence of ethical agreement.                    | [Green et al., meta-analysis of consumption interventions](https://pubmed.ncbi.nlm.nih.gov/40754144/)
 
 The important conclusion is not that advocacy is ineffective.
 
 It is that we must specify **which outcome a particular intervention actually measures**.
 
-## **5. Ethical validity versus strategic effectiveness**
+## Ethical validity versus strategic effectiveness
 
 These are independent dimensions.
 
@@ -211,9 +198,9 @@ An accurate statement about animal exploitation might fail to persuade someone. 
 
 The preferable objective is to develop strategies that preserve ethical integrity while improving their ability to produce meaningful change.
 
-## **Part III — Abolitionism, reductionism and movement integrity**
+## Abolitionism, reductionism and movement integrity
 
-## **6. Unapologetic vegan advocacy**
+## Unapologetic vegan advocacy
 
 Unapologetic advocacy should mean refusing to apologize for the principle that humans should live without exploiting other animals.
 
@@ -232,7 +219,7 @@ This distinction is particularly important for maintaining an educational commun
 
 **We should be uncompromising about the principle and corrigible about the evidence.**
 
-## **7. Abolitionism versus reductionist campaigning**
+## Abolitionism versus reductionist campaigning
 
 | Advocacy message           | Immediate objective             | Ethical limitation                               |
 | -------------------------- | ------------------------------- | ------------------------------------------------ |
@@ -250,7 +237,7 @@ Reductionism evaluates the amount of participation.
 
 Welfarism evaluates the conditions of treatment.
 
-### **The distinction between behavioral progress and ethical approval**
+### The distinction between behavioral progress and ethical approval
 
 Someone decreasing their participation in an exploitative practice may cause less harm.
 
@@ -262,7 +249,7 @@ We should distinguish incremental abolition—the actual termination of particul
 
 This avoids the mistaken assumption that every gradual institutional change is necessarily incompatible with abolitionist objectives.
 
-## **8. Apologism within animal advocacy**
+## Apologism within animal advocacy
 
 Animal-exploitation apologism becomes particularly important when it originates within communities that claim to oppose exploitation.
 
@@ -291,7 +278,7 @@ People can identify as vegan and retain attitudes about animals learned from the
 
 Criticism can identify the claim or practice, explain the harm, and give people room to examine evidence and correct mistakes. These patterns describe arguments and behaviour. Disagreement alone gives no basis for assigning dishonest motives.
 
-### **Ethical education within the movement**
+### Ethical education within the movement
 
 A strong vegan community should allow its members to ask questions, examine difficult circumstances, correct mistakes and refine their understanding.
 
@@ -301,7 +288,7 @@ The relevant question is always:
 
 **Are we applying the ethical principle to our behavior, or rewriting the principle to accommodate our behavior?**
 
-## **9. Protecting the definition of veganism**
+## Protecting the definition of veganism
 
 The language used to describe veganism determines what audiences understand the movement to represent.
 
@@ -321,13 +308,13 @@ Health, environmental, financial and culinary benefits can make non-animal alter
 
 But they should not displace the animals as the central ethical concern of the movement.
 
-## **Part IV — Moral accountability, shame and social pressure**
+## Moral accountability, shame and social pressure
 
-## **10. Is shaming an effective form of advocacy?**
+## Is shaming an effective form of advocacy?
 
 This question matters when advocacy challenges practices that an audience regards as normal.
 
-We need to distinguish several concepts that frequently get grouped together under the word *shaming*.
+The word *shaming* is used for several different social and emotional processes.
 
 | Concept           | Meaning                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -348,15 +335,11 @@ Telling someone that purchasing animal products contributes to exploitation is n
 
 Equally, the ethical legitimacy of animal liberation does not make every form of personal humiliation appropriate or effective.
 
-### **What psychological research indicates**
+### What psychological research indicates
 
 Tangney, Stuewig and Mashek's review of moral emotions distinguishes guilt, which frequently focuses on behavior, from shame, which frequently focuses on the self.
 
-Research generally associates behavior-focused guilt more strongly with reparative action, while shame can also produce withdrawal, defensiveness and externalization of blame.
-
-
-pubmed.ncbi.nlm.nih.gov+2
-
+Research generally associates behavior-focused guilt more strongly with reparative action, while shame can also produce withdrawal, defensiveness and externalization of blame. [Tangney et al., review of moral emotions and behaviour](https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/)
 
 This does not establish that all public criticism is counterproductive.
 
@@ -371,7 +354,7 @@ It suggests that criticism directed toward a changeable behavior may operate dif
 
 The first column can remain confrontational and uncompromising without asserting things about a person's character that we cannot establish.
 
-## **11. Moral discomfort is not necessarily a failure**
+## Moral discomfort is not necessarily a failure
 
 An ethical challenge may produce discomfort because someone recognizes a conflict between their values and their behavior.
 
@@ -388,15 +371,15 @@ A person may feel uncomfortable because:
 - They feel personally attacked.
 - They are experiencing an unrelated emotional response.
 
-We should not diagnose cognitive dissonance solely from anger, laughter or disagreement.
+Anger, laughter, and disagreement can have several causes and give insufficient evidence of cognitive dissonance.
 
 The purpose of accountability is to make the ethical issue visible, not simply to maximize the respondent's discomfort.
 
 **Discomfort can accompany education, but it is not a reliable substitute for education.**
 
-## **Part V — The silencing of vegans**
+## The silencing of vegans
 
-## **12. The silencing taxonomy**
+## The silencing taxonomy
 
 These responses recur in public discussions of animal exploitation.
 
@@ -432,7 +415,7 @@ These statements are not inherently silencing in every context.
 
 Someone can raise legitimate concerns about accessibility, communication, traumatic imagery or inaccurate comparisons. The defining issue is whether those concerns are being examined in good faith or used to make the animals disappear from the discussion.
 
-## **13. The asymmetric expectation**
+## The asymmetric expectation
 
 A recurring problem in discussions about vegan activism is the unequal distribution of moral expectations.
 
@@ -453,9 +436,9 @@ One response is:
 
 > You could also leave the animals alone and live your life.
 
-## **Part VI — Debate methodology**
+## Debate methodology
 
-## **14. The three audiences in a public debate**
+## The three audiences in a public debate
 
 An online conversation often involves more than the people visibly commenting.
 
@@ -469,7 +452,7 @@ A public rebuttal can inform readers even if the original respondent never ackno
 
 However, we should not assume that silent observers necessarily agree with us. Their reactions remain largely unmeasured.
 
-## **15. The debate protocol**
+## The debate protocol
 
 | Step                          | Objective                                                                  |
 | ----------------------------- | -------------------------------------------------------------------------- |
@@ -488,17 +471,13 @@ The most useful rebuttal is not necessarily the longest one.
 
 It is the one that accurately identifies where the reasoning fails.
 
-## **16. Correcting misinformation**
+## Correcting misinformation
 
-The *Debunking Handbook 2020*, developed by researchers studying misinformation, recommends communicating accurate information clearly, identifying the false claim, explaining why it is misleading and reinforcing the correct explanation.
+The *Debunking Handbook 2020*, developed by researchers studying misinformation, recommends communicating accurate information clearly, identifying the false claim, explaining why it is misleading and reinforcing the correct explanation. [Debunking Handbook 2020](https://digitalcommons.unl.edu/scholcom/245/)
 
+The same method can be applied to claims about animals.
 
-digitalcommons.unl.edu+1
-
-
-We can adapt that method to animal advocacy.
-
-### **Example: the protein argument**
+### Example: the protein argument
 
 | Component          | Application                                                                            |
 | ------------------ | -------------------------------------------------------------------------------------- |
@@ -512,7 +491,7 @@ This method is more educational than responding only with sarcasm or naming a lo
 
 Satire can introduce the subject. The accompanying educational material can explain the reasoning.
 
-## **17. The stopping rule**
+## The stopping rule
 
 Not every conversation deserves unlimited attention.
 
@@ -532,9 +511,9 @@ Ending an unproductive conversation does not concede the argument.
 
 An activist's time is a finite resource that can be used to educate others, develop materials or support broader institutional change.
 
-## **Part VII — Anti-vegan trolling and social media dynamics**
+## Anti-vegan trolling and social media dynamics
 
-## **18. Why antagonistic engagement can increase visibility**
+## Why antagonistic engagement can increase visibility
 
 Social media platforms create unusual incentives.
 
@@ -547,14 +526,11 @@ Several studies provide useful context:
 | Brady et al. (2017)  | Moral-emotional language was associated with greater information diffusion in political discussions.                    |
 | Rathje et al. (2021) | Language concerning opposing political groups was a particularly strong predictor of sharing and engagement.            |
 | Brady et al. (2021)  | Positive social feedback can reinforce future expressions of moral outrage.                                             |
-| Rathje et al. (2025) | A large preregistered replication supported the association between moral-emotional language and information diffusion. |
-
-
-pubmed.ncbi.nlm.nih.gov+3
+| Rathje et al. (2025) | A large preregistered replication supported the association between moral-emotional language and information diffusion. | [Rathje et al., replication and meta-analysis of moral contagion](https://academic.oup.com/pnasnexus/article/4/11/pgaf327/8285703)
 
 Most of these studies concern political and moral discussions. Applying the findings to vegan advocacy requires testing how those audiences respond.
 
-## **19. The anti-vegan engagement paradox**
+## The anti-vegan engagement paradox
 
 **Animal liberation content**
 
@@ -586,7 +562,7 @@ It may exhaust activists, attract abusive audiences, undermine educational credi
 
 The objective is to use existing engagement constructively—not to manufacture conflict merely to increase statistics.
 
-## **20. Social media metrics: what they actually mean**
+## Social media metrics: what they actually mean
 
 | Metric                | What it indicates                        | What it does not establish                |
 | --------------------- | ---------------------------------------- | ----------------------------------------- |
@@ -608,23 +584,23 @@ Without additional evidence, we cannot establish which effect predominates.
 
 **Virality is a distribution outcome, not a moral outcome.**
 
-## **Part VIII — Educational formats and content creation**
+## Educational formats and content creation
 
-## **22. The educational depth model**
+## The educational depth model
 
-### **Level 1 — The graphic**
+### Level 1 — The graphic
 
 One clear idea, contradiction or ethical question.
 
-### **Level 2 — The accompanying post**
+### Level 2 — The accompanying post
 
 An understandable explanation with relevant qualifications.
 
-### **Level 3 — The knowledge-base article**
+### Level 3 — The knowledge-base article
 
 Detailed reasoning, counterarguments and practical implications.
 
-### **Level 4 — The evidence register**
+### Level 4 — The evidence register
 
 Primary sources, academic research, historical records and verification notes.
 
@@ -634,11 +610,11 @@ A graphic does not need to contain the complete encyclopedia entry.
 
 It needs to communicate its central idea accurately and provide a path toward deeper education.
 
-## **23. The role of satire**
+## The role of satire
 
 Satire is particularly useful for exposing contradictions that become difficult to recognize when discussed through familiar social conventions.
 
-Our existing concepts include:
+Related concepts include:
 
 - Meatflake Psychology.
 - The anti-vegan argument masterclass.
@@ -650,7 +626,7 @@ Our existing concepts include:
 
 These concepts use exaggeration, caricature and humor to make recognizable patterns visible.
 
-### **Satire standards**
+### Satire standards
 
 | Effective satire                       | Weak or misleading satire                         |
 | -------------------------------------- | ------------------------------------------------- |
@@ -665,9 +641,9 @@ The Meatflake Brain, for example, should remain identifiable as satirical anatom
 
 Its exaggerated regions can correspond to real psychological concepts without suggesting that anti-vegans possess a scientifically distinct brain structure.
 
-## **Part IX — Investigative footage and documentary evidence**
+## Investigative footage and documentary evidence
 
-## **24. Why visual documentation matters**
+## Why visual documentation matters
 
 Animal exploitation is frequently concealed through physical distance, commercial processing and euphemistic terminology.
 
@@ -677,7 +653,7 @@ However, footage must be handled responsibly.
 
 A single recording can establish that a particular event occurred. It does not automatically establish the frequency of that event throughout an entire industry.
 
-### **Evidence verification standards**
+### Evidence verification standards
 
 | Verification question                        | Purpose                                      |
 | -------------------------------------------- | -------------------------------------------- |
@@ -691,15 +667,11 @@ A single recording can establish that a particular event occurred. It does not a
 | Are we authorized to reproduce it?           | Respect copyright and applicable law.        |
 | Does it expose private personal information? | Avoid unnecessary privacy violations.        |
 
-The University of California, Berkeley's Human Rights Center provides guidance on authenticating and evaluating digital open-source imagery, including photographs and recordings. Although developed for investigative and legal settings, its verification principles are useful for animal advocacy.
-
-
-humanrights.berkeley.edu
-
+The University of California, Berkeley's Human Rights Center provides guidance on authenticating and evaluating digital open-source imagery, including photographs and recordings. Although developed for investigative and legal settings, its verification principles are useful for animal advocacy. [Berkeley Human Rights Center, evaluating digital imagery](https://humanrights.berkeley.edu/publications/evaluating-digital-open-source-imagery-a-guide-for-judges-and-fact-finders/)
 
 Investigative activities should remain lawful and safe. Activists should not compromise their own safety, threaten individuals or interfere with necessary animal care.
 
-## **25. Documentary education**
+## Documentary education
 
 | Documentary              | Educational relevance                                                                                                  |
 | ------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
@@ -712,15 +684,11 @@ Investigative activities should remain lawful and safe. Activists should not com
 
 [Dominion — official documentary website](https://www.dominionmovement.com/) provides access to its investigation and supporting educational materials.
 
-
-Australian documentary film+1
-
-
 Documentaries are valuable educational starting points, but their individual claims should still be evaluated against current research and primary sources.
 
 No documentary should be treated as infallible.
 
-## **26. Graphic footage and informed participation**
+## Graphic footage and informed participation
 
 There is a distinction between recognizing the reality of animal exploitation and requiring every person to repeatedly watch graphic material.
 
@@ -740,9 +708,9 @@ Content warnings, appropriate placement and non-graphic alternatives can make in
 
 Someone can acquire an accurate understanding of exploitation without being subjected to repeated psychological distress.
 
-## **Part XI — Intersectionality and animal-centered advocacy**
+## Intersectionality and animal-centered advocacy
 
-## **30. The distinction between overlapping issues and identical movements**
+## The distinction between overlapping issues and identical movements
 
 Animal exploitation can intersect with numerous human social and institutional issues.
 
@@ -760,7 +728,7 @@ These connections can be important without establishing that all social justice 
 
 A dedicated animal-liberation community can recognize overlapping issues while maintaining a specific subject matter.
 
-### **The animal-centered principle**
+### The animal-centered principle
 
 Human concerns can be relevant when they directly affect the transition away from animal exploitation.
 
@@ -770,9 +738,9 @@ However, the justification for respecting other animals should not depend exclus
 
 **Animals should not have to become relevant to a human social justice issue before their exploitation becomes worthy of opposition.**
 
-## **Part XII — Institutional transformation**
+## Institutional transformation
 
-## **31. Why individual consumer choices are not the entire movement**
+## Why individual consumer choices are not the entire movement
 
 Animal exploitation is reproduced through institutions as well as individual decisions.
 
@@ -794,13 +762,13 @@ Consumer demand matters, but so do laws, infrastructure, research funding, comme
 
 The objective is to reduce the extent to which ethical behavior depends on individuals continually overcoming institutional defaults.
 
-## **32. Plant-based institutional defaults**
+## Plant-based institutional defaults
 
 In 2024, researchers published results from six randomized controlled trials across four academic institutions examining plant-based default meals.
 
 Change in probability of selecting a plant-based meal
 
-## **+43 percentage points**
+## +43 percentage points
 
 When the plant-based meal was presented as the default option rather than the meat-containing meal.
 
@@ -810,7 +778,7 @@ This finding is especially important because the intervention changed the surrou
 
 An abolitionist movement can support eliminating exploitative institutional defaults without pretending that people selecting plant-based meals have automatically become vegan.
 
-## **33. Protest and the radical-flank effect**
+## Protest and the radical-flank effect
 
 One recurring argument claims that more confrontational activists necessarily harm the entire movement.
 
@@ -818,17 +786,13 @@ The research is more complicated.
 
 Simpson and colleagues' 2022 study examined the radical-flank effect through two online experiments involving 2,772 participants, including research on animal rights.
 
-They found that the presence of a more radical faction could increase support for a moderate faction within the same movement through a contrast effect.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
+They found that the presence of a more radical faction could increase support for a moderate faction within the same movement through a contrast effect. [Study of radical flanks in social movements](https://pubmed.ncbi.nlm.nih.gov/36741469/)
 
 This does not establish that every confrontational tactic is effective or that harmful conduct is justified.
 
 It does challenge the blanket assumption that the existence of more uncompromising activists necessarily reduces support for all other activists.
 
-### **Distinguishing forms of radicalism**
+### Distinguishing forms of radicalism
 
 | Form                     | Meaning                                                 |
 | ------------------------ | ------------------------------------------------------- |
@@ -842,7 +806,7 @@ Abolitionism can be philosophically radical without being violent.
 
 Advocacy can uphold non-exploitation while rejecting threats, harassment and violence.
 
-## **34. The transition away from animal exploitation**
+## The transition away from animal exploitation
 
 Ending an institution does not require ignoring the practical consequences of its removal.
 
@@ -863,7 +827,7 @@ The transition should not involve deliberately breeding billions of additional a
 
 Nor should animals already dependent on humans be abandoned.
 
-### **A conceptual transition framework**
+### A conceptual transition framework
 
 **Phase 1 — Recognition**
 
@@ -887,17 +851,13 @@ Care for existing dependent animals and prevent the reemergence of exploitative 
 
 Proposed conceptual framework. Societal transitions are nonlinear and different industries may progress at different rates.
 
-## **Part XIV — Measuring the impact of advocacy**
+## Measuring the impact of advocacy
 
-## **38. The theory of change**
+## The theory of change
 
 A theory of change explains how particular activities are expected to contribute to a desired outcome.
 
-Animal Charity Evaluators uses such frameworks to examine advocacy programs, their assumptions and their intended effects on animals.
-
-
-Animal Charity Evaluators+1
-
+Animal Charity Evaluators uses such frameworks to examine advocacy programs, their assumptions and their intended effects on animals. [Animal Charity Evaluators, theories of change](https://animalcharityevaluators.org/research/methodology/theories-of-change/)
 
 A proposed explanation of how advocacy can lead to change:
 
@@ -931,7 +891,7 @@ End human exploitation of other animals.
 
 Proposed theory of change, not an empirically validated causal model. Each transition requires evidence and evaluation.
 
-## **39. The content evaluation framework**
+## The content evaluation framework
 
 A useful advocacy measurement system should include more than social media engagement.
 
@@ -952,21 +912,17 @@ A useful advocacy measurement system should include more than social media engag
 
 We should avoid claiming precise numbers of animals saved by individual graphics or social media interactions without a defensible causal model.
 
-## **Part XV — Activist sustainability**
+## Activist sustainability
 
-## **41. Burnout and the responsibility to continue**
+## Burnout and the responsibility to continue
 
 Animal advocacy can involve repeated exposure to disturbing evidence, hostile interactions, perceived institutional indifference and the frustration of witnessing ongoing exploitation.
 
 Research examining animal-rights activists has identified burnout as a significant concern.
 
-A qualitative study by Gorski and colleagues examined the experiences of 17 US animal-rights activists experiencing burnout. Faunalytics' research on advocate retention also identifies burnout, traumatic stress and organizational conditions as contributors to people leaving advocacy roles.
+A qualitative study by Gorski and colleagues examined the experiences of 17 US animal-rights activists experiencing burnout. Faunalytics' research on advocate retention also identifies burnout, traumatic stress and organizational conditions as contributors to people leaving advocacy roles. [Gorski et al., study of activist burnout](https://www.tandfonline.com/doi/abs/10.1080/14742837.2018.1561260)
 
-
-tandfonline.com+1
-
-
-### **Sustainable advocacy practices**
+### Sustainable advocacy practices
 
 | Challenge                             | Practical response                                                   |
 | ------------------------------------- | -------------------------------------------------------------------- |
@@ -986,7 +942,7 @@ It is part of maintaining the capacity to continue doing useful work for them.
 
 **You do not have to answer every anti-vegan comment to remain committed to animal liberation.**
 
-## **Part XVI — The master advocacy terminology dictionary**
+## The master advocacy terminology dictionary
 
 | Term                     | Working definition                                                                                      |
 | ------------------------ | ------------------------------------------------------------------------------------------------------- |
@@ -1041,9 +997,9 @@ It is part of maintaining the capacity to continue doing useful work for them.
 
 These definitions are working encyclopedia entries. Some have broader meanings or competing interpretations in academic literature.
 
-## **Part XVII — Research library**
+## Research library
 
-## **42. Principal academic and institutional references**
+## Principal academic and institutional references
 
 | Research                     | Contribution                                              |
 | ---------------------------- | --------------------------------------------------------- |
@@ -1066,7 +1022,7 @@ These definitions are working encyclopedia entries. Some have broader meanings o
 | Animal Charity Evaluators    | Theories of change and advocacy evaluation                |
 | Berkeley Human Rights Center | Verification of investigative imagery                     |
 
-### **Direct research links**
+### Direct research links
 
 **Advocacy effectiveness**
 

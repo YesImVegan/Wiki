@@ -10,27 +10,19 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-## Related core concepts
+## Related concepts
 
 - [Speciesism](/speciesism)
 - [Institutional animal exploitation](/institutional-speciesism#institutional-practices)
 - [Speciesism in vegan communities](/animal-liberation-advocacy#speciesism-in-vegan-communities)
 
-COGNITIVE DISSONANCE · MORAL DISENGAGEMENT · SELECTIVE EMPATHY · MOTIVATED REASONING · THE MEAT PARADOX
-
-This volume is particularly relevant to vegan activism because it examines why people defend animal exploitation, even when doing so appears to contradict their own professed values.
-
-Satirical descriptions of defenses of animal exploitation sometimes illustrate concepts from social psychology, behavioral science and moral psychology.
-
-However, we need to distinguish actual psychological phenomena from satire. Cognitive dissonance is real. The hypothetical "Whataboutal Lobe" is not an anatomical brain structure. And we cannot diagnose someone's psychological state simply because they disagree with a vegan.
-
-What we can do is identify recurring patterns, examine the research behind them, and evaluate the arguments people use to defend animal exploitation.
+The psychology of speciesism examines how beliefs, social roles, and habits influence how people evaluate other animals and justify their treatment. Research on cognitive dissonance, moral disengagement, selective empathy, and motivated reasoning helps explain why concern for animals can coexist with practices that harm them. These are patterns observed across people and situations. An individual’s motives require separate evidence. [Dhont and Hodson, review of speciesism and animal exploitation](https://www.nature.com/articles/s44159-026-00585-8)
 
 ## Meat paradox
 
 Meat eating and concern for animals can coexist in tension. See [meat paradox](/meat-paradox).
 
-## **2. Cognitive dissonance**
+## Cognitive dissonance
 
 Cognitive dissonance theory originated with Leon Festinger in 1957.
 
@@ -60,11 +52,7 @@ There are several ways to resolve that discomfort.
 | Compare with worse behavior | At least I'm not abusing dogs.                              |
 | Redefine the issue          | Veganism is just a personal dietary preference.             |
 
-Rothgerber's 2020 framework for meat-related cognitive dissonance identifies fifteen potential avenues for preventing or resolving conflict, including avoidance, dissociation, derogation of morally motivated people, denial of responsibility and pro-meat rationalizations.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
+Rothgerber's 2020 framework for meat-related cognitive dissonance identifies fifteen potential avenues for preventing or resolving conflict, including avoidance, dissociation, derogation of morally motivated people, denial of responsibility and pro-meat rationalizations. [Rothgerber, framework for meat-related cognitive dissonance](https://pubmed.ncbi.nlm.nih.gov/31707073/)
 
 **Cognitive dissonance is not itself hypocrisy.** It is a psychological experience that can motivate people either to change their behavior or to find ways of defending it.
 
@@ -72,23 +60,19 @@ pubmed.ncbi.nlm.nih.gov+1
 
 “Natural,” “normal,” “necessary,” and “nice” are four recurring justifications for eating meat. See [four ns of meat consumption](/four-ns-of-meat-consumption).
 
-## **4. Moral disengagement: how people justify harmful behavior**
+## Moral disengagement: how people justify harmful behavior
 
 Psychologist Albert Bandura developed a framework describing how individuals can disengage their moral self-regulation, allowing them to participate in conduct that might otherwise conflict with their values.
 
-His 1999 paper, *Moral Disengagement in the Perpetration of Inhumanities*, identifies eight mechanisms. Although the original framework primarily concerns harm between humans, its application to animal exploitation is particularly revealing.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
+His 1999 paper, *Moral Disengagement in the Perpetration of Inhumanities*, identifies eight mechanisms. Although the original framework primarily concerns harm between humans, its application to animal exploitation is particularly revealing. [Bandura, “Moral disengagement in the perpetration of inhumanities”](https://pubmed.ncbi.nlm.nih.gov/15661671/)
 
 The following examples are our application of Bandura's framework to speciesism.
 
-## **The eight mechanisms of moral disengagement**
+## The eight mechanisms of moral disengagement
 
-## **01**
+## 01
 
-### **Moral justification**
+### Moral justification
 
 Reframing harmful conduct as serving a worthy purpose.
 
@@ -96,9 +80,9 @@ Reframing harmful conduct as serving a worthy purpose.
 
 Does a beneficial objective automatically justify the means?
 
-## **02**
+## 02
 
-### **Euphemistic labeling**
+### Euphemistic labeling
 
 Using sanitized terminology to reduce the perceived severity of an action.
 
@@ -106,9 +90,9 @@ Using sanitized terminology to reduce the perceived severity of an action.
 
 What actually happens to the individuals?
 
-## **03**
+## 03
 
-### **Advantageous comparison**
+### Advantageous comparison
 
 Comparing an action with something worse to make the original action seem acceptable.
 
@@ -116,9 +100,9 @@ Comparing an action with something worse to make the original action seem accept
 
 Does something worse existing make this action ethical?
 
-## **04**
+## 04
 
-### **Displacement of responsibility**
+### Displacement of responsibility
 
 Assigning responsibility to another person, authority or institution.
 
@@ -126,9 +110,9 @@ Assigning responsibility to another person, authority or institution.
 
 What role does your purchasing decision play?
 
-## **05**
+## 05
 
-### **Diffusion of responsibility**
+### Diffusion of responsibility
 
 Distributing responsibility across a group until individual responsibility feels insignificant.
 
@@ -136,9 +120,9 @@ Distributing responsibility across a group until individual responsibility feels
 
 Does collective participation eliminate individual responsibility?
 
-## **06**
+## 06
 
-### **Distortion of consequences**
+### Distortion of consequences
 
 Ignoring, minimizing or denying the harm caused.
 
@@ -146,9 +130,9 @@ Ignoring, minimizing or denying the harm caused.
 
 What evidence establishes that the harm is insignificant?
 
-## **07**
+## 07
 
-### **Devaluation of the victim**
+### Devaluation of the victim
 
 Withholding recognition of the victim's characteristics or moral significance. Adapted from Bandura's dehumanization mechanism.
 
@@ -156,9 +140,9 @@ Withholding recognition of the victim's characteristics or moral significance. A
 
 Why does their species determine whether exploitation is acceptable?
 
-## **08**
+## 08
 
-### **Attribution of blame**
+### Attribution of blame
 
 Portraying the victim as responsible for the harm inflicted upon them.
 
@@ -172,15 +156,11 @@ A person can retain a general belief that cruelty is wrong while constructing ex
 
 **They don't necessarily change their morality. They change how they classify the situation to which their morality applies.**
 
-## **5. Motivated reasoning: starting with the conclusion**
+## Motivated reasoning: starting with the conclusion
 
 Motivated reasoning describes how a person's desired conclusion can influence the way they search for, interpret and evaluate information.
 
-Ziva Kunda's foundational 1990 paper, *The Case for Motivated Reasoning*, examines this process.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
+Ziva Kunda's foundational 1990 paper, *The Case for Motivated Reasoning*, examines this process. [Kunda, “The case for motivated reasoning”](https://pubmed.ncbi.nlm.nih.gov/2270237/)
 
 There is an important difference between reasoning toward a conclusion and reasoning backward from one.
 
@@ -204,7 +184,7 @@ Discount objections
 
 Retain conclusion
 
-## **A. Motivated skepticism**
+## Motivated skepticism
 
 A person might demand exceptionally rigorous evidence for claims that threaten their existing behavior while accepting much weaker evidence that supports it.
 
@@ -223,7 +203,7 @@ The issue is not skepticism. Skepticism is valuable.
 
 The issue is applying different standards depending on which conclusion is preferred.
 
-## **B. Confirmation bias**
+## Confirmation bias
 
 Confirmation bias involves preferentially seeking, remembering or interpreting information that supports an existing belief.
 
@@ -231,8 +211,7 @@ In speciesist discussions, possible examples include searching exclusively for s
 
 Vegans can also exhibit confirmation bias. Being ethically committed to a position does not make someone immune to faulty reasoning.
 
-
-## **C. The moving conclusion**
+## The moving conclusion
 
 A common debate pattern is that the justification changes while the defended behavior remains constant.
 
@@ -272,7 +251,7 @@ This is an illustrative pattern, not proof of someone's internal motivation.
 
 A person can sincerely have several objections. The important test is whether their conclusion is open to revision when those objections are answered.
 
-## **6. Strategic ignorance: choosing not to know**
+## Strategic ignorance: choosing not to know
 
 This may be one of the most consequential mechanisms for vegan activism.
 
@@ -284,17 +263,13 @@ Across five studies involving adults and students in the United Kingdom and Unit
 - Less interest in articles about the intelligence of those animals.
 - More rapid dismissal of online information about their mental capacities.
 
-The researchers also examined how people processed comparable information about animals they did not consume.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
+The researchers also examined how people processed comparable information about animals they did not consume. [Leach et al., “Unpalatable truths”](https://pubmed.ncbi.nlm.nih.gov/35045324/)
 
 This is particularly significant because it suggests the issue is not always a lack of available information.
 
 Sometimes people avoid information that might make their existing behavior more difficult to justify.
 
-## **A. Forms of avoidance**
+## Forms of avoidance
 
 | Expression                                     | Possible mechanism                            |
 | ---------------------------------------------- | --------------------------------------------- |
@@ -308,7 +283,7 @@ Sometimes people avoid information that might make their existing behavior more 
 | I don't care how they make it.                 | Declared indifference                         |
 | Just let me enjoy my food.                     | Protection of enjoyment from ethical scrutiny |
 
-### **B. Ignorance versus strategic ignorance**
+### Ignorance versus strategic ignorance
 
 These are not the same thing.
 
@@ -325,7 +300,7 @@ Not everyone who refuses to watch graphic footage is strategically ignorant. Tra
 
 The more revealing question is whether someone is willing to examine the relevant facts through any credible, accessible format.
 
-## **7. Denial of animal minds**
+## Denial of animal minds
 
 One of the most interesting findings in the entire psychology of speciesism concerns the attribution of mental capacities to animals.
 
@@ -333,17 +308,13 @@ Humans do not always evaluate an animal's cognitive abilities independently of h
 
 In 2012, Bastian and colleagues published *Don't Mind Meat? The Denial of Mind to Animals Used for Human Consumption*.
 
-Their experiments investigated whether classifying animals as food influenced perceptions of their minds.
+Their experiments investigated whether classifying animals as food influenced perceptions of their minds. [Bastian et al., “Don’t Mind Meat?”](https://doi.org/10.1177/0146167211424291)
 
-
-journals.sagepub.com+1
-
-
-## **The 2024 replication**
+## The 2024 replication
 
 A registered replication involving 959 participants successfully reproduced the findings from the first two original studies.
 
-## **Perceived mental capacities and moral judgments**
+## Perceived mental capacities and moral judgments
 
 Correlations across the 32 animals examined in the replication study
 
@@ -361,18 +332,17 @@ Moral concern
 
 −1.00+1.0
 
-### **Experimental food categorization**
+### Experimental food categorization
 
 Animal described as food
 
-## **4.66**
+## 4.66
 
 Animal not described as food
 
-## **4.81**
+## 4.81
 
 Mean mental-capacity ratings. The experimental difference was statistically significant, with a standardized effect size of d = 0.30.
-
 
 PMC
 
@@ -382,7 +352,7 @@ The effect was modest, and the researchers acknowledge limitations concerning sp
 
 Nevertheless, it provides stronger evidence than relying on the original study alone.
 
-### **Common expressions associated with mind denial**
+### Common expressions associated with mind denial
 
 | Expression                            | Assumption                                                       |
 | ------------------------------------- | ---------------------------------------------------------------- |
@@ -400,7 +370,7 @@ Each factual assertion must be evaluated against the relevant scientific evidenc
 
 And more importantly, even where animals genuinely differ from humans, those differences do not automatically justify exploiting them.
 
-## **8. Dissociation: separating the animal from the product**
+## Dissociation: separating the animal from the product
 
 This connects directly to Volume I of our speciesist language encyclopedia.
 
@@ -424,13 +394,9 @@ The consumer encounters a product rather than a recognizable individual.
 
 Kunst and Hohle's 2016 experiments demonstrated that the presentation, preparation and terminology of meat can influence empathy, disgust and willingness to consume it.
 
-Benningstad and Kunst's 2020 systematic literature review identified 21 publications containing qualitative, correlational, mixed-methods and experimental research supporting the psychological importance of separating meat from its animal origins.
+Benningstad and Kunst's 2020 systematic literature review identified 21 publications containing qualitative, correlational, mixed-methods and experimental research supporting the psychological importance of separating meat from its animal origins. [Benningstad and Kunst, systematic review of meat dissociation](https://pubmed.ncbi.nlm.nih.gov/31830517/)
 
-
-pubmed.ncbi.nlm.nih.gov+2
-
-
-## **Forms of dissociation**
+## Forms of dissociation
 
 | Form          | Example                                                     |
 | ------------- | ----------------------------------------------------------- |
@@ -448,7 +414,7 @@ This is why the language project matters.
 
 Changing a word will not necessarily change behavior, but terminology can influence whether an individual remains psychologically visible.
 
-## **9. Do-gooder derogation: attacking the person who challenges the behavior**
+## Do-gooder derogation: attacking the person who challenges the behavior
 
 This is probably one of the most immediately recognizable phenomena for vegan activists.
 
@@ -458,12 +424,11 @@ Their research investigated how people who consumed meat evaluated vegetarians.
 
 Participants spontaneously associating negative terms with vegetarians in Study 1
 
-## **47%**
+## 47%
 
 In the second experiment, participants evaluated vegetarians less positively after being prompted to consider how vegetarians might morally judge their behavior.
 
 Minson & Monin, published online 2011, journal issue 2012.
-
 
 GSB Preserve
 
@@ -471,7 +436,7 @@ The mechanism is particularly interesting because a person does not necessarily 
 
 The existence of someone who declines to participate in an ethically contested practice can itself be perceived as an implicit moral judgment.
 
-### **Common examples in vegan discussions**
+### Common examples in vegan discussions
 
 | Response                                           | What the response targets   |
 | -------------------------------------------------- | --------------------------- |
@@ -494,7 +459,7 @@ However, legitimate criticism of an activist's conduct is still possible.
 
 A vegan behaving badly doesn't make animal exploitation ethical, and an ethical cause doesn't automatically make every activist's conduct appropriate.
 
-## **The vegan paradox**
+## The vegan paradox
 
 De Groeve and colleagues' 2022 research examined how vegans are perceived.
 
@@ -502,23 +467,17 @@ Across two preregistered studies, participants could simultaneously recognize th
 
 The results varied between the studies and according to whether the individual was described as actively advocating.
 
-
 PubMed
-
 
 In other words, admiration and derogation can coexist.
 
 Someone can recognize that a person is acting on an ethical principle while disliking the implications of that principle for their own behavior.
 
-## **10. Psychological reactance: perceived threats to personal freedom**
+## Psychological reactance: perceived threats to personal freedom
 
 Psychological reactance occurs when someone perceives a threat to their freedom and becomes motivated to restore that freedom.
 
-The phenomenon originates in Jack Brehm's work from the 1960s and has subsequently been examined through decades of research, including meta-analyses.
-
-
-onlinelibrary.wiley.com+1
-
+The phenomenon originates in Jack Brehm's work from the 1960s and has subsequently been examined through decades of research, including meta-analyses. [Steindl et al., review of psychological reactance](https://pmc.ncbi.nlm.nih.gov/articles/PMC4675534/)
 
 Examples in vegan discussions might include:
 
@@ -533,7 +492,7 @@ Examples in vegan discussions might include:
 
 The focus moves from the ethical consequences of an action to the individual's perceived freedom to perform that action.
 
-## **The autonomy contradiction**
+## The autonomy contradiction
 
 **Human autonomy**
 
@@ -551,7 +510,7 @@ A person can legitimately dislike coercive communication while still being respo
 
 **Freedom of choice is not freedom from ethical criticism.**
 
-## **11. Identity-protective reasoning**
+## Identity-protective reasoning
 
 Eating habits, traditions and attitudes toward animals can become connected to personal and social identity.
 
@@ -570,13 +529,9 @@ Consider someone who identifies strongly as:
 
 A challenge to a practice may be experienced as a challenge to their identity, livelihood, family, competence or community.
 
-A 2022 paper, *Ideological Resistance to Veg*n Advocacy: An Identity-Based Motivational Account\*, examines how resistance to vegan and vegetarian advocacy can relate to threats to moral identity and existing ideological commitments.
+A 2022 paper, *Ideological Resistance to Veg*n Advocacy: An Identity-Based Motivational Account\*, examines how resistance to vegan and vegetarian advocacy can relate to threats to moral identity and existing ideological commitments. [Review of ideological resistance to vegan and vegetarian advocacy](https://pmc.ncbi.nlm.nih.gov/articles/PMC9749860/)
 
-
-pmc.ncbi.nlm.nih.gov
-
-
-## **A. The identity entanglement problem**
+## The identity entanglement problem
 
 | Ethical criticism                               | Possible personal interpretation                                |
 | ----------------------------------------------- | --------------------------------------------------------------- |
@@ -588,15 +543,11 @@ pmc.ncbi.nlm.nih.gov
 
 These interpretations may explain defensiveness, but they do not resolve the original ethical question.
 
-## **B. Masculinity and meat consumption**
+## Masculinity and meat consumption
 
 Research has examined associations between meat consumption, masculinity, social dominance and attitudes toward inequality.
 
-Loughnan, Bastian and Haslam's 2014 review, *The Psychology of Eating Animals*, discusses how some of these characteristics are associated with consuming animals.
-
-
-journals.sagepub.com
-
+Loughnan, Bastian and Haslam's 2014 review, *The Psychology of Eating Animals*, discusses how some of these characteristics are associated with consuming animals. [Loughnan, Bastian, and Haslam, “The Psychology of Eating Animals”](https://doi.org/10.1177/0963721414525781)
 
 Common culturally gendered expressions include:
 
@@ -614,15 +565,11 @@ These expressions use social identity to pressure people to participate in anima
 
 They also reveal how human gender expectations can become intertwined with speciesism.
 
-## **C. Social dominance orientation**
+## Social dominance orientation
 
 Social dominance orientation concerns a person's preference for hierarchical relationships between social groups.
 
-Research by Dhont and Hodson in 2014 found associations between social dominance orientation, right-wing authoritarianism, attitudes toward animal exploitation and meat consumption.
-
-
-sciencedirect.com+1
-
+Research by Dhont and Hodson in 2014 found associations between social dominance orientation, right-wing authoritarianism, attitudes toward animal exploitation and meat consumption. [Dhont and Hodson, study of political attitudes and animal exploitation](https://doi.org/10.1016/j.paid.2014.02.002)
 
 This should not be transformed into an assumption that everyone with a particular political affiliation supports animal exploitation or that everyone opposing it belongs to another affiliation.
 
@@ -634,7 +581,7 @@ The more relevant psychological question is whether a person considers dominance
 
 Selective empathy describes uneven concern for animals based on familiarity, appearance, charisma, usefulness, cultural role, or species. It can be seen when people cherish companion animals while accepting exploitation of other animals, protect a rescued fox while overlooking feeder animals, or favour charismatic wildlife over unfamiliar species. People may admire octopuses for their intelligence while treating other marine animals as seafood, or value insects that pollinate crops while dismissing others. These patterns describe differences in treatment and concern. An individual’s motives require separate evidence.
 
-## **12. Selective empathy and the empathy gap**
+## Selective empathy and the empathy gap
 
 Empathy is not distributed evenly.
 
@@ -655,41 +602,13 @@ This can occur because of:
 | Cultural conditioning  | Inherited norms determine acceptable treatment.             |
 | Psychological distance | Unseen individuals receive less attention.                  |
 
-The 2026 review by Dhont and Hodson synthesizes much of the psychological literature on these species-based distinctions and how they relate to animal exploitation.
+The 2026 review by Dhont and Hodson synthesizes much of the psychological literature on these species-based distinctions and how they relate to animal exploitation. [Dhont and Hodson, review of speciesism](https://www.nature.com/articles/s44159-026-00585-8)
 
+### Comparing treatment across species
 
-nature.com
+Consider a dog confined and killed for human consumption. Compare that situation with another species subjected to the same treatment. Does the judgment change because of differences in the animals’ needs or because one is usually regarded as a companion and the other as food? The exercise separates a difference in social classification from a difference in the interests at stake.
 
-
-## **The interchangeable individual experiment**
-
-Educational thought experiment
-
-## **Evaluate the action**
-
-1 of 8
-
-## **Dog**
-
-Companion animalConfined and killed for human consumption.
-
-Do you consider the described treatment acceptable?
-
-Acceptable
-
-Unacceptable
-
-Depends on circumstances
-
-PreviousNext
-
-The purpose of this exercise is not to establish that every species must be treated identically.
-
-Different animals have different interests and needs.
-
-The purpose is to identify when species membership or social classification is doing the moral reasoning instead of an examination of the actual circumstances.
-
-## **13. Moral licensing: using good behavior as permission**
+## Moral licensing: using good behavior as permission
 
 Moral licensing describes the possibility that performing or recalling a morally positive action can make someone more willing to engage in a subsequent morally questionable action.
 
@@ -707,15 +626,11 @@ For example:
 
 Some of these actions genuinely provide benefits. The concern arises when one positive action is treated as blanket permission for unrelated harmful actions.
 
-### **What the research establishes**
+### What the research establishes
 
 A 2015 meta-analysis by Blanken and colleagues examined 91 moral-licensing studies involving 7,397 participants.
 
-However, a later 2025 meta-analysis of 115 experiments involving 21,770 participants found that the effect depended substantially on whether participants were being observed. After adjusting for publication bias, the evidence supported licensing in observed conditions but not unobserved conditions.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
+However, a later 2025 meta-analysis of 115 experiments involving 21,770 participants found that the effect depended substantially on whether participants were being observed. After adjusting for publication bias, the evidence supported licensing in observed conditions but not unobserved conditions. [2025 meta-analysis of moral licensing](https://pubmed.ncbi.nlm.nih.gov/40626652/)
 
 This is a particularly important research limitation.
 
@@ -723,7 +638,7 @@ Moral licensing is not a universal law that every charitable action causes later
 
 **Doing something compassionate does not cancel out a separate act of exploitation.** That ethical principle stands independently of whether psychological moral licensing occurred.
 
-## **14. Social conformity and normalization**
+## Social conformity and normalization
 
 Humans are social beings.
 
@@ -750,7 +665,7 @@ Examples include:
 - Refusing horseback riding during a group activity.
 - Declining to visit zoos and aquariums.
 
-## **A. Pluralistic ignorance**
+## Pluralistic ignorance
 
 Pluralistic ignorance occurs when individuals privately disagree with a perceived group norm but mistakenly believe that most other people endorse it.
 
@@ -758,13 +673,9 @@ An illustrative example would be several family members privately feeling uncomf
 
 Nobody challenges the practice because everybody believes they would be alone.
 
-## **B. Dynamic norms**
+## Dynamic norms
 
-Research by Sparkman and Walton in 2017 found that information about changing social norms could influence behavior even when the desired behavior was not yet the majority practice. Some of their experiments specifically examined meat consumption.
-
-
-pubmed.ncbi.nlm.nih.gov
-
+Research by Sparkman and Walton in 2017 found that information about changing social norms could influence behavior even when the desired behavior was not yet the majority practice. Some of their experiments specifically examined meat consumption. [Sparkman and Walton, dynamic social norms](https://pubmed.ncbi.nlm.nih.gov/28961062/)
 
 The implication for advocacy is that social change does not require pretending veganism is already the majority position.
 
@@ -772,7 +683,7 @@ It can be useful to show that existing norms are capable of changing.
 
 This does not mean we should invent statistics about vegan population growth or claim that a particular trend exists without evidence.
 
-## **15. Carnism: the ideology behind eating certain animals**
+## Carnism: the ideology behind eating certain animals
 
 The term **carnism**, popularized by social psychologist Melanie Joy, refers to the ideological framework that conditions people to consider eating certain animals acceptable.
 
@@ -798,7 +709,7 @@ A person can abstain from consuming animals while still endorsing animal testing
 
 That distinction is especially important for maintaining the meaning of veganism.
 
-## **16. Defensive debate patterns: an extensive catalogue**
+## Defensive debate patterns: an extensive catalogue
 
 This section connects the psychology research to the actual arguments encountered during vegan outreach.
 
@@ -806,7 +717,7 @@ Some entries are recognized psychological constructs. Others are logical fallaci
 
 They must not all be presented as clinical or scientific diagnoses.
 
-## **A. Deflection and diversion**
+## Deflection and diversion
 
 | Tactic                 | Illustrative response                                                       |
 | ---------------------- | --------------------------------------------------------------------------- |
@@ -829,7 +740,7 @@ They must not all be presented as clinical or scientific diagnoses.
 
 **Important:** A question about crop deaths, technology, accessibility or nutrition is not inherently a diversion. It becomes a diversion when the question is used to avoid addressing the original ethical issue rather than examining a genuinely relevant objection.
 
-## **B. Normalization arguments**
+## Normalization arguments
 
 | Tactic                        | Illustrative response                  |
 | ----------------------------- | -------------------------------------- |
@@ -848,7 +759,7 @@ They must not all be presented as clinical or scientific diagnoses.
 
 Some of these arguments contain potentially relevant factual premises. Their weakness arises when those premises are presented as sufficient ethical justification without further reasoning.
 
-## **C. Minimization arguments**
+## Minimization arguments
 
 | Tactic                      | Illustrative response                   |
 | --------------------------- | --------------------------------------- |
@@ -865,7 +776,7 @@ Some of these arguments contain potentially relevant factual premises. Their wea
 | Commercial distancing       | The products are already in the store.  |
 | Outcome fatalism            | They would have been killed anyway.     |
 
-## **D. Social and personal attacks**
+## Social and personal attacks
 
 | Tactic                  | Illustrative response                                        |
 | ----------------------- | ------------------------------------------------------------ |
@@ -885,7 +796,7 @@ The goal is not to memorize the names of fallacies so that we can shout them at 
 
 The goal is to understand what has happened to the conversation and return it to the relevant ethical question.
 
-## **17. The anti-vegan trolling phenomenon**
+## The anti-vegan trolling phenomenon
 
 This is where the Meatflake Psychology satire becomes particularly relevant.
 
@@ -904,13 +815,9 @@ Online trolling is a recognized subject of psychological research.
 
 Buckels and colleagues have investigated associations between enjoyment of trolling, personality characteristics and everyday sadism. Their research suggests that some people find antagonistic online behavior rewarding.
 
-
-pubmed.ncbi.nlm.nih.gov+2
-
-
 However, these studies concern trolling generally. They do not establish that anti-vegan trolls as a population have a particular personality disorder, nor that every person posting a laughing emoji is motivated by sadism.
 
-## **Why someone might troll**
+## Why someone might troll
 
 | Possible motivation     | Description                                             |
 | ----------------------- | ------------------------------------------------------- |
@@ -928,7 +835,7 @@ These are possible explanations, not conclusions about particular individuals.
 
 The best response depends on the purpose of the interaction. If someone is not engaging substantively, an activist does not owe them unlimited attention.
 
-## **18. The scientific foundations of the Meatflake Brain**
+## The scientific foundations of the Meatflake Brain
 
 Satire can illustrate how these findings apply to everyday defenses of animal exploitation.
 
@@ -954,7 +861,7 @@ That gives us two complementary educational formats:
 
 **The satire exposes recognizable behavior. The encyclopedia explains the actual mechanisms and evidence behind the broader phenomena.**
 
-## **19. The Speciesism Psychology Dictionary**
+## The Speciesism Psychology Dictionary
 
 This is the new glossary to incorporate into the main encyclopedia.
 
@@ -1027,7 +934,7 @@ This is the new glossary to incorporate into the main encyclopedia.
 
 This is a working reference combining established psychological terminology with relevant philosophical and social concepts. It is not a single validated psychological classification system.
 
-## **20. What actually works in vegan advocacy?**
+## What actually works in vegan advocacy?
 
 An argument’s ethical validity and its persuasive effect are separate questions.
 
@@ -1035,9 +942,7 @@ An argument can be ethically sound without persuading the person hearing it.
 
 An argument can also be persuasive without being ethically sound.
 
-We should not confuse the two.
-
-## **A. Moral messaging and defensiveness**
+## Moral messaging and defensiveness
 
 A 2021 study by Weiper and Vonk examined communication styles across two preregistered experiments involving 566 participants.
 
@@ -1045,44 +950,47 @@ People who communicated in a more process-oriented and less rigidly self-certain
 
 However, the study primarily measured interpersonal perceptions. It did not establish that this communication approach produces lasting vegan commitments.
 
-
 PubMed
 
+An ethical commitment and the measured effects of a communication strategy are separate questions.
 
-We can maintain an uncompromising ethical principle without making unsupported claims about which communication style is guaranteed to change behavior.
-
-## **B. The limitations of dietary persuasion research**
+## The limitations of dietary persuasion research
 
 A particularly important 2026 meta-analysis by Green, Smith and Mathur examined:
 
-## **35**
+### Papers
+
+**35**
 
 Research papers
 
-## **41**
+### Studies
+
+**41**
 
 Studies
 
-## **112**
+### Intervention estimates
+
+**112**
 
 Interventions
 
-## **\~87,000**
+## \~87,000
 
 Participants
 
 The pooled standardized effect on consumption of meat and animal products was only **0.07**, indicating a very small overall effect.
 
-
 PubMed
 
 This is extremely important.
 
-We should be skeptical of anyone claiming to have discovered the definitive outreach technique that makes people stop consuming animals.
+Claims of a reliably effective outreach technique require evidence across populations, settings, and measures of behaviour.
 
 And these studies measure consumption-related behavior, not necessarily adoption of veganism as an ethical principle encompassing all forms of animal exploitation.
 
-## **C. Education versus conversion**
+## Education versus conversion
 
 Public education gives readers the evidence and reasoning to examine a claim for themselves.
 
@@ -1103,11 +1011,11 @@ But an activist cannot guarantee what another person ultimately chooses to do.
 
 The individual's ethical realization remains their own.
 
-## **21. A practical response system for vegan outreach**
+## A practical response system for vegan outreach
 
 Instead of responding to every comment as though it represents an entirely new argument, identify the type of response being presented.
 
-## **argument reference**
+## argument reference
 
 Appeal to nature
 
@@ -1127,8 +1035,7 @@ Does an action occurring in nature make that action ethically justified for huma
 
 The objective is to return the conversation to the underlying ethical issue, not psychoanalyze the other participant.
 
-## **22. The complete psychological reproduction cycle**
-
+## The complete psychological reproduction cycle
 
 1\.
 
@@ -1188,7 +1095,7 @@ Education can challenge the classifications. Accurate language can reduce dissoc
 
 But none of these interventions guarantees that another person will change.
 
-## **23. Foundational research bibliography — Volume V**
+## Foundational research bibliography — Volume V
 
 | Research                                                                                                      | Contribution                                          |
 | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
@@ -1216,7 +1123,7 @@ But none of these interventions guarantees that another person will change.
 | Dhont & Hodson (2026)                                                                                         | Contemporary speciesism psychology synthesis          |
 | *Disentangling the Meat Paradox* (2026)                                                                       | Updated comparative review of moral conflict          |
 
-### **Direct academic references**
+### Direct academic references
 
 - [Bandura — Moral Disengagement](https://pubmed.ncbi.nlm.nih.gov/15661671/)
 - [Kunda — Motivated Reasoning](https://pubmed.ncbi.nlm.nih.gov/2270237/)
@@ -1235,6 +1142,6 @@ But none of these interventions guarantees that another person will change.
 - [Dhont & Hodson — Speciesism and the Psychology of Animal Exploitation](https://www.nature.com/articles/s44159-026-00585-8)
 - [Disentangling the Meat Paradox — 2026](https://onlinelibrary.wiley.com/doi/10.1111/bjso.70062)
 
-### **Scope of the evidence**
+### Scope of the evidence
 
 Most of the cited empirical studies concern meat consumption. Applying those findings to other forms of animal exploitation requires separate evidence. The debate examples and satire illustrate concepts discussed in the research.
