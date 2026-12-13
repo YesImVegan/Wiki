@@ -47,6 +47,7 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Nike](/nike)
 - [Oreo](/oreo)
 - [PepsiCo](/pepsico)
+- [PETA](/peta)
 - [Plant-based capitalism](/plant_based_capitalism)
 - [Psychology of speciesism](/psychology-of-speciesism)
 - [Secondhand animal-derived clothing](/secondhand-animal-derived-clothing)
