@@ -23,6 +23,50 @@ citations_status: partially-verified
 
 Animal liberation advocacy seeks to end the exploitation of other animals. It includes education, public campaigning, institutional change, and support for animals who depend on human care. Evaluating advocacy requires distinguishing attention, knowledge, behaviour, and changes in how institutions treat animals. These measures answer different questions about the effects of a campaign.
 
+## Donations, volunteering, and wildlife conservation
+
+Animal advocacy takes several forms, including financial and in-kind support, education, rescue, rehabilitation, and habitat work. Each has different outcomes and measures. Claims about who helps animals most require a defined population and outcome. Experience with attendance at one project cannot establish how an entire population volunteers, donates, or behaves.
+
+### Donations to animal causes
+
+A 2019 Faunalytics survey included 1,036 US adults who had donated to animal causes in the preceding year. People reporting vegan or vegetarian diets were overrepresented among animal-cause donors relative to the population estimates used in the study. Within the donor sample, the combined group tended to report larger donations, including after wealth was taken into account. An analysis of the same survey estimated that about 8% of donors to causes involving animals other than companions reported a vegan or vegetarian diet, compared with about 4% of donors who gave exclusively to companion-animal causes. Faunalytics reported that the difference was not statistically significant. [Faunalytics survey methods and descriptive results](https://faunalytics.org/the-people-who-support-animal-causes-descriptive-results/) · [Donation amounts](https://faunalytics.org/people-who-support-animal-causes-who-gives-more/) · [Donor segmentation](https://faunalytics.org/donor-segmentation-the-people-who-donate-to-non-companion-animals/)
+
+Gallup's July 2026 survey recorded that 2% of US adults considered themselves vegan in terms of eating preferences. That question measures dietary self-identification, and the survey is from a different period than the donor study. Total donations by a group depend on its size, the share who give, and the amounts they give. The Faunalytics study groups vegan and vegetarian respondents together and samples people who already donated. It cannot establish vegan-only giving, national shares of total funding, or average donations across all people in either population. [Gallup nutrition polling](https://news.gallup.com/poll/6424/Nutrition-Food.aspx) · [Faunalytics descriptive results](https://faunalytics.org/the-people-who-support-animal-causes-descriptive-results/)
+
+### Conservation and rescue projects
+
+Documented examples establish that vegans participate in habitat restoration and animal care. Participation in these examples establishes that the work occurs. Comparing rates or volunteer hours by dietary identity would require broader data.
+
+- **Vegan Land Movement**, United Kingdom. The collective acquires agricultural land for habitat recovery. Its project list includes a site with planning permission for a chicken unit and a plot taken out of dairy farming in November 2025. [Project inventory](https://veganlandmovement.com/land-removed/)
+- **Planet Rehab**, Panama. Its work includes reforestation, coral and pollinator conservation, and amphibian relocation. The organization reports providing 12,315 almendro saplings across sites in Bocas del Toro. It describes veganism and nature conservation as connected parts of its work. [Planet Rehab](https://www.planetrehab.org/about)
+- **Oaksedge Sanctuary**, United Kingdom. The sanctuary combines rescued-animal care with rewilding and habitat work, alongside volunteer activities such as gardening, construction, and maintenance. [Volunteer projects](https://www.oaksedgesanctuary.com/volunteering-at-oaksedge)
+- **Rescuing Ocala Wildlife**, Florida. The volunteer organization rescues, rehabilitates, and releases wildlife. Its team biography identifies a board member and animal-care volunteer who has been vegan since 2018. [Team biographies](https://www.rowildlife.org/about-us)
+- **Rowdy Girl Sanctuary**, Texas. A former beef cattle ranch became a vegan sanctuary in 2015, replacing cattle production with lifelong care for rescued animals. [Sanctuary history](https://rowdygirlsanctuary.org/about/)
+
+### Conservation funding and hunting
+
+In the United States, hunters contribute through license fees. Federal excise taxes on firearms, ammunition, and certain archery equipment fund the wildlife restoration program established under the Pittman–Robertson Act of 1937. Conservation also draws on public appropriations, grants, donated funds, and work by nonprofit organizations and land trusts. The US Fish and Wildlife Service reports distributing over $1.4 billion through its separate State Wildlife Grant Program since 2000. The existence of hunting-related funding establishes a contribution. Whether conservation depends on hunting requires evidence about specific funding and management alternatives. Habitat work such as restoring wetlands, planting native grasses, and providing nesting sites can be done without killing animals. [Wildlife Restoration Program](https://www.fws.gov/about-us/wildlife-restoration) · [State Wildlife Grants](https://www.fws.gov/program/state-wildlife-grants)
+
+### Agricultural land and habitat loss
+
+Preserving habitat can involve reducing the demand for land conversion as well as restoring land already in agricultural use. Scarborough et al. linked dietary data from 55,504 people in the United Kingdom with environmental estimates covering more than 38,000 farms in 119 countries. Compared with diets containing at least 100 g of meat daily, the study’s vegan diet group had the following estimated impacts. The intervals account for variation in how and where food is produced. [Scarborough et al., 2023](https://pubmed.ncbi.nlm.nih.gov/37474804/)
+
+| Indicator | Estimated reduction | 95% uncertainty interval for the reduction |
+| --- | ---: | ---: |
+| Agricultural land use | 74.9% | 55.5–92.9% |
+| Potential biodiversity impact | 65.7% | 34.7–88.0% |
+| Greenhouse gas emissions | 74.9% | 63.0–84.9% |
+| Water use | 53.6% | 19.0–79.0% |
+| Eutrophication potential | 73.0% | 59.6–80.6% |
+
+Poore and Nemecek modeled a global food system without animal products and estimated that agricultural land use could fall by about 76%, or 3.1 billion hectares. Whether land released from agriculture becomes wildlife habitat depends on its subsequent use, protection, and restoration. [Poore and Nemecek, 2018](https://www.science.org/doi/10.1126/science.aaq0216) · [Our World in Data explanation](https://ourworldindata.org/land-use-diets)
+
+### Limits of group comparisons
+
+Claims that vegans spend more time harassing people or committing crimes than helping animals would require representative data that identify vegan status and measure time spent in each activity. The FBI's National Incident-Based Reporting System provides offense and offender data, but its published reporting fields do not identify vegan status or compare recorded offenses with time spent on charitable work. Individual cases cannot answer the population-level question. Claims that any group does the least for animals also require a defensible way to compare activities as different as education, habitat work, donations, and direct care. [FBI reporting system](https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/ucr/nibrs) · [FBI NIBRS user manual](https://le.fbi.gov/file-repository/nibrs-user-manual.pdf)
+
+[**Veganism**](/veganism) **is the principle that humans should live without exploiting other animals.** A person's record of donations, volunteering, or conservation can establish what they have contributed. It cannot grant an entitlement to exploit other animals. The question includes the interests of the particular animals being used or killed, even when a practice funds work that benefits others. See [animal ethics](/animal-ethics) and [speciesism](/speciesism).
+
 ## Establishing the purpose of advocacy
 
 ## Education versus conversion
