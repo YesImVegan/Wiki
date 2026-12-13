@@ -48,6 +48,21 @@ Documented examples establish that vegans participate in habitat restoration and
 
 In the United States, hunters contribute through license fees. Federal excise taxes on firearms, ammunition, and certain archery equipment fund the wildlife restoration program established under the Pittman–Robertson Act of 1937. Conservation also draws on public appropriations, grants, donated funds, and work by nonprofit organizations and land trusts. The US Fish and Wildlife Service reports distributing over $1.4 billion through its separate State Wildlife Grant Program since 2000. The existence of hunting-related funding establishes a contribution. Whether conservation depends on hunting requires evidence about specific funding and management alternatives. Habitat work such as restoring wetlands, planting native grasses, and providing nesting sites can be done without killing animals. [Wildlife Restoration Program](https://www.fws.gov/about-us/wildlife-restoration) · [State Wildlife Grants](https://www.fws.gov/program/state-wildlife-grants)
 
+#### Recreational spending and conservation revenue
+
+The US Fish and Wildlife Service’s 2022 national survey estimated direct spending on wildlife-related recreation. The estimates include equipment, travel, licenses, and other expenses such as land leasing and ownership. They measure what participants spent. They do not measure the amount donated or allocated to conservation. The figure closest to $100 billion in this table is spending on fishing. [2022 National Survey, statistical summary](https://www.fws.gov/sites/default/files/documents/Final_2022-National-Survey_101223-accessible-single-page.pdf#page=15)
+
+| US activity, 2022 | Estimated spending |
+| --- | ---: |
+| Hunting | $45.2 billion |
+| Fishing | $99.4 billion |
+| Wildlife watching | $250.2 billion |
+| Total | $394.8 billion |
+
+Pittman–Robertson funding comes from federal excise taxes on covered products such as firearms, ammunition, and archery equipment. Manufacturers and importers remit the tax where applicable. Purchases by hunters and other customers help generate the revenue. License fees, tax receipts, and voluntary donations are separate sources. [US Fish and Wildlife Service, Wildlife Restoration Program](https://www.fws.gov/about-us/wildlife-restoration)
+
+[Ducks Unlimited](/ducks-unlimited) illustrates how public grants, partnerships, memberships, and private gifts can support substantial habitat work. Species recovery often involves public agencies, researchers, conservation groups, landowners, communities, and volunteers. Veganism is an ethical principle and has no single treasury or species-recovery program to which their work could be attributed. Attendance at a local project and an individual’s volunteer record provide no basis for assigning conservation outcomes to a population or judging whether hunting is ethically justified.
+
 ### Agricultural land and habitat loss
 
 Preserving habitat can involve reducing the demand for land conversion as well as restoring land already in agricultural use. Scarborough et al. linked dietary data from 55,504 people in the United Kingdom with environmental estimates covering more than 38,000 farms in 119 countries. Compared with diets containing at least 100 g of meat daily, the study’s vegan diet group had the following estimated impacts. The intervals account for variation in how and where food is produced. [Scarborough et al., 2023](https://pubmed.ncbi.nlm.nih.gov/37474804/)

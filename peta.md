@@ -41,4 +41,6 @@ PETA supports [cultured meat](/cultured-meat) as a potential replacement for mea
 
 ## Compatibility with veganism
 
+Charitable contributions and advocacy that benefit animals do not make an organization vegan. PETA’s work against some forms of animal exploitation does not determine whether a particular shelter decision or its support for animal-derived cultivated meat is compatible with veganism. Each practice must be evaluated by how it treats the animals involved. The same principle applies to conservation organizations such as [Ducks Unlimited](/ducks-unlimited).
+
 A vegan assessment asks whose interests a decision serves. End-of-life care can be compatible with veganism when it is undertaken for the individual animal to relieve suffering that cannot otherwise be alleviated. Killing an animal who could live well with appropriate care because space or a placement is unavailable serves a different purpose and is incompatible with veganism. Assessing individual shelter decisions includes asking whether the shelter considered reunion, treatment, foster care, adoption, or transfer to an [animal sanctuary](/animal-sanctuaries) before deciding to kill. A commitment to ending the breeding and sale of animals as property is compatible with a duty to protect and care for those already alive. See [animal ethics](/animal-ethics) and [veganism](/veganism).
