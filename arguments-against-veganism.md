@@ -164,6 +164,17 @@ The *circle of life* objection invokes predation and death in nature. Human agri
 
 ## **Part II — Nutrition and health**
 
+### Individual illness, longevity, and nutrition
+
+A person’s illness or death cannot establish the effect of a diet on a population. [Howard Lyman](/howard-lyman), for example, lived to 88, had significant health problems before changing his diet, and lived for decades after becoming vegan. His longevity cannot establish a protective effect any more than his death establishes harm. A diagnosis or a public appeal describing treatment also does not establish that a person has died or that diet caused their condition.
+
+Lower risk is a reduction in probability. People who follow a dietary pattern associated with lower colorectal cancer risk can still develop the disease. The American Cancer Society recommends a dietary pattern rich in vegetables, fruits, and whole grains and low in red and processed meats as part of cancer prevention. Individual risk also varies with age, family history, and other factors. [American Cancer Society prevention guideline](https://www.cancer.org/cancer/risk-prevention/diet-physical-activity/acs-guidelines-nutrition-physical-activity-cancer-prevention.html) · [Colorectal cancer risk factors](https://www.cancer.org/cancer/types/colon-rectal-cancer/causes-risks-prevention/risk-factors.html)
+
+The death of raw-food influencer Zhanna Samsonova in 2023 was reported alongside accounts of an extremely restrictive raw-food regimen. Her mother attributed the death to a cholera-like infection. The reporting did not establish an official cause of death. Veganism does not require a raw-food diet, fruitarianism, or caloric restriction. Cooked grains, beans, lentils, potatoes, and tofu can all be part of a plant-based diet. The NHS says a varied, balanced vegan diet can meet nutrient needs using fortified foods and supplements where needed. Malnutrition is evidence of inadequate nourishment, which can occur under many diets. [Reporting on Samsonova](https://www.the-independent.com/life-style/health-and-families/zhanna-samsonova-diet-vegan-influencer-dies-b2388656.html) · [NHS guidance on the vegan diet](https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/)
+
+[**Veganism**](/veganism) **is the principle that humans should live without exploiting other animals.** Its ethical basis does not depend on a promise of better health or longer life.
+
+
 ## **4. Establishing the scientifically defensible position**
 
 The nutritional argument should not depend on claiming that plant-based diets are automatically healthy or that no vegan ever experiences nutritional deficiencies.
@@ -876,7 +887,7 @@ These responses apply the principle of non-exploitation. Questions about how it 
 | DEF-09 | Zoos are vegan if they support conservation.                          | Conservation outcomes and justification of individual captivity are separate questions.                                               |
 | DEF-10 | Ethical breeding is vegan.                                            | Better breeding conditions do not eliminate reproductive control and commodification.                                                 |
 | DEF-11 | Hunting is vegan if the animal is eaten.                              | Consuming the resulting body does not independently justify killing the individual.                                                   |
-| DEF-12 | Wool is vegan because sheep need shearing.                            | Providing necessary care does not automatically entitle humans to commercialize the resulting material.                               |
+| DEF-12 | Wool is vegan because sheep need shearing.                            | [Necessary shearing is care. Animal-derived wool for human use is not vegan, including fleece from rescues or hobby farms.](/wool)                               |
 | DEF-13 | Animal testing is vegan if the product replaces meat.                 | An intended future benefit does not make the testing itself free from exploitation.                                                   |
 | DEF-14 | Veganism is just about what I eat.                                    | Veganism historically concerns exploitation across multiple areas of life.                                                            |
 | DEF-15 | I'm vegan for my health.                                              | Health can motivate plant-based eating; veganism's distinctive ethical object is animal exploitation.                                 |

@@ -37,6 +37,7 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [History of human–animal relations](/history-of-human-animal-relations)
 - [Honey](/honey)
 - [Horse](/horse)
+- [Howard Lyman](/howard-lyman)
 - [Human privilege](/human-privilege)
 - [Impossible Foods](/impossible-foods)
 - [Incidental harm to animals](/incidental-harm-to-animals)
@@ -69,4 +70,5 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Vegetarianism](/vegetarianism)
 - [Violife](/violife)
 - [Vivisection](/vivisection)
+- [Wool](/wool)
 - [Zoos](/zoos)
