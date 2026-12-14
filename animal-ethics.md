@@ -1210,7 +1210,7 @@ An early systematic examination of animal rights and social progress.
 
 Joan Dunayer — *Animal Equality: Language and Liberation* (2001)
 
-Particularly relevant to the original purpose of this encyclopedia.
+Examines the role of language in attitudes toward other animals.
 
 [Book information](https://books.google.com/books/about/Animal_Equality.html?id=v_DtAAAAMAAJ)
 

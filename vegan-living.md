@@ -1079,8 +1079,6 @@ The appropriate response is to identify and address barriers rather than either 
 
 ## The daily-life audit
 
-This checklist covers the major practical domains developed throughout this volume.
-
 ## Practical veganism checklist
 
 0 / 23

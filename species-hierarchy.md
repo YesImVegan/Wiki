@@ -162,8 +162,6 @@ Research into the moral standing of animals has identified intelligence and perc
 
 ### Cuteness, attractiveness and charisma
 
-5
-
 Consider the different reactions people might have:
 
 - Baby elephant: adorable.
@@ -315,15 +313,11 @@ The classification changes according to human objectives.
 
 **The individual is not being evaluated consistently. The role is being evaluated.**
 
-That is precisely the kind of contradiction this encyclopedia should expose.
-
 ## Animals assigned different roles
 
 Let's investigate individual species rather than leaving this at the level of abstract categories.
 
 ### Pigs: companions versus commodities
-
-6
 
 Pigs are an especially powerful example because they can occupy radically different social categories.
 
@@ -353,8 +347,6 @@ A 2025 ethnographic study, *Love in Reshaping Human-Pig Relationships: From Live
 
 ### Rats: companion, experiment, pest
 
-6
-
 | Role      | Common terminology                 |
 | --------- | ---------------------------------- |
 | Companion | Pet rat, companion rat             |
@@ -377,8 +369,6 @@ This is a particularly strong example of how a single species can be simultaneou
 
 ### Rabbits: companion, meat, fur and experimentation
 
-5
-
 Rabbits can be classified as:
 
 - Companion animals.
@@ -400,8 +390,6 @@ Different phrases establish different expectations about how the individual shou
 
 ### Horses: the socially conditional animal
 
-7
-
 Horses are especially revealing because humans assign them several roles:
 
 - Companion.
@@ -422,8 +410,6 @@ The question isn't whether every horse-related relationship is identical. It's w
 
 ### Fish: companion versus seafood
 
-4
-
 A fish can be:
 
 - A companion animal in an aquarium.
@@ -438,8 +424,6 @@ The same individual characteristics that make someone appreciate a fish in an aq
 The 2021 research into children's and adults' moral judgments also found that the categorization of animals as food can influence how people think about their moral standing. [Study of the development of speciesism](https://journals.sagepub.com/doi/full/10.1177/19485506221086182)
 
 ### Dogs: the cultural boundary is not universal
-
-7
 
 Dogs are frequently placed near the top of the companion-animal hierarchy in Western research samples.
 
@@ -458,8 +442,6 @@ The same animal can be a family member in one social context and food in another
 Familiarity and popularity influence which animals receive attention. Spiders, insects, and other invertebrates are often overlooked in discussions of animal liberation.
 
 ### Spiders
-
-6
 
 Common descriptions:
 
@@ -481,8 +463,6 @@ Spiders are predators who perform important ecological functions, including cons
 **Speciesist mechanism:** Disgust and fear become justifications for killing animals who are simply existing in human environments.
 
 ### Rats and mice
-
-6
 
 Common expressions:
 
@@ -537,8 +517,6 @@ Targeted disease prevention and indiscriminate extermination have different aims
 
 ### Bees and wasps
 
-7
-
 The distinction between bees and wasps is especially revealing.
 
 Bees are often described positively:
@@ -569,8 +547,6 @@ The word *beneficial* itself deserves scrutiny: beneficial to whom?
 
 ### Cockroaches and flies
 
-6
-
 Expressions:
 
 - Filthy.
@@ -589,8 +565,6 @@ Public-health concerns can justify examining specific risks. Disgust gives no me
 A fly entering a home, a cockroach living in a building and an animal causing contamination are different practical situations. They should not automatically produce the same ethical conclusion or intervention.
 
 ### Lobsters, crabs and shrimp
-
-9
 
 This category is especially important.
 
@@ -622,8 +596,6 @@ This means we should not casually treat all crustaceans as biologically identica
 
 ### Octopuses, squid and cuttlefish
 
-9
-
 These animals are frequently described as:
 
 - Alien.
@@ -652,8 +624,6 @@ The important linguistic issue is that animals who appear unfamiliar to humans c
 
 ### Mussels, oysters, clams and scallops
 
-9
-
 The vegan principle of non-exploitation applies while evidence about subjective experience remains incomplete.
 
 Mussels, oysters, clams and scallops are bivalve molluscs.
@@ -674,8 +644,6 @@ A particularly important distinction:
 Leslie J. Cross defined veganism in terms of non-exploitation. In modern language, veganism is the principle that humans should live without exploiting other animals. That principle applies where the evidence of consciousness remains uncertain.
 
 ### Insects: the enormous blind spot
-
-12
 
 Insects are routinely excluded from mainstream discussions about animal exploitation.
 

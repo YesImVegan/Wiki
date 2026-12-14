@@ -20,13 +20,7 @@ citations_status: partially-verified
 
 BIOLOGY · NUTRITION · AGRICULTURE · ETHICS · TECHNOLOGY · ECONOMICS · RELIGION · ADVOCACY
 
-This volume examines common arguments used to justify animal exploitation and responses to those arguments.
-
-The previous six volumes established the linguistic, cultural, psychological, institutional and philosophical foundations of speciesism.
-
-Now we apply those foundations to the arguments people actually make.
-
-Our objective is not simply to collect bad arguments and ridicule them. It is to examine their strongest reasonable interpretations, acknowledge legitimate concerns, correct factual misinformation and expose conclusions that do not logically follow from their premises.
+Arguments about animal exploitation can be assessed by examining their strongest reasonable interpretation, checking their factual premises, and asking whether the conclusion follows.
 
 ## **1. The fundamental rule of vegan debate**
 
@@ -174,7 +168,6 @@ The death of raw-food influencer Zhanna Samsonova in 2023 was reported alongside
 
 [**Veganism**](/veganism) **is the principle that humans should live without exploiting other animals.** Its ethical basis does not depend on a promise of better health or longer life.
 
-
 ## **4. Establishing the scientifically defensible position**
 
 The nutritional argument should not depend on claiming that plant-based diets are automatically healthy or that no vegan ever experiences nutritional deficiencies.
@@ -182,10 +175,6 @@ The nutritional argument should not depend on claiming that plant-based diets ar
 The stronger position is that humans require nutrients, and those nutritional requirements can generally be met without consuming animals through appropriate food choices, fortification and supplementation.
 
 The Academy of Nutrition and Dietetics' 2025 position paper states that appropriately planned vegetarian and vegan dietary patterns can provide adequate nutrition for adults and offer potential long-term health benefits.
-
-
-sciencedirect.com+1
-
 
 An important editorial distinction: the current position paper specifically concerns adults. We should not incorrectly quote it as addressing every stage of life. Children, pregnancy, breastfeeding and particular medical conditions require additional age- and condition-specific guidance.
 
@@ -221,10 +210,6 @@ An important editorial distinction: the current position paper specifically conc
 
 The nutritional alternatives above are consistent with guidance from the Academy of Nutrition and Dietetics, NHS and NIH Office of Dietary Supplements.
 
-
-sciencedirect.com+3
-
-
 ### **The nutrient reference**
 
 | Nutrient              | Non-animal sources                                                           |
@@ -256,9 +241,7 @@ However, unfortified plant foods are not generally reliable B12 sources. Vegans 
 
 The NIH specifically identifies people consuming few or no animal foods as being at increased risk of insufficient B12 intake.
 
-
 Vitamin B12
-
 
 The defensible response is not to deny the risk.
 
@@ -337,15 +320,7 @@ That does not establish that plants subjectively experience pain.
 
 Taiz and colleagues' 2019 paper, *Plants Neither Possess nor Require Consciousness*, examines and criticizes claims that plant signaling demonstrates consciousness, cognition or emotional experience.
 
-
-pubmed.ncbi.nlm.nih.gov+1
-
-
 By contrast, the 2024 New York Declaration on Animal Consciousness identifies substantial evidence supporting conscious experience among many animal groups.
-
-
-sites.google.com
-
 
 Plants respond to light, touch, temperature, injury, and other stimuli. Physiological signalling and growth responses do not by themselves establish experienced pain. A review of plants’ responses to anaesthetics describes why those observations can be explained without the mechanisms associated with animal pain. Even if one granted a hypothetical concern about plant suffering, growing feed for animals can add crop production to the animal use involved. Feed sources vary, and the magnitude of any comparison depends on the system. [Mallatt et al., plants’ responses to anaesthetics](https://link.springer.com/article/10.1007/s00709-020-01550-9)
 
@@ -378,10 +353,6 @@ We should not deny that.
 Potential sources of harm include land clearing, tillage, pesticide use, harvesting, irrigation infrastructure and human-wildlife conflict.
 
 Fischer and Lamey's 2018 paper, *Field Deaths in Plant Agriculture*, examines the difficulty of estimating the number of animals killed by crop production. It also discusses agricultural methods that could reduce these harms.
-
-
-agris.fao.org+1
-
 
 There is no reliable universal figure that establishes precisely how many animals die per plant-based meal.
 
@@ -429,9 +400,6 @@ not currently eaten by humans
 
 Estimated annual global livestock feed consumption, dry matter, in the 2017 analysis.
 
-
-sciencedirect.com+1
-
 That is a legitimate research finding.
 
 It does **not** establish that 86% of feed has no environmental impact, requires no agricultural land or creates no competition for resources.
@@ -477,10 +445,6 @@ Third, even a particular food-production system with fewer incidental deaths wou
 Poore and Nemecek's landmark 2018 study in *Science* examined agricultural environmental impacts using data covering approximately 38,000 farms.
 
 Their modeled scenario of global diets excluding animal-derived products estimated a **76% reduction in food-related land use**, including a 19% reduction in arable land use, relative to their 2010 reference year.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
 
 ## **Modeled global food-related land use**
 
@@ -544,9 +508,6 @@ Potential biodiversity loss
 
 Point estimates from Scarborough et al. (2023). Uncertainty varies by environmental indicator. High-meat consumers ate at least 100 g of meat daily.
 
-
-pmc.ncbi.nlm.nih.gov+1
-
 These findings do not mean every plant-derived product has a lower environmental footprint than every animal-derived product.
 
 They establish that dietary patterns containing fewer animal products generally have substantially lower environmental impacts in the population studied.
@@ -570,10 +531,6 @@ However, the relevant question is the total environmental balance, including:
 - Alternative land management strategies.
 
 The Oxford-led *Grazed and Confused?* research report concluded that soil carbon sequestration under improved grazing management does not establish grass-fed animal agriculture as a comprehensive climate solution.
-
-
-LEAP+1
-
 
 Even if a particular grazing system provides an environmental benefit, a separate ethical question remains.
 
@@ -645,9 +602,6 @@ In September 2026, the FDA announced regulatory changes facilitating the use of 
 - Computer models.
 - Other human-relevant research technologies.
 
-
-FDA+1
-
 These developments do not establish that every form of animal research can be replaced immediately.
 
 They do demonstrate that animal experimentation is not an immutable feature of scientific research.
@@ -658,15 +612,11 @@ The distinction is particularly important for products such as cosmetics.
 
 The FDA states that US federal cosmetics law does not specifically require animal testing to demonstrate cosmetic product safety.
 
-
 FDA
-
 
 Additionally, the FDA explains that cosmetic claims such as *cruelty-free* and *not tested on animals* have no specific federal legal definitions, making it important to investigate the scope of such claims.
 
-
 FDA
-
 
 Someone taking medically necessary medication without a suitable alternative is not in the same ethical situation as a company choosing to conduct avoidable animal experiments to introduce another commercial cosmetic product.
 
@@ -702,9 +652,7 @@ Food-access barriers exist.
 
 The USDA Economic Research Service documents difficulties associated with access to healthy, affordable food retailers, particularly among lower-income communities.
 
-
 Economic Research Service
-
 
 Barriers can include transportation, income, disability, housing instability, refrigeration, cooking facilities and limited local retail choices.
 
@@ -724,9 +672,6 @@ Depending on the dietary pattern, they found:
 
 - Potential cost reductions of up to 22–34% in upper-middle-income and high-income countries.
 - Cost increases of at least 18–29% in lower-middle-income and low-income countries, relative to prevailing diets.
-
-
-pubmed.ncbi.nlm.nih.gov
 
 This is important because it challenges both extreme claims:
 
@@ -810,7 +755,6 @@ A particularly concise advocacy response:
 
 An individual can have the legal freedom to choose a product while the choice still affects other animals. Purchases can support systems in which animals are confined, bred, and killed. Diets are also associated with environmental and health outcomes, but those are distinct from the animal-rights argument. Environmental impacts vary by production system and can include land conversion, water pollution, and greenhouse-gas emissions. Health comparisons should distinguish specific foods and outcomes and avoid treating group-level associations as a prediction for each person. [Poore and Nemecek, food production impacts](https://doi.org/10.1126/science.aaq0216) · [Dinu et al., review of observational health studies](https://doi.org/10.1080/10408398.2016.1138447)
 
-
 ## **20. The argument from existence**
 
 "If we didn't farm animals, they wouldn't exist."
@@ -858,9 +802,7 @@ We should not misrepresent religious texts to make an advocacy argument stronger
 
 Genesis 1:29 describes plant-derived food. Genesis 9:3 subsequently describes permission to consume living creatures. Luke 24:42–43 describes Jesus receiving and eating fish in widely used biblical translations.
 
-
 Bible Gateway
-
 
 There are theological debates about these passages, their interpretation and their relevance to contemporary circumstances.
 
@@ -898,10 +840,6 @@ These responses apply the principle of non-exploitation. Questions about how it 
 | DEF-20 | If there is no demand increase, consuming the animal is vegan.        | Demand is one ethical consideration, but commodification and exploitation can involve more than individual purchases.                 |
 
 The Vegan Society's historical account traces the movement to 1944 and identifies Leslie Cross's formulation of opposition to animal exploitation in 1949. Its contemporary definition also excludes honey and other animal-derived foods.
-
-
-The Vegan Society+2
-
 
 ## **23. Honey, backyard eggs and the ownership question**
 
@@ -969,21 +907,9 @@ The relevant question is whether all those requirements can reliably be satisfie
 
 A 2023 systematic review identified 16 studies concerning vegetarian and vegan diets for dogs and cats. The available evidence did not demonstrate overwhelming adverse outcomes, but the evidence base had significant limitations.
 
-
-pubmed.ncbi.nlm.nih.gov+1
-
-
 A 2026 review also examined the digestibility of vegetarian and vegan pet-food formulations.
 
-
-pubmed.ncbi.nlm.nih.gov+1
-
-
 However, the British Veterinary Association's current guidance advises against vegetarian and vegan diets for cats.
-
-
-bva.co.uk+1
-
 
 Therefore, the scientifically defensible classification is:
 
@@ -1079,10 +1005,6 @@ The concern arises when criticism of the messenger is substituted for evaluation
 We should not rely on historically questionable claims that Adolf Hitler never practiced vegetarianism.
 
 Historical scholarship documents substantial evidence of periods of vegetarian eating, particularly later in his life, alongside uncertainties concerning earlier dietary practices and motivations.
-
-
-cambridge.org+1
-
 
 But vegetarian eating is not equivalent to veganism.
 

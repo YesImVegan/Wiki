@@ -960,8 +960,6 @@ The ethical issue remains: modern language can create psychological distance bet
 
 #### Aquatic animals: the seafood problem
 
-12
-
 Consider the word *seafood*.
 
 It groups extraordinarily diverse animals into a single culinary category.
@@ -1177,8 +1175,6 @@ The contemporary ethical criticism does not depend on that historical myth.
 
 ### Seafood as a collective term
 
-7
-
 The word seafood can encompass:
 
 - Fish.
@@ -1317,8 +1313,6 @@ This is called concealing agency.
 
 Stibbe specifically analyzes how nominalizations and passive constructions can remove both the animal experiencing harm and the human agent responsible for causing the harm.
 
-eprints.glos.ac.uk
-
 #### The welfare-language problem
 
 Other terms deserve scrutiny:
@@ -1366,8 +1360,6 @@ Sharp describes how researchers' word choices can change according to the specie
 There is an especially revealing counterpoint from within the laboratory animal research community.
 
 In a 2023 opinion article, Linda A. Toth, editor-in-chief of the *Journal of the American Association for Laboratory Animal Science*, argued for referring to research animals as *research animals* or simply *animals*, rather than automatically calling them laboratory animals or models.
-
-PubMed Central (PMC)
 
 This demonstrates that the issue of terminology is not confined to animal-rights activists.
 
@@ -1799,8 +1791,6 @@ There is a particularly important distinction between criticizing speciesist lan
 A particularly useful research development is the 2024 paper by Lane-Clark, Gagnon and Bal, *Shifting the language of 'invasion' ecology: two-eyed seeing as a framework for discourse regarding introduced species*.
 
 The authors criticize the use of aggressive, militaristic and xenophobic language in invasion ecology, including the tendency to frame introduced organisms as enemies.
-
-Springer Nature Link
 
 Rachel Reeb and J. Mason Heberling's 2024 paper, *Lost in translation: The need for updated messaging strategies in invasion biology communication*, likewise examines fear appeals, simplified invasion metaphors and militaristic language.
 

@@ -337,7 +337,6 @@ The case raises questions about who selects scientific advisers, how financial t
 
 Nutrition advocacy addresses questions about human health and how public recommendations are made. [Animal liberation advocacy](/animal-liberation-advocacy) addresses how humans treat other animals. Transparent nutrition guidance can help challenge claims that using animals for food is necessary. Veganism’s principle of non-exploitation applies independently of any health benefit. The institutional question also matters when comparing the composition of a plant-based product with the broader activities its seller’s revenue can support. See [plant-based capitalism](/plant_based_capitalism).
 
-
 That is a significant structural asymmetry.
 
 ## Education: teaching exploitation as ordinary life
@@ -369,8 +368,6 @@ The findings were particularly revealing:
 - Slaughter and animal suffering were generally absent from the depictions examined.
 
 The study recorded 352 mentions of animals as consumables, resources or economic goods in its food-related analysis. [Fonseca, study of school textbooks](https://doi.org/10.1007/s10806-022-09887-2)
-
-9
 
 The study is limited to its sample of Portuguese textbooks published between 2012 and 2020. We should not claim it establishes the content of every country's educational system.
 
@@ -537,11 +534,7 @@ The authors examined funding relationships, research, public relations, academic
 
 They argued that these relationships helped animal agriculture industry interests influence public discussion and climate policy.
 
-Springer Nature Link
-
 The paper includes detailed documentation of industry funding and professional relationships involving particular researchers and organizations.
-
-Springer Nature Link
 
 This is a specific investigative study, not evidence that all agricultural research is compromised or that every industry-funded scientist is dishonest.
 

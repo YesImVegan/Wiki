@@ -326,7 +326,7 @@ And more importantly, even where animals genuinely differ from humans, those dif
 
 ## Dissociation: separating the animal from the product
 
-This connects directly to Volume I of our speciesist language encyclopedia.
+See [speciesist language](/speciesist-language).
 
 Psychological dissociation in this context refers to separating the representation of an animal-derived product from the animal from whom the product came. It is not a reference to a clinical dissociative disorder.
 
@@ -931,7 +931,6 @@ Instead of responding to every comment as though it represents an entirely new a
 
 ### Appeal to nature
 
-
 **"Lions eat meat."**
 
 Possible mechanism
@@ -941,7 +940,6 @@ Natural — one of the Four Ns.
 **Suggested response**
 
 Does an action occurring in nature make that action ethically justified for humans?
-
 
 The objective is to return the conversation to the underlying ethical issue, not psychoanalyze the other participant.
 
@@ -1005,7 +1003,7 @@ Education can challenge the classifications. Accurate language can reduce dissoc
 
 But none of these interventions guarantees that another person will change.
 
-## Foundational research bibliography — Volume V
+## References
 
 | Research                                                                                                      | Contribution                                          |
 | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |

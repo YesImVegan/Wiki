@@ -10,44 +10,23 @@ review_status: needs-editorial-review
 citations_status: partially-verified
 ---
 
-RESEARCH EXPANSION · 5 DECEMBER 2026 · CONTINUATION OF EDITION 1.0
-
-This research uncovered something particularly important: speciesism isn't confined to insults, idioms or agricultural terminology. It is also embedded in the stories we tell children, the language used by entertainment businesses, religious interpretations of humanity's relationship with other animals, and the marketing techniques used to make animal exploitation appealing.
-
-Three findings are especially significant.
+**Speciesism in culture** can be expressed through children’s stories, entertainment, religion, folklore, and marketing. These institutions and practices help shape which animals people value, fear, exploit, or overlook.
 
 1\. **Zoo and aquarium marketing:** A 2024 peer-reviewed discourse analysis found that Spanish zoological-industry organizations used language that objectified animals, ranked species by perceived value, and presented individuals as collections, specimens and surplus. The researchers also identified the use of compassion and conservation messaging to legitimize captivity and exhibition.
 
-
-frontiersin.org+1
-
-
 2\. **Meat marketing:** Experimental research found that calling animal killing *harvesting*, rather than killing or slaughtering, reduced empathy indirectly. Replacing beef and pork with cow and pig on restaurant menus increased empathy and disgust and reduced willingness to choose the animal-derived meal.
-
-
-pubmed.ncbi.nlm.nih.gov
-
 
 3\. **Children's literature:** A study of 217 award-winning picture books examined more than 2,200 animals. Mammals were disproportionately represented, and non-mammals were less likely to be identified at species level. Anthropomorphic representations were widespread. This raises important questions about which animals children are taught to recognize as individuals.
 
+## Entertainment
 
-pmc.ncbi.nlm.nih.gov+1
-
-
-Cultural institutions help shape which animals people value, fear, exploit or overlook.
-
-## **18. Entertainment: turning animals into performers, attractions and exhibits**
-
-High-priority category
+See [zoos](/zoos) for the institutions and their conservation claims.
 
 The entertainment industry has developed an extensive vocabulary for describing animals whose lives are organized around human amusement.
 
 The terminology often emphasizes the visitor experience rather than the animal's circumstances.
 
-## **A. Zoos and aquariums**
-
-
-12
+### Zoos and aquariums
 
 | Term                    | Linguistic mechanism | More transparent wording                                        |
 | ----------------------- | -------------------- | --------------------------------------------------------------- |
@@ -68,7 +47,7 @@ The terminology often emphasizes the visitor experience rather than the animal's
 | Educational animal      | COM                  | Animal used in an educational program                           |
 | Conservation ambassador | SEL, COM             | Individual used to promote conservation messaging               |
 
-The 2024 study by Aranceta-Reboredo and Almiron is unusually useful here because it directly analyzes institutional language.
+Aranceta-Reboredo and Almiron studied the language used by Spanish zoo, aquarium, and animal theme park trade groups. [Commodifying Compassion](https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1464190/full)
 
 It documents terminology including:
 
@@ -84,19 +63,13 @@ It documents terminology including:
 
 The researchers explain how these expressions can simultaneously individualize particularly charismatic animals and turn other individuals into anonymous members of a species or collection.
 
-
-frontiersin.org+1
-
-
-### **The charismatic-animal hierarchy**
+#### The charismatic-animal hierarchy
 
 Consider two hypothetical zoo exhibits.
-
 
 **The elephant**
 
 Given a name, biography, personality and conservation story.
-
 
 **The fish**
 
@@ -108,15 +81,11 @@ The issue is that human attention and perceived animal value can be distributed 
 
 The 2024 zoo discourse research specifically identifies the distinction between iconic individuals and other animals whose individuality disappears into collective categories.
 
-
-frontiersin.org
-
-
-This deserves a dedicated encyclopedia classification:
+This framing is an example of selective individuation:
 
 **Charisma-based moral hierarchy:** The linguistic and cultural tendency to assign greater attention, identity and perceived importance to animals considered attractive, impressive, familiar or entertaining.
 
-### **B. Animal ambassadors**
+### Animal ambassadors
 
 The word *ambassador* deserves special scrutiny.
 
@@ -139,16 +108,9 @@ This can obscure the actual relationship: humans have selected, trained or encou
 
 A 2021 systematic review examined animal ambassador encounters in zoos. These included touching, handling, feeding and other close-contact experiences. It found that evidence supporting educational benefits was limited, while some studies indicated potential welfare costs associated with intensive visitor contact and long-term exposure.
 
-
-mdpi.com
-
-
 **Preferred wording:** Describe what the individual is actually being asked or trained to do. Don't let a flattering title substitute for an examination of their circumstances.
 
-### **C. Circus terminology**
-
-
-14
+### Circus terminology
 
 | Expression       | What it can obscure                                    |
 | ---------------- | ------------------------------------------------------ |
@@ -168,16 +130,11 @@ The distinction between animal-free circus and traditional circus is particularl
 
 The *Cambridge Companion to the Circus* discusses the emergence of animal-free circus movements and how contemporary ethical concerns have challenged the use of animals in circus performances.
 
-
 Cambridge University Press & Assessment
-
 
 We should also distinguish an animal-free circus from a circus that still uses horses or other animals. The absence of exotic species does not mean the performance is free from animal exploitation.
 
-### **D. Film, television and advertising animals**
-
-
-15
+### Film, television and advertising animals
 
 Additional expressions:
 
@@ -203,9 +160,7 @@ An animal being called a star doesn't establish that they have a choice about pa
 
 **Encyclopedia distinction:** We should classify these as context-dependent objectification, not automatically condemn every production that identifies an animal actor.
 
-## **19. Hunting and fishing: the vocabulary of killing without saying killing**
-
-High-priority category
+## Hunting and fishing terminology
 
 This is one of the richest areas for the encyclopedia.
 
@@ -221,12 +176,7 @@ In hunting terminology, dead animals can be described as:
 
 Specialized foxhunting terminology has included expressions for killing, and even terms for body parts: *masks* for heads, *pads* for paws and *brushes* for tails.
 
-
-Semantic Scholar+1
-
-
-## **A. Hunting terminology**
-
+### Hunting terminology
 
 | Expression            | What it actually means or can imply                      |
 | --------------------- | -------------------------------------------------------- |
@@ -253,7 +203,7 @@ Semantic Scholar+1
 | Pest species          | Animals classified as troublesome                        |
 | Trophy animal         | Individual valued for their body or body parts           |
 
-### **B. The particularly revealing term: harvest**
+### Harvest
 
 The word *harvest* is normally associated with gathering crops.
 
@@ -270,14 +220,9 @@ The second sentence communicates the actual action.
 
 There is a useful distinction within fisheries research too. A 2026 paper in the *ICES Journal of Marine Science* argues that using *harvest* for wild fish extracted from natural ecosystems can imply an entitlement to gather those animals, and discusses replacing it with *catch* in that particular technical context.
 
-
-OUP Academic
-
-
 A more precise term is often *killed*, *captured* or *removed*, depending on what actually occurred.
 
-### **C. The language of trophy hunting**
-
+### The language of trophy hunting
 
 [osvoboditevzivali.si](https://www.osvoboditevzivali.si/osvoboditev-zivali/lov/zakaj-je-potrebno-prepovedati-lov-na-trofeje)
 
@@ -310,10 +255,7 @@ A particularly direct alternative to "bagged a buck" is:
 
 "The hunter killed a male deer."
 
-### **D. Fishing terminology**
-
-
-4
+### Fishing terminology
 
 | Expression           | What it can conceal                                                       |
 | -------------------- | ------------------------------------------------------------------------- |
@@ -335,7 +277,7 @@ A particularly direct alternative to "bagged a buck" is:
 | Fish yield           | Quantity obtained through fishing                                         |
 | Fishery resources    | Aquatic animals framed as resources                                       |
 
-### **E. Catch-and-release: an especially misleading expression**
+### Catch-and-release: an especially misleading expression
 
 The phrase sounds harmless.
 
@@ -356,15 +298,11 @@ The effects vary with species, water temperature, equipment, handling and other 
 
 A major 2007 review of recreational catch-and-release fishing examines its biological, social, historical and ethical dimensions. Another fisheries review describes why catch-and-release is not accurately characterized as entirely non-consumptive.
 
-
-Taylor & Francis Online+2
-
-
 **Preferred wording:** *Capturing and releasing fish after hooking and handling them.*
 
 We should never claim that every fish dies after release. That would be inaccurate. The problem is that the expression can conceal injury and risk even when the individual survives.
 
-## **20. Religion and theology: the language of human dominion**
+## Religion and theology
 
 This section requires particular care.
 
@@ -372,7 +310,7 @@ We are examining the language and interpretations that can justify species hiera
 
 Religious traditions contain competing and sometimes contradictory positions concerning other animals.
 
-## **A. Dominion**
+### Dominion
 
 One of the most consequential examples is the language of Genesis 1:26–28.
 
@@ -386,15 +324,7 @@ Some interpret it as domination; others understand it as responsible rule or ste
 
 Rod Preece and David Fraser's *The Status of Animals in Biblical and Christian Thought* documents this historical disagreement.
 
-
-animalsandsociety.org+1
-
-
 Paul Waldau's *The Specter of Speciesism: Buddhist and Christian Views of Animals* examines how some Christian traditions have positioned humans as categorically superior to other animals while also acknowledging traditions that depart from that hierarchy.
-
-
-OUP Academic
-
 
 Consider these expressions:
 
@@ -415,7 +345,7 @@ Consider these expressions:
 
 These entries need individual theological and historical examination. They are not all equivalent, and some are interpretations rather than direct quotations from scripture.
 
-## **B. Stewardship versus dominion**
+### Stewardship versus dominion
 
 An important counterpoint is the concept of stewardship.
 
@@ -423,15 +353,9 @@ Some Christian thinkers argue that dominion should mean responsibility for creat
 
 Dustin Crummett's 2021 paper, *Human Dominion and Wild Animal Suffering*, argues for an interpretation in which dominion entails responsibility for the welfare of individual animals.
 
-
 Cambridge University Press & Assessment
 
-
 The *Society & Animals* paper by Preece and Fraser likewise documents competing interpretations across Christian history.
-
-
-animalsandsociety.org
-
 
 This gives us a useful distinction:
 
@@ -441,8 +365,7 @@ This gives us a useful distinction:
 
 The third position goes further than merely asking humans to become better managers of animals.
 
-## **C. Sacrifice and scapegoating**
-
+### Sacrifice and scapegoating
 
 [picryl.com](https://picryl.com/media/the-vision-of-the-lamb-from-bl-royal-2-d-xiii-f-8v-90f454)
 
@@ -480,19 +403,15 @@ The imagery is deeply embedded in Christian theological language.
 
 The concern isn't that every religious use is deliberately derogatory. It is that animal suffering and killing become established symbolic frameworks through which human moral and spiritual experiences are communicated.
 
-## **D. Religious traditions are not monolithic**
+### Religious traditions are not monolithic
 
 The Oxford Handbook of Religion and Animals is an important resource because it examines animals as subjects within religious systems rather than merely symbols for human use.
 
 It covers sacrifice, dominion, companion species, kinship, agency and the ways different traditions conceptualize human-animal relationships.
 
-
-OUP Academic+1
-
-
 We should also examine Buddhist, Hindu, Jain, Islamic and Jewish traditions separately rather than treating Christianity as representative of religion in general.
 
-## **21. Folklore, mythology and animal characters**
+## Folklore, mythology and animal characters
 
 Cultural and historical analysis
 
@@ -502,14 +421,7 @@ But there is a distinction between stories that recognize animals as independent
 
 Boria Sax's chapter *Animals in Folklore*, in the *Oxford Handbook of Animal Studies*, examines representations from Aesop's fables to modern folklore. Sax argues that folklore has often attributed significant autonomy, power and understanding to animals, even where later interpretations have attempted to distance humans from those representations.
 
-
-OUP Academic+1
-
-
-## **A. The animal as a moral stereotype**
-
-
-8
+### The animal as a moral stereotype
 
 Consider familiar fables:
 
@@ -540,17 +452,13 @@ The problem is not using an animal character to teach a lesson.
 
 The problem is allowing the fictional stereotype to become the assumed reality of the animal.
 
-### **B. The busy bee**
+### The busy bee
 
 The bee is an especially interesting example.
 
 Isaac Watts's poem *Against Idleness and Mischief* made the busy bee a model of virtuous industry.
 
 The University of Michigan's *Menagerie of Animal Tales* exhibit discusses how the bee was presented to children as an example of productivity and industriousness in eighteenth-century educational literature.
-
-
-apps.lib.umich.edu+1
-
 
 The question is:
 
@@ -569,8 +477,7 @@ Some are legitimate biological terms. Others use the social organization of bees
 
 We should not conflate a bee's natural behavior with an industrial model of human productivity.
 
-### **C. The fox stereotype**
-
+### The fox stereotype
 
 The fox is one of the most culturally loaded animals in European folklore.
 
@@ -591,8 +498,7 @@ The issue is that actual fox behavior is repeatedly filtered through human judgm
 
 A fox who takes food, avoids danger or adapts to an environment isn't necessarily exhibiting human dishonesty.
 
-### **D. Wolves and the cultural villain**
-
+### Wolves and the cultural villain
 
 [earth.com](https://www.earth.com/news/hunting-wolves-to-protect-livestock-does-it-really-work/)
 
@@ -617,7 +523,7 @@ But the cultural effect can be to present wolves as inherently malicious, treach
 
 The actual animal is reduced to a symbolic villain.
 
-### **E. Animal folklore that challenges speciesism**
+### Animal folklore that challenges speciesism
 
 We should not only catalogue harmful portrayals.
 
@@ -632,26 +538,15 @@ There are also important counterexamples:
 
 Zora Kadyrbekova's 2018 study of Russian fairy tales specifically challenges the assumption that literary animals are always merely metaphors for human qualities. Her analysis identifies animal characters who retain agency and subjectivity and whose stories suggest a more equal human-animal relationship.
 
-
-Taylor & Francis Online+1
-
-
 **Encyclopedia rule:** We should distinguish animal representation from animal degradation. A story that gives an animal a personality is not inherently speciesist. A story that systematically presents animality as inferior deserves closer examination.
 
-## **22. Children's media: teaching children which animals matter**
-
-High-priority category
-
-This deserves a substantial chapter of its own.
+## Children’s media
 
 Children often encounter animals through books, cartoons, nursery rhymes, toys, educational television and advertising long before they understand animal agriculture or animal experimentation.
 
 Those representations can establish emotional categories that persist into adulthood.
 
-## **A. The mammal preference**
-
-
-8
+### The mammal preference
 
 The 2022 study *Animal Biodiversity and Specificity in Children's Picture Books* analyzed:
 
@@ -671,17 +566,11 @@ Its findings included:
 - Anthropomorphic portrayals occurred in 77.4% of books.
 - 42.1% of the animals examined were anthropomorphized.
 
-The researchers warned that children's literature could reinforce perceptions of biodiversity that focus on a relatively small portion of the animal kingdom.
-
-
-PubMed Central (PMC)+2
-
-
-This is a very interesting finding for animal liberation education.
+The researchers warned that children’s literature could reinforce perceptions of biodiversity that focus on a relatively small portion of the animal kingdom. [Animal Biodiversity and Specificity in Children’s Picture Books](https://pmc.ncbi.nlm.nih.gov/articles/PMC9131409/)
 
 A child might grow up knowing the names and personalities of dozens of dogs, cats, bears and rabbits, while knowing almost nothing about the individual lives of fish, molluscs, insects or other less culturally popular animals.
 
-### **B. Anthropomorphism: helpful or harmful?**
+### Anthropomorphism: helpful or harmful?
 
 Anthropomorphism means attributing human characteristics to nonhuman animals.
 
@@ -705,15 +594,11 @@ A 2014 study by Ganea and colleagues, *Do Cavies Talk? The Effect of Anthropomor
 
 The researchers found that anthropomorphic descriptions affected children's tendency to attribute human characteristics to animals and could influence the acquisition of factual knowledge about animals.
 
-
-PubMed Central (PMC)+1
-
-
 The right question is not whether animals should ever speak in fictional stories.
 
 It is whether children are being given opportunities to understand animals as animals, rather than only as fictional human characters.
 
-### **C. The animal hierarchy in children's entertainment**
+### The animal hierarchy in children's entertainment
 
 Consider these common character roles:
 
@@ -742,8 +627,7 @@ But they raise an important question:
 
 **Why are some animals routinely given names, families, personalities and heroic storylines, while others are routinely presented as disposable threats?**
 
-### **D. Nursery rhymes and songs**
-
+### Nursery rhymes and songs
 
 [pinterest.com](https://www.pinterest.com/pin/447967494162297612/)
 
@@ -766,9 +650,9 @@ For instance, *Who Killed Cock Robin?* makes the death of a bird the central nar
 
 The point is to investigate what children are taught to associate with animals, death, hunting and human control.
 
-## **23. Companion animals, ownership and breeding language**
+## Companion animals, ownership, and breeding
 
-High-priority category
+See [PETA’s terminology on companion animals](/peta#companion-animals) for an example of an organization using quotation marks around “pets” when discussing breeding and sale.
 
 This section needs a particularly careful distinction.
 
@@ -778,10 +662,7 @@ Conversely, using a legally accurate word such as *owner* does not establish tha
 
 Our goal is to examine how the terminology communicates the relationship.
 
-## **A. Pet versus companion animal**
-
-
-7
+### Pet versus companion animal
 
 | Expression       | What to examine                                       |
 | ---------------- | ----------------------------------------------------- |
@@ -800,19 +681,13 @@ The 2023 study by Henning, Goncalves Costa and Fernandez, *Shifting Attitudes on
 
 It identifies both ethical and practical considerations, including the risk of using different terms inconsistently or allowing terminology changes to obscure legal responsibilities.
 
-
-Sage Journals+1
-
-
 The ASPCA also advocates guardian terminology, arguing that the relationship with companion animals extends beyond ordinary property ownership.
-
 
 ASPCA
 
-
 **Our standard:** Guardian and caregiver are useful alternatives, but changing the word does not automatically abolish the legal property status of animals.
 
-## **B. Breeding and reproductive terminology**
+### Breeding and reproductive terminology
 
 | Expression          | More transparent explanation                                               |
 | ------------------- | -------------------------------------------------------------------------- |
@@ -841,7 +716,7 @@ The important issue is not that all these biological terms are wrong.
 
 The issue is how breeding language can reduce an individual to reproductive value, lineage, commercial desirability and genetic output.
 
-### **C. Shelter and rescue language**
+### Shelter and rescue language
 
 | Expression            | What to investigate                                                                        |
 | --------------------- | ------------------------------------------------------------------------------------------ |
@@ -865,16 +740,11 @@ Ending an individual's suffering when there is no reasonable alternative is diff
 
 The same word can conceal very different circumstances.
 
-## **24. Advertising and consumer marketing: selling exploitation through emotion**
-
-High-priority category
+## Advertising and consumer marketing
 
 This is where language, imagery and psychological distancing work together.
 
-
-12
-
-### **A. The happy animal marketing strategy**
+### The happy animal marketing strategy
 
 Common expressions:
 
@@ -898,9 +768,7 @@ Common expressions:
 
 These expressions can create an emotional picture of animals living pleasant lives, even when the actual commercial relationship still involves breeding, confinement, exploitation and killing.
 
-### **B. The meat paradox and linguistic dissociation**
-
-The research here is particularly compelling.
+### The meat paradox and linguistic dissociation
 
 The 2016 study *Meat Eaters by Dissociation: How We Present, Prepare and Talk About Meat Increases Willingness to Eat Meat by Reducing Empathy and Disgust* investigated several ways that presentation and terminology influence responses to meat.
 
@@ -912,14 +780,9 @@ The experiments found:
 - Describing industrial animal killing as *harvesting* rather than *killing* or *slaughtering* indirectly reduced empathy.
 - Replacing *beef* and *pork* with *cow* and *pig* on restaurant menus increased empathy and disgust.
 
+The findings show how terminology can affect the psychological distance between an individual and the food derived from their body. [Meat Eaters by Dissociation](https://pubmed.ncbi.nlm.nih.gov/27405101/) · [Meat paradox](/meat-paradox)
 
-pubmed.ncbi.nlm.nih.gov
-
-This is directly relevant to our language project.
-
-It demonstrates that terminology can affect the psychological distance between an individual and the food derived from their body.
-
-### **C. The language of meat-industry advertising**
+### The language of meat-industry advertising
 
 Helena Ellinor Widolf's 2025 *Journal of Animal Ethics* article, *The Role of Propaganda and Moral Disengagement Within Meat Industry Advertising*, identifies techniques including:
 
@@ -934,15 +797,13 @@ Helena Ellinor Widolf's 2025 *Journal of Animal Ethics* article, *The Role of Pr
 
 The article examines how advertising can encourage positive feelings about animal-derived products while marginalizing the animals involved.
 
-
 JCU Research Online
 
-
-This deserves its own classification:
+The terminology obscures the relationship between the animal and the product:
 
 **Commercial compassion manipulation:** Using imagery and language that suggest affection, happiness, care or ethical responsibility while leaving the underlying exploitation unexamined.
 
-### **D. A marketing vocabulary audit**
+### A marketing vocabulary audit
 
 | Marketing expression     | Question to ask                                                            |
 | ------------------------ | -------------------------------------------------------------------------- |
@@ -966,11 +827,11 @@ An especially important distinction:
 
 Not every environmental or welfare claim is necessarily false. A claim can be factually accurate about a particular production standard while still failing to address the underlying exploitation.
 
-## **25. Additional alphabetical entries from Volume II**
+## Terminology by context
 
 These should be added to the main A–Z dictionary.
 
-## **Entertainment and captivity**
+### Entertainment and captivity
 
 | Expression            | Classification | Critical examination                                       |
 | --------------------- | -------------- | ---------------------------------------------------------- |
@@ -994,7 +855,7 @@ These should be added to the main A–Z dictionary.
 | Elephant ride         | COM            | Treats an elephant as transportation                       |
 | Safari attraction     | COM            | Markets animal viewing and access                          |
 
-## **Hunting and fishing**
+### Hunting and fishing
 
 | Expression           | Classification | Critical examination                                           |
 | -------------------- | -------------- | -------------------------------------------------------------- |
@@ -1018,7 +879,7 @@ These should be added to the main A–Z dictionary.
 | Discard              | OBJ, COM       | Animal captured but not retained                               |
 | Bycatch mortality    | EUP, DEI       | Deaths of unintentionally captured animals                     |
 
-## **Religious and folkloric terminology**
+### Religious and folkloric terminology
 
 | Expression         | Classification | Critical examination                                             |
 | ------------------ | -------------- | ---------------------------------------------------------------- |
@@ -1038,7 +899,7 @@ These should be added to the main A–Z dictionary.
 | Busy bee           | STE, CONTEXT   | Uses an animal's behavior as a productivity ideal                |
 | Sheep mentality    | INS, STE       | Uses sheep as symbols of unthinking conformity                   |
 
-## **Advertising and consumer language**
+### Advertising and consumer language
 
 | Expression                 | Classification | Critical examination                                                 |
 | -------------------------- | -------------- | -------------------------------------------------------------------- |
@@ -1055,7 +916,7 @@ These should be added to the main A–Z dictionary.
 | Farm-to-table              | COM, EUP       | Hides the journey from living individual to commodity                |
 | Locally raised             | SEL            | Geographic origin is not evidence that exploitation has ended        |
 
-## **26. The intersectional audit**
+## Intersections with other forms of discrimination
 
 A definitive encyclopedia should not examine speciesism in isolation from other forms of discrimination.
 
@@ -1074,9 +935,7 @@ There are important intersections, but we need to distinguish genuine linguistic
 
 **Important:** The presence of an animal word doesn't automatically establish an intersectional offense. We need to examine historical usage, the target, context, and the actual discriminatory mechanism.
 
-## **Further foundational reading**
-
-These are particularly valuable additions to the research library:
+## References
 
 1. [Commodifying Compassion (2024)](https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1464190/full) — zoo, aquarium and animal theme-park discourse.
 2. [Meat Eaters by Dissociation (2016)](https://pubmed.ncbi.nlm.nih.gov/27405101/) — experimental evidence about language, empathy and meat consumption.

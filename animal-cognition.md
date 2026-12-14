@@ -26,17 +26,9 @@ citations_status: partially-verified
 
 SENTIENCE · CONSCIOUSNESS · COGNITION · EMOTION · COMMUNICATION · SENSORY BIOLOGY · INDIVIDUALITY
 
-Throughout the previous eight volumes, we have examined other animals primarily through their relationships with humans: how humans classify, exploit, commodify, protect and discuss them.
-
-This volume changes that perspective.
-
-Who are other animals independently of what humans want from them?
-
-What do they experience? How do they perceive their surroundings? How do they communicate, learn, navigate, form relationships and respond to challenges?
+Animal cognition concerns how animals perceive their surroundings, learn, communicate, navigate, form relationships, and respond to challenges. These capacities can be studied in the context of each species’ life.
 
 The objective is to understand other animals on their own terms, rather than treating humanity as the standard against which every other form of existence must be measured.
-
-One principle remains central throughout this volume:
 
 **Animals do not need to demonstrate human-like intelligence, emotions or behavior to deserve freedom from human exploitation.**
 
@@ -82,9 +74,6 @@ The declaration identifies three particularly important conclusions:
 - There is a realistic possibility of conscious experience in all vertebrates and many invertebrates, including insects, decapod crustaceans and cephalopod molluscs.
 - Where a realistic possibility of consciousness exists, ignoring that possibility in decisions affecting animals is irresponsible.
 
-
-sites.google.com+1
-
 ## **The scientific landscape of animal consciousness**
 
 **Strong scientific support**
@@ -126,10 +115,6 @@ An influential research framework evaluates eight criteria:
 
 This framework has been applied to cephalopods, decapod crustaceans and insects.
 
-
-onlinelibrary.wiley.com+2
-
-
 No single criterion conclusively proves subjective experience. The strength of the framework comes from examining multiple independent lines of evidence together.
 
 **The absence of a human-like brain is not, by itself, evidence of the absence of experience.**
@@ -149,9 +134,6 @@ Rather than ranking animals from least conscious to most conscious, the authors 
 | Unity               | How is information integrated into a coherent experience?          |
 | Temporality         | How are experiences connected across time?                         |
 | Selfhood            | What forms of awareness of self might the animal possess?          |
-
-
-pubmed.ncbi.nlm.nih.gov+2
 
 This provides a scientific alternative to the conventional assumption that all animals occupy a single ladder of intelligence or consciousness with humans at the top.
 
@@ -179,9 +161,6 @@ The research literature documents capacities involving:
 - Responses to the emotional states of other pigs.
 - Learning through interaction with their environment.
 
-
-escholarship.org+1
-
 ### **Challenging the pig stereotypes**
 
 | Conventional stereotype     | More accurate interpretation                                                          |
@@ -206,9 +185,7 @@ Marino and Allen's 2017 review, *The Psychology of Cows*, examines cattle cognit
 
 It challenges the conventional representation of cows as passive, interchangeable agricultural resources.
 
-
 Animal Behavior and Cognition
-
 
 Important areas of cattle behavior include social recognition, learning, memory, maternal relationships, individual temperament and responses to separation.
 
@@ -227,10 +204,6 @@ Those measurements describe characteristics that humans value within production 
 Research involving domesticated mammals has documented sophisticated forms of social recognition.
 
 A 2021 review of domestic mammals' sociocognitive abilities reports, among other findings, that sheep and horses can recognize photographs of familiar human caregivers and that pigs can respond to human pointing gestures.
-
-
-pubmed.ncbi.nlm.nih.gov
-
 
 These findings challenge several established stereotypes.
 
@@ -253,10 +226,6 @@ Goldenberg and Wittemyer's 2020 review examines elephant behavior toward dead el
 
 Separate research on free-ranging Asian elephants documents responses to dying and dead members of their species consistent with distress and some awareness of death.
 
-
-pubmed.ncbi.nlm.nih.gov+1
-
-
 ### **Do elephants grieve?**
 
 The observed behaviors are consistent with grief-related responses, but scientists cannot directly establish that elephants experience bereavement in precisely the same way humans do.
@@ -277,10 +246,6 @@ Research into cetaceans demonstrates why the absence of human speech should neve
 Bottlenose dolphins develop distinctive learned whistles that communicate information about individual identity.
 
 Research has demonstrated that dolphins can extract identity information from the structure of these whistles independently of ordinary voice characteristics.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
 
 Calling these whistles the dolphin equivalent of names can be a useful analogy, provided we recognize that they are not necessarily identical to human naming systems.
 
@@ -310,9 +275,6 @@ Additional clicks that modify a sequence.
 
 Schematic illustrations of the four features, not recordings or measured whale vocalizations.
 
-
-nature.com+1
-
 The research establishes greater structural complexity than previously recognized.
 
 It does not establish that humans have translated sperm whale language or identified the precise meaning of every vocalization.
@@ -324,10 +286,6 @@ That distinction is important because sensational headlines can exaggerate scien
 Some whale populations maintain socially learned vocal traditions, migration routes and foraging behaviors.
 
 Research into animal culture documents the transmission of new humpback whale songs across large geographical areas.
-
-
-journals.sagepub.com+1
-
 
 These findings demonstrate that animal societies can contain traditions that are not adequately explained as genetically fixed behavioral patterns.
 
@@ -373,10 +331,7 @@ The research identifies evidence relevant to:
 - Individual personality differences.
 - Maternal behavior.
 
-
-link.springer.com+1
-
-Chickens are especially important to this encyclopedia because they are simultaneously among the most commercially exploited birds and among the animals most frequently associated with stupidity.
+Chickens are among the most commercially exploited birds and are frequently associated with stupidity in popular language.
 
 | Speciesist expression           | Associated stereotype          |
 | ------------------------------- | ------------------------------ |
@@ -408,10 +363,6 @@ Research examines:
 - Planning-related behavior.
 
 A 2026 systematic review examining two decades of corvid cognitive-development research identifies substantial findings alongside important limitations, including small samples, a concentration on captive individuals and gaps in longitudinal research.
-
-
-link.springer.com+1
-
 
 ### **The problem with calling crows feathered apes**
 
@@ -448,15 +399,7 @@ Culum Brown's 2015 review, *Fish Intelligence, Sentience and Ethics*, examines e
 
 The literature includes research into spatial memory, social learning, problem-solving, numerical discrimination and complex environmental perception. Brown concludes that the evidence provides substantial grounds for recognizing pain experience in fish.
 
-
-pubmed.ncbi.nlm.nih.gov+1
-
-
 Some researchers have challenged particular methods and interpretations used in fish-pain studies. The scientific debate concerns how best to distinguish subjective pain from unconscious responses to damaging stimuli.
-
-
-academic.oup.com+1
-
 
 The existence of this debate is not evidence that fish cannot experience pain.
 
@@ -471,10 +414,6 @@ Fish can retain learned information substantially longer than a few seconds. The
 A 2019 study investigated whether cleaner wrasse (*Labroides dimidiatus*) could pass a version of the mirror mark test.
 
 The fish displayed behavior consistent with passing several stages of the test, including inspecting their reflections and responding to experimentally applied marks.
-
-
-pmc.ncbi.nlm.nih.gov+1
-
 
 This finding presents two possibilities:
 
@@ -494,9 +433,6 @@ Both possibilities warrant investigation.
 | Numerical discrimination | Distinguishing quantities                                        |
 | Self-recognition         | Cleaner wrasse mirror experiments                                |
 | Sensory perception       | Detection of electrical fields, water movement and chemical cues |
-
-
-pmc.ncbi.nlm.nih.gov+1
 
 Fish are not merely a mass of interchangeable organisms swimming through water.
 
@@ -519,10 +455,6 @@ Areas of investigation include:
 - Parental care in particular species.
 
 The New York Declaration explicitly includes reptiles among the vertebrates for whom consciousness is considered a realistic possibility.
-
-
-sites.google.com
-
 
 ### **Reptilian stereotypes**
 
@@ -604,11 +536,7 @@ Major research gaps
 
 These scores describe confidence in available scientific evidence. They are not measurements of how much consciousness an animal possesses.
 
-
-Wiley Online Library+1
-
 The authors make a particularly important observation: where groups failed to satisfy a criterion, this generally reflected insufficient evidence rather than evidence demonstrating absence of the relevant capacity.
-
 
 ### **Correcting popular octopus claims**
 
@@ -649,9 +577,6 @@ Crump and colleagues' 2022 review found:
 | Astacid lobsters and crayfish          | Substantial evidence                           |
 | Penaeid shrimp                         | Weaker evidence with significant research gaps |
 
-
-wellbeingintlstudiesrepository.org+1
-
 ### **What distinguishes reflexes from potentially experienced pain?**
 
 Consider an animal withdrawing from a damaging stimulus.
@@ -676,10 +601,6 @@ But the relevant scientific question is whether their nervous systems can suppor
 
 The absence of a human-style cerebral cortex does not independently establish that subjective pain is impossible.
 
-
-pmc.ncbi.nlm.nih.gov+1
-
-
 ## **Part VI — Insects and arachnids**
 
 ## **20. Insect pain: one of the most consequential research developments**
@@ -692,10 +613,6 @@ Their assessment found particularly strong evidence for two groups of adult inse
 - Blattodea: cockroaches and termites.
 
 Under their framework, these groups satisfied six evidence criteria. The review also identified substantial evidence in other groups and significant research gaps involving immature developmental stages.
-
-
-sciencedirect.com+1
-
 
 This is particularly important because these are precisely the animals that humans frequently classify as worthless, disgusting or disposable.
 
@@ -720,10 +637,6 @@ Researchers observed bees voluntarily rolling small wooden balls.
 
 The behavior was repeated, was not necessary to obtain food, and differed from immediate functional behavior. The authors concluded that the activity satisfied established criteria for object play.
 
-
-sciencedirect.com
-
-
 Conceptual illustration of the bumblebee ball-rolling experiment, not an exact reconstruction of the experimental apparatus.
 
 This does not prove that bees experience fun in precisely the same way humans do.
@@ -738,14 +651,9 @@ A 2023 study published in *Science* found that social learning influences the de
 
 Young bees' experiences with other bees affected aspects of their own dance communication.
 
-
-pubmed.ncbi.nlm.nih.gov
-
-
 This demonstrates that communication can involve both evolved behavioral mechanisms and learning through social experience.
 
 ## **23. Mosquitoes: the animals everyone forgets**
-
 
 They are almost universally discussed through their relationship to human inconvenience, disease transmission and extermination.
 
@@ -806,10 +714,6 @@ Spider cognition research investigates behavioral flexibility, hunting strategie
 
 A 2024 philosophical and scientific discussion, *Rethinking Sentience: Invertebrates as Worthy of Moral Consideration*, reviews evidence relevant to arachnids and other frequently overlooked invertebrates.
 
-
-link.springer.com
-
-
 Jumping spiders, particularly those studied in the genus *Portia*, are valuable examples of complex visually guided behavior.
 
 However, evidence concerning spider sentience remains less comprehensively assessed than evidence concerning several insect and decapod crustacean groups.
@@ -820,11 +724,9 @@ That research gap deserves acknowledgment, not automatic exclusion.
 
 ## **Part VII — The animals largely absent from animal-rights discussions**
 
-This may be the most distinctive section of Volume IX.
-
 Animal advocacy often concentrates on species whose experiences are already relatively familiar to humans.
 
-A genuinely comprehensive animal-liberation encyclopedia must also investigate animals whose biological organization is radically unfamiliar.
+Animals whose biology differs substantially from that of humans can pose different questions about how to study their experiences.
 
 ## **26. Bivalves: mussels, oysters, clams and scallops**
 
@@ -833,10 +735,6 @@ Bivalves are animals belonging to the phylum Mollusca.
 They generally lack a centralized brain comparable to those of cephalopods or vertebrates. However, they possess nervous tissue organized around ganglia and connecting neural pathways.
 
 The research literature discusses sensory responses and coordinated behaviors, but provides much less evidence concerning subjective experience than exists for octopuses, insects or decapod crustaceans.
-
-
-link.springer.com
-
 
 ### **What do we actually know?**
 
@@ -879,10 +777,6 @@ Some gastropods have become important scientific subjects in research on learnin
 
 The sea hare *Aplysia*, for example, has been extensively studied in investigations of habituation, sensitization and associative learning.
 
-
-onlinelibrary.wiley.com
-
-
 These findings do not prove that every snail or slug experiences pain consciously.
 
 They do establish that animals often dismissed as behaviorally insignificant possess nervous systems capable of learning-related changes.
@@ -920,10 +814,6 @@ Many cnidarians possess distributed neural networks rather than a centralized br
 A particularly important 2023 study in *Current Biology* investigated associative learning in the Caribbean box jellyfish *Tripedalia cystophora*.
 
 The researchers found evidence that these jellyfish could learn associations between visual cues and collisions, subsequently modifying obstacle-avoidance behavior.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
 
 This finding matters because it challenges the assumption that associative learning necessarily requires a centralized brain.
 
@@ -963,10 +853,6 @@ Sponges and placozoans belong to the animal kingdom but lack conventional neuron
 
 Sponges can nevertheless coordinate certain cellular and bodily responses without a nervous system.
 
-
-pmc.ncbi.nlm.nih.gov+1
-
-
 ### **Scientific versus ethical questions**
 
 | Question                                                       | Answer                                           |
@@ -976,7 +862,7 @@ pmc.ncbi.nlm.nih.gov+1
 | Can sponges coordinate biological responses?                   | Yes.                                             |
 | Does that establish consciousness?                             | No.                                              |
 | Is sponge sentience scientifically established?                | No.                                              |
-| Does the principle of non-exploitation apply to sponges? | Yes. Sponges are animals. See Volume VI for the ethical reasoning. |
+| Does the principle of non-exploitation apply to sponges? | Yes. Sponges are animals. See [animal ethics](/animal-ethics). |
 
 The distinction between science and philosophy is particularly important here.
 
@@ -998,31 +884,23 @@ This means that living in the same physical environment does not necessarily mea
 
 ## **33. Animal sensory capabilities**
 
-
 **Electroreception**
 
 Sharks and rays can detect weak electrical fields through specialized sensory structures, including the ampullae of Lorenzini.
-
 
 **Mammalian electroreception**
 
 Platypuses detect electrical signals associated with other organisms while foraging underwater.
 
-
 **Infrared detection**
 
 Certain snakes possess specialized structures that detect thermal radiation.
-
 
 **Ultraviolet perception**
 
 Bees can detect wavelengths outside ordinary human visual perception, revealing flower patterns humans cannot normally see.
 
 Research into electroreception documents its presence in numerous fish species as well as selected mammals.
-
-
-onlinelibrary.wiley.com
-
 
 ### **A wider sensory dictionary**
 
@@ -1042,10 +920,6 @@ onlinelibrary.wiley.com
 | Tactile chemical sensing      | Octopuses through specialized sucker receptors          |
 
 Magnetoreception is particularly interesting because behavioral evidence supports magnetic sensing in numerous animals, while the exact biological mechanisms remain unresolved in many cases.
-
-
-journals.physiology.org+1
-
 
 ### **The intelligence-test problem**
 
@@ -1075,15 +949,7 @@ A 2020 systematic review and meta-analysis examined judgment-bias experiments ac
 
 This literature provides a method for investigating whether affective conditions influence how animals respond to ambiguous information, although study designs and results vary.
 
-
-pubmed.ncbi.nlm.nih.gov
-
-
 Earlier research also examined pessimistic-like judgment biases in honeybees following simulated threatening experiences.
-
-
-pubmed.ncbi.nlm.nih.gov
-
 
 These studies do not establish that animals experience human psychiatric conditions in identical ways.
 
@@ -1109,10 +975,6 @@ Commonly investigated traits include:
 | Behavioral flexibility | Responsiveness to changing circumstances             |
 
 A 2009 meta-analysis by Bell, Hankison and Laskowski examined behavioral repeatability across animal research, providing an important foundation for the scientific study of individual behavioral differences.
-
-
-pubmed.ncbi.nlm.nih.gov+1
-
 
 This research challenges the idea that members of another species are interchangeable.
 
@@ -1150,10 +1012,6 @@ Research has documented death-related behaviors among elephants, primates, whale
 
 A 2018 review of cetacean responses to dead members of their species examined behaviors that included attention toward bodies and forms of supportive or carrying behavior.
 
-
-pubmed.ncbi.nlm.nih.gov
-
-
 We should distinguish:
 
 - Recognition of a dead individual.
@@ -1176,10 +1034,6 @@ Culture is not necessarily exclusive to humans.
 In comparative animal research, culture can refer to behavior shared within populations and maintained through social learning.
 
 Examples discussed in the literature include chimpanzee tool-use traditions, whale vocal traditions, learned migration routes and bird-song dialects.
-
-
-journals.sagepub.com+1
-
 
 This has important implications for conservation and animal liberation.
 
@@ -1272,7 +1126,6 @@ Keeping these categories separate protects the credibility of the entire encyclo
 ## **Part XI — The scientific species reference**
 
 ## **Animal consciousness and cognition reference**
-
 
 MammalsPigs, cows, dogs, rats, elephants, whales
 

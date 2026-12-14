@@ -35,10 +35,7 @@ At the same time, humans have questioned the morality of exploiting other animal
 
 Veganism is neither an internet trend nor simply a modern dietary preference. The organized vegan movement emerged in 1944, but the philosophical traditions questioning humanity's treatment of other animals extend much further into history.
 
-This volume investigates two interconnected histories:
-
-- How animal exploitation became institutionalized.
-- How humans began challenging and rejecting that exploitation.
+The history of human–animal relations includes the [institutionalization of animal exploitation](/institutional-speciesism) and the movements that challenged it.
 
 **Understanding how a practice became normal is not the same thing as establishing that it is morally justified.**
 
@@ -68,7 +65,7 @@ Understanding prehistoric behavior is important, but it should not be confused w
 | Did humans develop tools to kill animals?   | Does technological superiority establish moral permission?        |
 | Did humans compete with other predators?    | Does competition justify treating unrelated animals as resources? |
 
-This connects directly to Volume VII.
+See [arguments against veganism](/arguments-against-veganism).
 
 An evolutionary explanation can establish why a behavior developed without establishing whether humans should continue that behavior under substantially different circumstances.
 
@@ -129,10 +126,6 @@ Approximate historical sequence. Domestication was a gradual and geographically 
 
 Archaeological and genetic research continues to revise our understanding of animal domestication. Dogs predate settled agriculture, while the domestication of major agricultural animals developed substantially during the Neolithic period.
 
-
-academic.oup.com+2
-
-
 ## **3. The three pathways to domestication**
 
 Domestication research commonly distinguishes several pathways through which relationships between humans and other animals developed.
@@ -169,10 +162,6 @@ Instead of relying exclusively on encountering free-living animals, agricultural
 
 Domestication research connects these developments with broader changes in settlement patterns, labor, ecological modification and the emergence of complex economies.
 
-
-pmc.ncbi.nlm.nih.gov+1
-
-
 This marks an important historical distinction.
 
 An animal encountered while hunting and an animal deliberately bred into a commercial production system occupy different relationships with humans.
@@ -197,7 +186,7 @@ Historically, domesticated animals have served as:
 | Material production | Skin, hair, fibers, fat and bones                 |
 | Social status       | Ownership of animals as a demonstration of wealth |
 
-This established many of the commercial assumptions we examined in Volume IV.
+See [institutional speciesism](/institutional-speciesism) for the commercial and legal assumptions behind these practices.
 
 The modern language of livestock, inventory, breeding stock and productivity did not emerge from nowhere.
 
@@ -223,10 +212,6 @@ Buddhist traditions also contain teachings concerning compassion toward animals,
 
 A 2026 historical discussion by Harvard Divinity School's Center for the Study of World Religions examines these traditions and the development of animal protection within them.
 
-
-cswr.hds.harvard.edu
-
-
 These traditions should not automatically be described as identical to modern vegan abolitionism.
 
 Their moral frameworks can encompass spiritual development, rebirth, nonviolence and obligations extending beyond animal exploitation.
@@ -238,10 +223,6 @@ Nevertheless, they demonstrate that serious ethical concern for other animals ha
 During the third century BCE, Emperor Ashoka issued edicts that included restrictions on certain forms of animal killing and provisions concerning the treatment of animals.
 
 These measures are particularly important because they demonstrate that concern for animals was capable of influencing governance long before modern Western animal-welfare legislation.
-
-
-cswr.hds.harvard.edu
-
 
 Ashoka's policies did not constitute complete abolition of animal exploitation.
 
@@ -263,10 +244,6 @@ Several ancient Mediterranean philosophers questioned the treatment of other ani
 The historical record is not equally reliable for every philosopher.
 
 Pythagoras, for example, left no surviving writings of his own, and later accounts disagree about the precise scope of his dietary restrictions.
-
-
-plato.stanford.edu
-
 
 ### **The danger of historical misclassification**
 
@@ -339,9 +316,7 @@ Nevertheless, animal-machine thinking became an important subject of criticism a
 
 Henry Salt explicitly identified Cartesian philosophy as one of the intellectual obstacles to recognizing animal rights in his 1892 work.
 
-
 Wikisource, the free online library+1
-
 
 ### **The modern remnants of animal-machine thinking**
 
@@ -367,10 +342,6 @@ This differs from the position that humans owe duties directly to the animals af
 
 Contemporary Kantian philosophers, including Christine Korsgaard, have challenged that limitation and developed accounts recognizing other animals as direct objects of moral concern.
 
-
-plato.stanford.edu+1
-
-
 The distinction is particularly important:
 
 | Human-centered protection                                      | Animal-centered protection                                                        |
@@ -392,10 +363,6 @@ He famously asked:
 > The question is not, Can they reason? nor, Can they talk? but, Can they suffer?
 
 Bentham's contribution helped shift ethical attention toward the actual experiences of animals rather than whether they possessed capacities traditionally associated with humans.
-
-
-academic.oup.com
-
 
 However, suffering-based consideration is not necessarily equivalent to abolitionism.
 
@@ -426,9 +393,6 @@ Different societies developed protections at different times, for different reas
 | 1960 | India                | Prevention of Cruelty to Animals Act enacted.                                         |
 | 1966 | United States        | Laboratory Animal Welfare Act enacted, later expanded and renamed.                    |
 
-
-cambridge.org+5
-
 ### **A crucial historical distinction**
 
 Early animal-cruelty laws frequently protected animals while accepting their continued use as property.
@@ -453,9 +417,6 @@ Established in Britain, initially without the royal designation, to promote and 
 
 Founded by Henry Bergh after his exposure to organized animal-protection efforts in Britain.
 
-
-americanbar.org+1
-
 These organizations represent important developments in the institutional recognition of animal cruelty.
 
 They also illustrate the difference between the original animal-protection movement and later animal-liberation philosophies.
@@ -477,10 +438,6 @@ Opposition to vivisection involved questions about:
 Britain's 1875 Royal Commission on Vivisection and the resulting Cruelty to Animals Act of 1876 represent important historical milestones.
 
 The legislation introduced a regulatory framework for animal experimentation rather than abolishing it.
-
-
-ncbi.nlm.nih.gov+1
-
 
 The controversy established a question that remains unresolved in many contemporary debates:
 
@@ -532,10 +489,6 @@ The Chicago Union Stock Yards opened in December 1865 and became a major center 
 
 Refrigerated railway transportation subsequently helped commercial businesses distribute animal flesh far beyond the locations where animals were killed.
 
-
-ilsos.gov+2
-
-
 This development is particularly relevant to our language and psychology research.
 
 Consumers became increasingly separated from the individual animals, the locations where they were killed and the processes transforming them into commercial products.
@@ -550,7 +503,7 @@ Consumers became increasingly separated from the individual animals, the locatio
 | Linguistic     | Commercial terminology replaces individual identities.                   |
 | Organizational | Responsibility is distributed among numerous companies and institutions. |
 
-This interpretation connects historical industrialization with the research on meat dissociation and moral disengagement examined in Volume V.
+This interpretation connects historical industrialization with [meat dissociation](/meat-paradox) and [moral disengagement](/psychology-of-speciesism).
 
 ## **17. Upton Sinclair and *The Jungle***
 
@@ -559,10 +512,6 @@ In 1906, Upton Sinclair published The Jungle, exposing conditions within Chicago
 The book drew attention particularly to worker exploitation, unsanitary production conditions and public-health concerns.
 
 It became an important part of the historical context surrounding US food-safety reform.
-
-
-ilsos.gov
-
 
 However, the resulting concern for food safety did not establish an animal-liberation movement.
 
@@ -602,32 +551,19 @@ His work addressed:
 - Arguments concerning supposed necessity.
 - Reform and social progress.
 
-
-pressbooks.library.torontomu.ca+1
-
 ### **Salt and speciesist language**
 
 Particularly relevant to our original encyclopedia is Salt's criticism of expressions such as *dumb animals* and *brute beasts*.
 
 A contemporary review of his book in *Nature* even discussed his objections to terminology such as *live stock* and other expressions implying animal inferiority.
 
-
-nature.com+1
-
-
 This means that the philosophical criticism of speciesist language substantially predates the invention of the word *speciesism*.
-
-
 
 ### **Salt's argument about necessity**
 
 Salt also criticized the tendency to stretch the meaning of necessity until almost any established practice could be defended.
 
 He recognized that people involved in animal experimentation, animal consumption and other practices frequently asserted that their particular use of animals was indispensable.
-
-
-gutenberg.org
-
 
 That is strikingly similar to the discussions we documented in Volumes VI and VII.
 
@@ -642,10 +578,6 @@ The establishment of the Vegetarian Society in Britain on September 30, 1847, re
 The movement brought together people motivated by religious beliefs, health, humanitarian concerns and other philosophical commitments.
 
 The American Vegetarian Society followed in 1850.
-
-
-Vegetarian Society+1
-
 
 However, vegetarianism did not necessarily reject all forms of animal exploitation.
 
@@ -673,10 +605,6 @@ The name appeared in the movement's early newsletter, *The Vegan News*.
 
 The Vegan Society preserves the history of its founding, and Donald Watson's family subsequently donated his historical archive, including early publications and personal papers.
 
-
-The Vegan Society+1
-
-
 ### **Why the distinction mattered**
 
 The new movement emerged partly from recognizing that abstaining from animal flesh did not resolve the exploitation involved in milk and egg production.
@@ -701,9 +629,6 @@ The history of veganism involves several distinct stages that are often incorrec
 | 1979              | The Vegan Society underwent organizational and definitional changes.         |
 | 1988              | A version substantially resembling its contemporary definition was in use.   |
 
-
-Understand Veganism+2
-
 ### **The distinction between 1949, 1950 and 1951**
 
 Cross's 1949 writings identified the need to define veganism as a principle.
@@ -724,10 +649,6 @@ Cross reported the following definition:
 
 — Leslie J. Cross, *Veganism Defined*, 1951.
 
-
-Gentle World+1
-
-
 Cross’s definition can be stated in modern language:
 
 > Veganism is the principle that humans should live without exploiting other animals.
@@ -742,9 +663,7 @@ Cross's explanation of the new constitution is particularly valuable because it 
 
 The constitutional objectives included ending human exploitation of animals through food, commodities, work, hunting, vivisection and other forms of use.
 
-
 Understand Veganism
-
 
 This establishes that the broader scope of veganism is not a recent expansion invented by contemporary activists.
 
@@ -770,10 +689,6 @@ The Vegan Society's current definition differs in wording from the original cons
 Its contemporary definition explicitly describes veganism as a philosophy and way of living, addresses practical limitations, and promotes animal-free alternatives.
 
 The Society's historical account states that the current general formulation was in use by winter 1988, following earlier revisions.
-
-
-The Vegan Society+1
-
 
 ### **Comparing the formulations**
 
@@ -808,10 +723,6 @@ The British government subsequently appointed a committee chaired by Roger Bramb
 
 The committee published its report in 1965.
 
-
-link.springer.com+1
-
-
 This sequence represents a major development in the history of animal welfare:
 
 - Industrial production practices became a subject of sustained public scrutiny.
@@ -839,9 +750,6 @@ The modern formulation developed subsequently, notably through the British farm 
 
 Animal-welfare framework developed from the historical work of the Brambell Committee and later advisory bodies.
 
-
-pmc.ncbi.nlm.nih.gov+1
-
 These freedoms represent important recognition that animals have physical and behavioral needs beyond remaining alive and commercially productive.
 
 However, the framework does not establish an unconditional freedom from human exploitation.
@@ -866,10 +774,6 @@ Naming a form of discrimination makes it possible to discuss the underlying patt
 
 Ryder's terminology was subsequently popularized through the work of Peter Singer.
 
-
-academic.oup.com
-
-
 ## **27. Peter Singer and *Animal Liberation* — 1975**
 
 Singer's *Animal Liberation* brought philosophical discussion of animal exploitation to a much wider audience.
@@ -892,9 +796,7 @@ His campaigns addressed animal experimentation at the American Museum of Natural
 
 The Library of Congress preserves his papers, including extensive documentation of campaigns involving Revlon, the Draize test and the Coalition to Abolish the LD50.
 
-
 Library of Congress
-
 
 His work illustrates the development of organized advocacy directed at institutions rather than solely individual consumers.
 
@@ -918,10 +820,6 @@ Regan emphasized the inherent value of individuals meeting his subject-of-a-life
 
 This established an influential alternative to utilitarian animal ethics.
 
-
-academic.oup.com+1
-
-
 The distinction continues to shape movement debates:
 
 | Utilitarian question                                | Rights-based question                                 |
@@ -938,7 +836,7 @@ These are different philosophical questions and can produce different conclusion
 
 The animal-rights movement became increasingly concerned with the structural position of animals within legal and commercial systems.
 
-Important works examined in Volume VI include:
+Works on [animal ethics](/animal-ethics) include:
 
 | Year | Author                 | Work                                                 |
 | ---- | ---------------------- | ---------------------------------------------------- |
@@ -975,7 +873,6 @@ When placed alongside Henry Salt's 1892 criticism of animal terminology, we can 
 | 2001               | Dedicated study of animal equality and linguistic liberation                |
 | 2020s              | Empirical investigation of speciesism in everyday language                  |
 
-
 This provides the original speciesist-language encyclopedia with a much stronger historical foundation.
 
 ## **Part XI — Contemporary legal recognition and its limitations**
@@ -995,9 +892,6 @@ Selected milestones include:
 | 2006 | United Kingdom | Animal Welfare Act                                                        |
 | 2009 | European Union | Lisbon Treaty framework incorporating animal sentience through Article 13 |
 | 2015 | New Zealand    | Animal Welfare Act amended to explicitly recognize animal sentience       |
-
-
-National Agricultural Library+5
 
 Article 13 of the Treaty on the Functioning of the European Union requires consideration of animal welfare in specified policy areas while also recognizing provisions and customs relating to religious rites, cultural traditions and regional heritage.
 
@@ -1083,9 +977,6 @@ This illustrates an application of non-exploitation:
 | HIST-22 | The majority has always accepted animal exploitation without objection.    | Historical opposition has been documented across different periods and cultures.  |
 
 ## **Part XIV — Master historical timeline**
-
-
-
 
 Pre-agricultural period
 
