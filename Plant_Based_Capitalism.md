@@ -15,6 +15,8 @@ A purchase of a plant-derived product can affect inventory, investment, and futu
 
 Independent vegan companies may make it easier to support businesses that avoid animal exploitation across their operations. Larger distributors can offer access, lower prices, or wider availability, while their market power can squeeze smaller producers or make choices more uniform. Store-brand products, homemade alternatives, and products from independent businesses can play different roles. Those options depend on what is available to the purchaser.
 
+Corporate ownership is also relevant to the resources companies can devote to lobbying, scientific research, and public education. A purchase generates revenue for a seller. Whether that company funds a specific policy effort requires separate evidence. See [agricultural lobbying and the US dietary guidelines lawsuit](/institutional-speciesism#us-dietary-guidelines-lawsuit).
+
 ## Corporate claims and supply chains
 
 *Plant-based* can describe a product’s composition without establishing an ethical commitment by the parent company. [Veganwashing](/veganwashing) concerns marketing that creates a wider ethical impression than the evidence supports. A plant-based product can also have questions about animal testing, worker treatment, or environmental damage, each of which needs its own evidence. Product certification should be interpreted within its scope.

@@ -329,6 +329,15 @@ Who has the resources to participate in policy formation, and whose interests ar
 
 Animal agriculture has organized commercial stakeholders. Individual animals do not have equivalent representation in the political process.
 
+#### US dietary guidelines lawsuit
+
+On August 19, 2026, the Physicians Committee for Responsible Medicine (PCRM), led by Neal Barnard, filed suit against the US Departments of Agriculture and Health and Human Services in the US District Court for the District of Columbia. PCRM alleges that the agencies sidelined their formally chartered Dietary Guidelines Advisory Committee and relied on a separately assembled panel whose members included people with ties to the meat and dairy industries. PCRM argues that the process did not comply with federal advisory committee transparency requirements and asks the court to withdraw the 2025–2030 Dietary Guidelines and require a new process. The filing establishes that the challenge was brought. The alleged industry influence and legal violations are claims by the plaintiff. [Court docket, No. 1:26-cv-02911](https://dockets.justia.com/docket/district-of-columbia/dcdce/1%3A2026cv02911/295691) · [PCRM’s announcement](https://www.pcrm.org/news/news-releases/physicians-sue-government-withdraw-dietary-guidelines-americans) · [Independent reporting](https://www.statnews.com/2026/08/19/physician-group-sues-trump-administration-over-dietary-guidelines-food-pyramid-hhs-usda/)
+
+The case raises questions about who selects scientific advisers, how financial ties are disclosed, and what role outside reviewers play in public guidance. Corporate influence can also operate through lobbying, research funding, and educational materials. A financial tie is relevant to assessing conflicts of interest. Evidence of a tie alone does not establish that it changed a recommendation. [November 30, 2026 discussion with Barnard and PCRM attorney Deborah Dubow Press](https://www.pcrm.org/news/exam-room-podcast/doctors-sue-over-secret-dietary-panel-dr-neal-barnard-deborah-dubow-press)
+
+Nutrition advocacy addresses questions about human health and how public recommendations are made. [Animal liberation advocacy](/animal-liberation-advocacy) addresses how humans treat other animals. Transparent nutrition guidance can help challenge claims that using animals for food is necessary. Veganism’s principle of non-exploitation applies independently of any health benefit. The institutional question also matters when comparing the composition of a plant-based product with the broader activities its seller’s revenue can support. See [plant-based capitalism](/plant_based_capitalism).
+
+
 That is a significant structural asymmetry.
 
 ## Education: teaching exploitation as ordinary life
