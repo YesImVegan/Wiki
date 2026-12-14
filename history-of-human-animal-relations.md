@@ -316,7 +316,6 @@ Nevertheless, animal-machine thinking became an important subject of criticism a
 
 Henry Salt explicitly identified Cartesian philosophy as one of the intellectual obstacles to recognizing animal rights in his 1892 work.
 
-Wikisource, the free online library+1
 
 ### **The modern remnants of animal-machine thinking**
 

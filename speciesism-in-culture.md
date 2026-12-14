@@ -12,11 +12,11 @@ citations_status: partially-verified
 
 **Speciesism in culture** can be expressed through children’s stories, entertainment, religion, folklore, and marketing. These institutions and practices help shape which animals people value, fear, exploit, or overlook.
 
-1\. **Zoo and aquarium marketing:** A 2024 peer-reviewed discourse analysis found that Spanish zoological-industry organizations used language that objectified animals, ranked species by perceived value, and presented individuals as collections, specimens and surplus. The researchers also identified the use of compassion and conservation messaging to legitimize captivity and exhibition.
+1\. **Zoo and aquarium marketing:** A 2024 peer-reviewed discourse analysis found that Spanish zoological-industry organizations used language that objectified animals, ranked species by perceived value, and presented individuals as collections, specimens and surplus. The researchers also identified the use of compassion and conservation messaging to legitimize captivity and exhibition. [Commodifying Compassion](https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1464190/full)
 
-2\. **Meat marketing:** Experimental research found that calling animal killing *harvesting*, rather than killing or slaughtering, reduced empathy indirectly. Replacing beef and pork with cow and pig on restaurant menus increased empathy and disgust and reduced willingness to choose the animal-derived meal.
+2\. **Meat marketing:** Experimental research found that calling animal killing *harvesting*, rather than killing or slaughtering, reduced empathy indirectly. Replacing beef and pork with cow and pig on restaurant menus increased empathy and disgust and reduced willingness to choose the animal-derived meal. [Meat Eaters by Dissociation](https://pubmed.ncbi.nlm.nih.gov/27405101/)
 
-3\. **Children's literature:** A study of 217 award-winning picture books examined more than 2,200 animals. Mammals were disproportionately represented, and non-mammals were less likely to be identified at species level. Anthropomorphic representations were widespread. This raises important questions about which animals children are taught to recognize as individuals.
+3\. **Children's literature:** A study of 217 award-winning picture books examined more than 2,200 animals. Mammals were disproportionately represented, and non-mammals were less likely to be identified at species level. Anthropomorphic representations were widespread. These patterns affect which animals children encounter as identifiable individuals. [Animal Biodiversity and Specificity in Children’s Picture Books](https://pmc.ncbi.nlm.nih.gov/articles/PMC9131409/)
 
 ## Entertainment
 
