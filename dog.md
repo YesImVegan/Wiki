@@ -10,6 +10,8 @@ The **dog** is a domesticated member of the family Canidae. Dogs who depend on p
 
 ## Plant-based diets
 
+**Vegans do not feed their dogs or cats animal products when a nutritionally complete animal-free diet meets the animal’s needs.**
+
 Dogs can thrive on a nutritionally complete plant-based diet suited to their life stage and health. Vegan caregiving requires choosing a suitable animal-free diet when one can meet the needs of the dog in their care. A dog who needs a therapeutic diet still depends on the caregiver to provide appropriate treatment. Nutritional adequacy depends on the finished formulation and how well a dog can use its nutrients. A complete diet must supply enough energy, essential amino acids and fatty acids, vitamins, and minerals for the intended life stage. [British Veterinary Association, feeding dogs](https://www.bva.co.uk/pet-owners-and-breeders/advice-for-pet-owners/pet-food-diets/what-should-i-feed-my-dog/) · [FDA, complete and balanced pet food](https://www.fda.gov/animal-veterinary/animal-health-literacy/complete-and-balanced-pet-food)
 
 ### Health evidence

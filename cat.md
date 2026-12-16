@@ -10,6 +10,8 @@ The **cat** (*Felis catus*) is a domesticated member of the family Felidae. Gene
 
 ## Plant-based diets
 
+**Vegans do not feed their dogs or cats animal products when a nutritionally complete animal-free diet meets the animal’s needs.**
+
 Plant-based diets for cats are formulated without animal-derived ingredients. Cats can be fed a nutritionally complete plant-based diet when the formulation meets feline requirements and suits the individual cat. Vegan caregiving requires choosing a suitable animal-free diet when one can meet the needs of the cat in their care. A cat who needs a therapeutic diet still depends on the caregiver to provide appropriate treatment. Caregivers may also consider environmental impacts and the animal’s individual dietary needs. Cats are obligate carnivores with species-specific nutrient requirements. Assessing a diet means considering the entire formulation, how well its nutrients can be used, and whether it suits the cat’s life stage and health. [Cornell Feline Health Center, “Feeding Your Cat”](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/health-topics/feeding-your-cat) · [British Veterinary Association, “Diet choices for cats and dogs”](https://www.bva.co.uk/take-action/our-policies/diet-choices-for-cats-and-dogs/)
 
 ### Health evidence
