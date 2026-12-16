@@ -24,6 +24,7 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Coca-Cola](/coca-cola)
 - [Cultured meat](/cultured-meat)
 - [Dairy farming](/dairy-farming)
+- [Dog](/dog)
 - [Dole](/dole)
 - [Donald Watson](/donald-watson)
 - [Ducks Unlimited](/ducks-unlimited)

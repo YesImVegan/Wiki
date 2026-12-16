@@ -933,7 +933,7 @@ Controlled research and systematic reviews provide some encouraging evidence, al
 
 A 2023 randomized trial, for example, examined healthy adult dogs consuming a formulated plant-based diet over three months. The findings supported comparable maintenance of the studied vitamin D and bone-mineralization outcomes over that period. [Randomised trial of vitamin D and bone mineralisation in adult dogs](https://pubmed.ncbi.nlm.nih.gov/37671585/)
 
-That does not establish that every plant-based dog food is complete or appropriate for every dog.
+That does not establish that every plant-based dog food is complete or appropriate for every dog. See [plant-based diets for dogs](/dog#plant-based-diets) for the evidence, commercial foods, home-prepared diets, and monitoring.
 
 ### Cats
 
