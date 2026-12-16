@@ -923,7 +923,7 @@ These restrictions require ethical examination, but they are not automatically e
 
 ## Feeding dogs and cats
 
-This is a particularly sensitive area because the interests of animals being fed and the animals used to produce their food both matter.
+Vegan caregiving requires avoiding the exploitation of animals used for food when a nutritionally complete animal-free diet can meet the needs of the dog or cat in one’s care. Caregivers are also responsible for meeting the nutritional and medical needs of the individual animal who depends on them.
 
 ### Dogs
 

@@ -10,13 +10,17 @@ The **dog** is a domesticated member of the family Canidae. Dogs who depend on p
 
 ## Plant-based diets
 
-Plant-based dog foods can reduce reliance on animal-derived ingredients. The ethical question is how to reduce the use of other animals while meeting the needs of the dog who depends on the caregiver. Nutritional adequacy depends on the finished formulation and how well a dog can use its nutrients. A complete diet must supply enough energy, essential amino acids and fatty acids, vitamins, and minerals for the intended life stage. [British Veterinary Association, feeding dogs](https://www.bva.co.uk/pet-owners-and-breeders/advice-for-pet-owners/pet-food-diets/what-should-i-feed-my-dog/) · [FDA, complete and balanced pet food](https://www.fda.gov/animal-veterinary/animal-health-literacy/complete-and-balanced-pet-food)
+Dogs can thrive on a nutritionally complete plant-based diet suited to their life stage and health. Vegan caregiving requires choosing a suitable animal-free diet when one can meet the needs of the dog in their care. A dog who needs a therapeutic diet still depends on the caregiver to provide appropriate treatment. Nutritional adequacy depends on the finished formulation and how well a dog can use its nutrients. A complete diet must supply enough energy, essential amino acids and fatty acids, vitamins, and minerals for the intended life stage. [British Veterinary Association, feeding dogs](https://www.bva.co.uk/pet-owners-and-breeders/advice-for-pet-owners/pet-food-diets/what-should-i-feed-my-dog/) · [FDA, complete and balanced pet food](https://www.fda.gov/animal-veterinary/animal-health-literacy/complete-and-balanced-pet-food)
 
 ### Health evidence
 
 A 2023 systematic review identified 16 studies of vegan diets in dogs and cats combined. The studies differed in design and outcomes, and the certainty of evidence for most outcomes was low or very low. Caregiver surveys can document observed health and feeding patterns, but differences in the dogs, caregivers, or care can affect the results. [Domínguez-Oliva et al., systematic review](https://pubmed.ncbi.nlm.nih.gov/36669053/)
 
 A three-month randomized trial in healthy adult dogs found that the tested plant-based diet maintained the vitamin D and bone-mineralization measures studied. A separate 2024 study followed 15 healthy adult dogs for a year on one commercial plant-based food. The dogs maintained the clinical, blood, and nutritional measures studied. That study had no parallel control group. Together these studies provide evidence about specific formulations in healthy adults. Long-term comparative outcomes, growth, reproduction, and use in dogs with medical conditions require separate evidence. [Randomized vitamin D trial](https://pubmed.ncbi.nlm.nih.gov/37671585/) · [Linde et al., one-year feeding study](https://doi.org/10.1371/journal.pone.0298942)
+
+### Sanctuary and caregiver reports
+
+Evolution Diet reports that it has supplied free or below-cost food to animal sanctuaries in the United States, Canada, and Mexico since 2004. Its founder also reports running a small sanctuary, and the company publishes accounts of individual cats and dogs who reached old age while eating its foods. These reports document practical experience over many years. The duration of a sanctuary program and the lifespan of an individual animal answer different questions. Comparing longevity across diets requires follow-up records for individual animals and a comparison group. The manufacturer sells the foods discussed in these reports. [Evolution Diet, sanctuary support and caregiver accounts](https://petfoodshop.com/blogs/news/why-and-how-evolution-diet-is-healthier-safer-than-all-other-vegan-vegetarian-flesh-based-pet-food)
 
 ### Commercial foods
 
