@@ -78,15 +78,11 @@ The objective is informed ethical consistency, not an obsessive search for imagi
 
 ## The scientific foundation
 
-The nutritional evidence supports this formulation:
-
 **An appropriately planned vegan diet can meet adult human nutritional requirements without consuming animal-derived foods.**
 
 The Academy of Nutrition and Dietetics' 2025 position paper supports the nutritional adequacy and potential health benefits of appropriately planned vegetarian and vegan dietary patterns in nonpregnant, nonlactating adults. [Academy of Nutrition and Dietetics, 2025 position paper](https://www.sciencedirect.com/science/article/pii/S2212267225000425)
 
-This is more scientifically precise than claiming that every essential nutrient occurs naturally in plants.
-
-Non-animal nutritional sources also include microorganisms, algae, fungi, fortified foods, minerals and supplements.
+Foods from plants supply many nutrients directly. Other vegan sources include microorganisms, algae, fungi, fortified foods and supplements. Vitamin B12 needs a reliable plan from the outset. Dietary vitamin B12 can come from fortified foods or supplements made using microbial production.
 
 ## Protein and the nine essential amino acids
 
@@ -133,6 +129,8 @@ Requirements can change with growth, illness, injury, metabolic disorders and ot
 | Pumpkin seeds, 28 g           | 8–9 g               |
 
 These are rounded illustrative values. Actual protein content varies with preparation, water content, variety and manufacturer.
+
+A half cup of cooked lentils supplies about 9 g of protein. A lentil soup can supply less per cup because a cup of soup contains broth and other ingredients. Use the portion and preparation that match the food being counted. Protein content measures the amount in the food. Digestibility estimates describe how much can be digested under the conditions of a particular study. [USDA FoodData Central, cooked lentils](https://fdc.nal.usda.gov/food-details/172421/nutrients)
 
 ### Adult protein planning example
 
@@ -190,6 +188,10 @@ Fish oil is not the only possible source of these fatty acids.
 | K — Vitamin K                     | Leafy greens, natto                                      | K1 and K2 are different forms of vitamin K.                             |
 
 The NIH maintains detailed nutrient recommendations, including recommended dietary allowances, adequate intakes and upper limits. [NIH Office of Dietary Supplements, nutrient recommendations](https://ods.od.nih.gov/HealthInformation/nutrientrecommendations/)
+
+### Vitamin forms and fortification
+
+Orange and dark-green vegetables can supply provitamin A carotenoids such as beta-carotene, which the body converts to vitamin A. Vitamin D can be made in skin exposed to UVB. Food and supplement options include vitamin D₂ from UV-exposed mushrooms or yeast, and some vitamin D₃ products made from lichen. Check the source on the label because some D₃ comes from lanolin. [NIH Office of Dietary Supplements, vitamin A and carotenoids](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/) · [NIH Office of Dietary Supplements, vitamin D](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/)
 
 ## Vitamin B12
 
@@ -267,6 +269,10 @@ However, calcium absorption differs among foods. Spinach, for example, contains 
 
 A variety of calcium sources is preferable to relying on a single vegetable.
 
+### Zinc and selenium
+
+Beans, lentils, whole grains, nuts and seeds supply zinc. Phytate can reduce its absorption. Soaking beans or grains before cooking, and fermentation in foods such as sourdough, can improve availability. Selenium content in plant foods varies with growing conditions and soil. Brazil nuts can contain large and variable amounts of selenium, so a fixed number of nuts is an imprecise way to measure a daily dose. [NIH Office of Dietary Supplements, zinc](https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/) · [NIH Office of Dietary Supplements, selenium](https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/)
+
 ## Adult nutrient reference values
 
 The following are selected US dietary reference values for generally healthy adults aged 19–50.
@@ -295,13 +301,13 @@ Source: US National Academies Dietary Reference Intakes, accessible through the 
 
 Choline is an essential nutrient distinct from vitamins and minerals in the conventional classification.
 
-Non-animal sources include soybeans, legumes, quinoa, potatoes, broccoli and nuts.
+Non-animal sources include soybeans, legumes, quinoa, potatoes, broccoli and nuts. The US adult adequate intake is 425 mg per day for women and 550 mg for men, with separate values for pregnancy and lactation. An adequate intake is a reference estimate used when evidence is insufficient to set a recommended dietary allowance. [NIH Office of Dietary Supplements, choline](https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/)
 
 Carbohydrate-rich foods such as grains, legumes, potatoes and fruit provide energy and numerous other nutrients.
 
 Fiber is physiologically important even though dietary fiber is not conventionally classified as an essential nutrient in the same sense as vitamin B12.
 
-The eight fiber categories identified in our earlier *Becoming Vegan* reference instructions are:
+Examples of dietary fiber and their food sources include the following.
 
 | Fiber category                 | Examples of sources                                     |
 | ------------------------------ | ------------------------------------------------------- |
@@ -315,6 +321,16 @@ The eight fiber categories identified in our earlier *Becoming Vegan* reference 
 | Resistant starch               | Legumes, green bananas, some cooked and cooled starches |
 
 Water is also essential. Fluid requirements vary with activity, temperature, dietary composition, illness and physiological circumstances.
+
+### Glycemic index and glycemic load
+
+Glycemic index compares the blood glucose response to a fixed amount of available carbohydrate. Glycemic load also accounts for the amount of available carbohydrate in the portion eaten. For example, two servings of the same food have the same measured index, but the larger serving has a higher calculated load. Cooking and processing can affect the response. Protein, fat, and fiber in the rest of a meal can also change how it is digested. [Harvard T.H. Chan School of Public Health, carbohydrates and blood sugar](https://nutritionsource.hsph.harvard.edu/carbohydrates/carbohydrates-and-blood-sugar/)
+
+### Nutrition references
+
+- Brenda Davis and Vesanto Melina, *Becoming Vegan: Comprehensive Edition* (2014). [Publisher’s description](https://www.bookpubco.com/the-book-publishing-company-store/p/becoming-vegan-comprehensive-edition-the-complete-reference-to-plant-based-nutrition)
+- Academy of Nutrition and Dietetics, *Vegetarian Dietary Patterns for Adults* (2025). [Position paper](https://doi.org/10.1016/j.jand.2025.02.002)
+- NIH Office of Dietary Supplements, nutrient fact sheets and reference intakes. [Nutrient recommendations](https://ods.od.nih.gov/HealthInformation/nutrientrecommendations/)
 
 ## Beyond established essential nutrients
 
