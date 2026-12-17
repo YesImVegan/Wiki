@@ -1,16 +1,22 @@
 ---
 title: Financial imbalance
-description: Source key for 69 circles comparing food industry, institutional and animal advocacy outlays.
+description: Advertising, marketing, and organization-wide expenses across 69 food businesses, trade groups, and animal advocacy organizations.
 published: true
 editor: markdown
 tags: []
 ---
 
-This is the **69-circle source key** for the financial imbalance comparison, version 19. The figures are in US dollars as displayed in the graphic. Each row identifies the entity, period, spending measure, and source. Figures cover different reporting periods and scopes, including company-wide advertising, country-specific media estimates, trade organization expenses, and nonprofit operating expenses. The source key describes spending on those activities. It does not measure lobbying or campaign contributions.
+The **Financial Imbalance** graphic compares reported advertising and marketing figures and organization-wide expenses across 69 food businesses, trade groups, and animal advocacy organizations. Amounts are displayed in US dollars. Each row identifies the reporting period and the underlying measure. Company advertising totals, estimates for specific media and markets, and an organization’s total expenses have different reporting scopes.
 
-The graphic uses two independently scaled panels. Compare amounts using the dollar labels. Circle sizes are meaningful within their own panel. An approximate figure, range, or upper bound represents the scope of the estimate shown. Some entities and spending categories overlap, so adding all rows would risk double counting.
+The graphic uses two independent scales. Use the dollar labels for comparisons across panels. Approximate amounts, ranges, and upper bounds retain the scope given by their sources. Some reporting entities and spending measures overlap.
 
-The original spreadsheet preserves the display geometry, historical fields, exchange-rate notes, and audit details. [Download the V19 CSV](https://git.optcp.com/YesImVegan/Wiki/-/raw/main/datasets/Financial_Imbalance_69_Circle_Key_V19.csv)
+## Research files
+
+- The figures, scopes, sources, and display settings for all 69 circles. [V19 circle key (CSV)](https://git.optcp.com/YesImVegan/Wiki/-/raw/main/datasets/Financial_Imbalance_69_Circle_Key_V19.csv)
+- The advertiser audit and methodology for Subway, Cargill, Dairy Farmers of America, Lactalis, and Perdue. [V19 five-advertiser audit (Excel)](https://git.optcp.com/YesImVegan/Wiki/-/raw/main/datasets/Financial_Imbalance_Five_Advertiser_Audit_V19.xlsx)
+- The full register, 69-circle key, 32 original SVG entries, and methodology. [V17 research package (Excel)](https://git.optcp.com/YesImVegan/Wiki/-/raw/main/datasets/Financial_Imbalance_Research_Package_V17.xlsx)
+- An earlier full register, circle candidates, original SVG entries, and methodology. [V16 research package (Excel)](https://git.optcp.com/YesImVegan/Wiki/-/raw/main/datasets/Financial_Imbalance_Research_Package_v16.xlsx)
+- The underlying disclosure and research leads, including each entry’s verification status. [V5 disclosure inventory (CSV)](https://git.optcp.com/YesImVegan/Wiki/-/raw/main/datasets/Financial_Imbalance_Disclosures_v5%20%281%29.csv)
 
 ## Higher outlays
 
