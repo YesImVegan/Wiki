@@ -6,9 +6,20 @@ editor: markdown
 tags: []
 ---
 
-This article covers spending by food businesses and trade groups, including businesses that market plant-based foods and businesses that sell animal-derived products. The **Financial Imbalance** graphic compares reported advertising and marketing figures and organization-wide expenses across 69 food businesses, trade groups, and animal advocacy organizations. Amounts are displayed in US dollars. Each row identifies the reporting period and the underlying measure. Company advertising totals, estimates for specific media and markets, and an organization’s total expenses have different reporting scopes.
+This article documents the figures assembled for the **Financial Imbalance** graphic. Its subject is the scale and visibility of institutional spending around food and animal advocacy: food-company and industry marketing alongside the organization-wide resources of animal-protection and vegan advocacy groups.
 
-The graphic uses two independent scales. Use the dollar labels for comparisons across panels. Approximate amounts, ranges, and upper bounds retain the scope given by their sources. Some reporting entities and spending measures overlap.
+The graphic has two panels, and the article follows that structure:
+
+1. **Higher outlays** shows the largest reported figures in the comparison. Most are company advertising or marketing figures; some are industry-association budgets or the total expenses of large animal-protection organizations. These measures are not all the same kind of spending.
+2. **Other organizations** places smaller organizations and industry groups on a second, magnified scale. For many nonprofit and trade-group entries, the available figure is total organizational expenses, not an advertising budget. It therefore indicates organizational financial scale, not the amount spent on promotion alone.
+
+Each circle is labeled with its entity, reporting period, amount, and metric. Circle sizes use **independent scales in the two panels**: compare dollar labels, not circle diameters, across panels. Amounts are in US dollars; estimates, ranges, and upper bounds retain the scope reported by their sources. The figures are not a single-year census, and reporting periods vary by entity. Some entities, parent companies, funding streams, or measures overlap, so the amounts must not be added into a total or treated as directly equivalent.
+
+### How to read the comparison
+
+The graphic is a documented comparison of selected reported figures, not proof that every food company spends more than every advocacy organization, nor a measure of either side’s effectiveness. A company advertising figure describes promotion within the scope stated by the source. An organization-wide expense figure can include programs, staff, fundraising, administration, research, and other work. Trade-group expenses likewise cover the activities in that group’s accounts and are not necessarily advertising alone.
+
+The comparison includes businesses selling plant-based foods as well as businesses selling animal-derived foods. Inclusion identifies the organization or spending figure documented; it does not certify a company as vegan. Likewise, an animal-protection organization’s budget or charitable activity does not by itself establish that all of its practices or positions are vegan. The distinction between plant-based products, corporate conduct, and veganism is discussed in [Plant-based capitalism](/plant_based_capitalism) and [Veganwashing](/veganwashing).
 
 ## Research files
 
@@ -18,7 +29,9 @@ The graphic uses two independent scales. Use the dollar labels for comparisons a
 - An earlier full register, circle candidates, original SVG entries, and methodology. [V16 research package (Excel)](https://git.optcp.com/YesImVegan/Wiki/-/raw/main/datasets/Financial_Imbalance_Research_Package_v16.xlsx)
 - The underlying disclosure and research leads, including each entry’s verification status. [V5 disclosure inventory (CSV)](https://git.optcp.com/YesImVegan/Wiki/-/raw/main/datasets/Financial_Imbalance_Disclosures_v5%20%281%29.csv)
 
-## Higher outlays
+## Panel 1: Higher outlays
+
+This panel contains the larger reported figures in the graphic. It is led by food-company advertising and marketing figures, with selected industry-association expenses and large animal-protection organization budgets included for context. The metric column identifies when a figure is not advertising or marketing.
 
 | Circle | Entity | Period | Amount | Metric | Category | Evidence and scope | Sources |
 | ---: | --- | --- | ---: | --- | --- | --- | --- |
@@ -42,7 +55,9 @@ The graphic uses two independent scales. Use the dollar labels for comparisons a
 | 18 | Papa John’s | 2025 | $168M | Advertising funds expense | Corporate / institutional marketing | Primary source documented Advertising funds expense; excludes local advertising in cost of sales. | [Source 1](<https://ir.papajohns.com/financials/sec-filings/content/0001628280-26-011965/0001628280-26-011965.pdf#page=41>) |
 | 19 | Hormel | 2026 | $140M | Advertising costs | Corporate / institutional marketing | Company FY2026 Form 10-K; advertising-cost disclosure FY2026 advertising costs $139.9M; FY2025 comparative $147.9M; FY2024 comparative $163.3M. | [Source 1](<https://www.otcmarkets.com/filing/html?guid=fRlXkpF7IUmXB3h&id=19986077>) |
 
-## Other organizations
+## Panel 2: Other organizations
+
+This panel contains the remaining organizations in the comparison, displayed on the graphic’s independently magnified scale. It includes animal-protection and vegan advocacy organizations, food-industry associations, and other relevant bodies. Many entries are total organizational expenses rather than promotional spending; read the metric and scope columns for what each amount represents.
 
 | Circle | Entity | Period | Amount | Metric | Category | Evidence and scope | Sources |
 | ---: | --- | --- | ---: | --- | --- | --- | --- |
