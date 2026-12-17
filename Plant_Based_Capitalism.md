@@ -29,6 +29,7 @@ More plant-based options can make it easier to displace some animal-derived purc
 
 ## Related resources
 
+- [Financial imbalance](/financial-imbalance)
 - [Plant-based brand guide](https://docs.google.com/spreadsheets/d/1aXXK8FwXE79xK2SgOb2AEc8w3UUGOHMH4wK5tlTZ_GY)
 - [Veganwashing](/veganwashing)
 - [Arguments against veganism](/arguments-against-veganism)

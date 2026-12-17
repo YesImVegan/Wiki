@@ -33,6 +33,7 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Fairtrade certification](/fairtrade-certification)
 - [Fashion trends](/fashion-trends)
 - [Feline lower urinary tract disease](/feline-lower-urinary-tract-disease)
+- [Financial imbalance](/financial-imbalance)
 - [Field Roast](/field-roast)
 - [Four Ns of meat consumption](/four-ns-of-meat-consumption)
 - [H&M](/h-m)
