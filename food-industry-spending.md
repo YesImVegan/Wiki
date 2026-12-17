@@ -1,12 +1,12 @@
 ---
-title: Financial imbalance
+title: Food industry spending
 description: Advertising, marketing, and organization-wide expenses across 69 food businesses, trade groups, and animal advocacy organizations.
 published: true
 editor: markdown
 tags: []
 ---
 
-The **Financial Imbalance** graphic compares reported advertising and marketing figures and organization-wide expenses across 69 food businesses, trade groups, and animal advocacy organizations. Amounts are displayed in US dollars. Each row identifies the reporting period and the underlying measure. Company advertising totals, estimates for specific media and markets, and an organization’s total expenses have different reporting scopes.
+This article covers spending by food businesses and trade groups, including businesses that market plant-based foods and businesses that sell animal-derived products. The **Financial Imbalance** graphic compares reported advertising and marketing figures and organization-wide expenses across 69 food businesses, trade groups, and animal advocacy organizations. Amounts are displayed in US dollars. Each row identifies the reporting period and the underlying measure. Company advertising totals, estimates for specific media and markets, and an organization’s total expenses have different reporting scopes.
 
 The graphic uses two independent scales. Use the dollar labels for comparisons across panels. Approximate amounts, ranges, and upper bounds retain the scope given by their sources. Some reporting entities and spending measures overlap.
 
