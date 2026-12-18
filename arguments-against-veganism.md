@@ -158,6 +158,8 @@ The *circle of life* objection invokes predation and death in nature. Human agri
 
 ## **Part II — Nutrition and health**
 
+For the evidence by meat category, including cancer, cardiovascular disease, diabetes, mortality, foodborne illness, and dietary substitution, see [Health effects of meat consumption](/health-effects-of-meat-consumption).
+
 ### Individual illness, longevity, and nutrition
 
 A person’s illness or death cannot establish the effect of a diet on a population. [Howard Lyman](/howard-lyman), for example, lived to 88, had significant health problems before changing his diet, and lived for decades after becoming vegan. His longevity cannot establish a protective effect any more than his death establishes harm. A diagnosis or a public appeal describing treatment also does not establish that a person has died or that diet caused their condition.

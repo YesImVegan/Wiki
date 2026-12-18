@@ -36,6 +36,7 @@ Browse articles on how humans treat other animals, the evidence about their live
 - [Field Roast](/field-roast)
 - [Food industry spending](/food-industry-spending)
 - [Four Ns of meat consumption](/four-ns-of-meat-consumption)
+- [Health effects of meat consumption](/health-effects-of-meat-consumption)
 - [H&M](/h-m)
 - [History of human–animal relations](/history-of-human-animal-relations)
 - [Honey](/honey)

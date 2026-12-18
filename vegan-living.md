@@ -78,6 +78,8 @@ The objective is informed ethical consistency, not an obsessive search for imagi
 
 ## The scientific foundation
 
+This article covers nutrient requirements and practical sources in a vegan diet. For evidence on human health outcomes associated with meat consumption, see [Health effects of meat consumption](/health-effects-of-meat-consumption).
+
 **An appropriately planned vegan diet can meet adult human nutritional requirements without consuming animal-derived foods.**
 
 The Academy of Nutrition and Dietetics' 2025 position paper supports the nutritional adequacy and potential health benefits of appropriately planned vegetarian and vegan dietary patterns in nonpregnant, nonlactating adults. [Academy of Nutrition and Dietetics, 2025 position paper](https://www.sciencedirect.com/science/article/pii/S2212267225000425)
